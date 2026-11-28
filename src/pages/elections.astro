@@ -1,5 +1,6 @@
 ---
 import CountyCount from "../components/CountyCount.astro";
+import CountyResultsMap from "../components/CountyResultsMap.astro";
 import FirstRunBadge from '../components/FirstRunBadge.svelte';
 import Base from "../layouts/Base.astro";
 import TitleCard from "../components/TitleCard.astro";
@@ -134,10 +135,12 @@ const jsonLd = [
   </header>
   <ShareActions client:load title="2026 九合一選舉開票｜政治人物背景資料庫" url={pageUrl ?? Astro.url.href} imageUrl="/og/elections-2026.png" imageName="2026-九合一選舉候選人.png" currentState />
   <nav class="section-nav" aria-label="選舉查詢"><a href="#counts">縣市長開票</a><a href="#other-counts">其他選舉與公投</a><a href="#finder-title">找候選人</a><a href="#election-map">地圖查詢</a><a href="#timeline-title">選務時程</a><a href="#stats-title">參選概況</a><a href="#full-roster">完整名冊</a></nav>
-  <section id="counts" aria-labelledby="counts-heading">
-    <h2 id="counts-heading">全國縣市長開票</h2>
-    <p>各縣市列出票數前兩名；點選縣市可看完整得票與議員選區。頁面開啟時每分鐘查詢一次。票數僅計入已回報投票所，當選名單以選委會公告為準。</p>
-    <div class="count-grid">{COUNTY_KEYS.map(c => <CountyCount code={c.code} heading={c.name} href={countyPagePath(c.key) + '#counts'} />)}</div>
+  <section id="counts" aria-labelledby="atlas-title">
+    <p>點選縣市或姓名，查看完整得票與議員選區。頁面開啟時每分鐘查詢一次。票數僅計入已回報投票所，當選名單以選委會公告為準。</p>
+    <CountyResultsMap year={2026} />
+    <details class="all-tallies"><summary>各縣市前兩名票數與開票進度</summary>
+      <div class="count-grid">{COUNTY_KEYS.map(c => <CountyCount code={c.code} heading={c.name} href={countyPagePath(c.key) + '#counts'} />)}</div>
+    </details>
     <nav id="other-counts" class="other-counts" aria-label="其他選舉與公投開票">
       <strong>中選會各類開票</strong>
       <a href="https://vote.cec.gov.tw/2026-local/zh-TW/indexP.html?cr=0&amp;nid=Gfd0">鄉鎮市長、原住民區長 ↗</a>
@@ -150,7 +153,7 @@ const jsonLd = [
       <iframe loading="lazy" title="中選會九合一開票查詢，可選擇選舉類別與地區" src="https://vote.cec.gov.tw/2026-local/zh-TW/indexM.html"></iframe>
     </details>
   </section>
-  <style>.official-viewer{margin-block:1rem}.official-viewer summary{cursor:pointer;font-weight:700}.official-viewer iframe{width:100%;height:75vh;margin-top:1rem;border:1px solid var(--rule)}.other-counts{display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;padding:1rem 0;border-block:1px solid var(--rule)}.count-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:1.25rem 2rem}#counts{margin-block:2rem}#counts h2{font-size:2rem;margin-bottom:.35rem}</style>
+  <style>.official-viewer{margin-block:1rem}.official-viewer summary{cursor:pointer;font-weight:700}.official-viewer iframe{width:100%;height:75vh;margin-top:1rem;border:1px solid var(--rule)}.other-counts{display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;padding:1rem 0;border-block:1px solid var(--rule)}.count-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:1.25rem 2rem}#counts{margin-block:2rem}.all-tallies summary{cursor:pointer;font-weight:700;padding:1rem 0}.all-tallies{border-top:1px solid var(--line)}</style>
   {finderDataset && <ElectionFinder client:load {countyCounts} dataUrl={finderDataset.url} />}
 
   <details class="map-disclosure" id="election-map" open>

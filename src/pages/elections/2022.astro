@@ -1,6 +1,7 @@
 ---
 // 2022 年九合一選舉結果一覽。原本附在 /elections 底部；/elections 改以 2026 為主軸後
 // 使用者要求另外放（2026-10-05），這裡獨立成頁，內容與資料來源不變。
+import CountyResultsMap from "../../components/CountyResultsMap.astro";
 import ElectionResultsOverview from "../../components/ElectionResultsOverview.astro";
 import { countyByCode, countyPagePath } from "../../lib/countyKeys";
 import Base from "../../layouts/Base.astro";
@@ -99,11 +100,12 @@ const jsonLd = [
     <div class="hero-title"><TitleCard vertical="歷屆選舉" lines={["九合一選舉", "全國選舉結果"]} heading="2022 年九合一選舉結果" variant="feature" fitContainer /></div>
     <div class="hero-meta"><p class="year">2022</p><p class="edition">地方公職人員選舉</p>
       <p class="data-stage">22 縣市首長・議會席次・得票結果<br />資料來源：中央選舉委員會<br />含其後補選與重行選舉之現況</p>
-      <nav aria-label="選舉年份"><a href="/elections/">2026 候選人 →</a><span aria-current="page">2022 選舉結果</span></nav>
+      <nav aria-label="選舉年份"><a href="/elections/">2026 開票 →</a><span aria-current="page">2022 選舉結果</span></nav>
     </div>
   </header>
-  <nav class="section-nav" aria-label="選舉頁段落"><a href="#distribution-title">當選分布</a><a href="#election-map">地圖查詢</a><a href="#overview-title">22 縣市結果</a></nav>
+  <nav class="section-nav" aria-label="選舉頁段落"><a href="#atlas-title">當選地圖</a><a href="#distribution-title">當選分布</a><a href="#election-map">地圖查詢</a><a href="#overview-title">22 縣市結果</a></nav>
 
+  <CountyResultsMap year={2022} />
   <ElectionResultsOverview areas={national.areas} />
 
   <details class="map-disclosure" id="election-map" open>
