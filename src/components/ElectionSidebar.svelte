@@ -155,8 +155,7 @@
     {#if !candidates}
       <h2>{area?.name ?? layer?.parentName ?? '2026 九合一選舉'}</h2>
       <p class="institutional">
-        2026 年地方公職人員選舉尚未舉行，本站尚無{area ? '此區' : ''}結果可顯示。
-        投票日 2026 年 11 月 28 日，開票後本頁將更新為當屆結果。
+        <a href="/elections/#counts">查看 2026 全國開票總覽</a>
       </p>
     {:else if candidates.mode === 'nationalOverview'}
       <h2>2026 縣市長候選人</h2>

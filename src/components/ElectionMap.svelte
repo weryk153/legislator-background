@@ -285,8 +285,8 @@
   function areaLabel(area: MapArea): string {
     if (neutral) {
       return area.chiefOffice === 'appointed'
-        ? `${area.name}，2026 年選舉尚未舉行；此區職務為官派，非民選`
-        : `${area.name}，2026 年選舉尚未舉行，尚無結果`;
+        ? `${area.name}，此區職務為官派`
+        : `${area.name}，查看 2026 年選區及候選人`;
     }
     if (area.chief) {
       const quota = area.chief.electedBy === 'quota' ? '，婦女保障名額當選' : '';

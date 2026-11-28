@@ -1,0 +1,9 @@
+---
+import snapshot from '../data/election-counts-2026.json';
+import ElectionCount from './ElectionCount.svelte';
+interface Props { code: string; district?: number; heading: string; href?: string }
+const { code, district = 0, heading, href } = Astro.props;
+const race = code.replaceAll('-', '').slice(0,5) + '-' + district;
+const initial = snapshot[race as keyof typeof snapshot];
+---
+<ElectionCount client:visible {initial} {race} {heading} {href} />

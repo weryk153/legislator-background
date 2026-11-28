@@ -1,4 +1,5 @@
 ---
+import CountyCount from "../../../components/CountyCount.astro";
 // 2026 縣市選舉頁：/elections/2026/<key>/，22 縣市各一頁。
 //
 // /elections 的側欄是 client-side 元件，搜尋引擎讀不到；那頁的伺服器端表格又把 22 縣市
@@ -161,6 +162,8 @@ const jsonLd = [
     </p>
   </header>
 
+  <div id="counts"><CountyCount code={county.code} heading={chief + '開票'} /></div>
+  <p><a href="#council-title">查看議員選區與票數 ↓</a> · <a href="/elections/#counts">全國開票總覽</a></p>
   <ShareActions client:load title={countyPageHeading(name)} url={pageUrl ?? Astro.url.href} imageUrl={`/og/elections-2026-${county.key}.png`} imageName={`2026-${name}-候選人.png`} currentState />
 
   <section class="sec" aria-labelledby="chief-title">

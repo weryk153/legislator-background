@@ -1,4 +1,5 @@
 ---
+import CountyCount from "../components/CountyCount.astro";
 import FirstRunBadge from '../components/FirstRunBadge.svelte';
 import Base from "../layouts/Base.astro";
 import TitleCard from "../components/TitleCard.astro";
@@ -119,20 +120,33 @@ const jsonLd = [
 ];
 ---
 
-<Base title="2026 九合一選舉候選人查詢、政見比較｜政治人物背景資料庫"
-      description="查詢 2026 九合一選舉各縣市長與議員候選人名單、學經歷及公開資料；勾選同縣市兩位首長候選人比較已收錄政見，附原始來源，並提供選區地圖與 2022 年選舉結果對照。"
+<Base title="2026 九合一開票、候選人查詢與政見比較｜政治人物背景資料庫"
+      description="查看 2026 縣市長與議員開票進度、各候選人得票及中選會計票時間。勾選同縣市兩位首長候選人比較已收錄政見，附原始來源，並提供選區地圖與 2022 年選舉結果對照。"
       ogImage={ogImage}
       ogImageAlt="2026 九合一選舉候選人">
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   <header class="election-hero">
-    <div class="hero-title"><TitleCard vertical="選舉特輯" lines={["九合一選舉", "找出你的候選人"]} heading="2026 九合一選舉候選人" variant="feature" fitContainer /></div>
+    <div class="hero-title"><TitleCard vertical="選舉特輯" lines={["九合一選舉", "地方選舉開票"]} heading="2026 九合一選舉候選人" variant="feature" fitContainer /></div>
     <div class="hero-meta"><p class="year">2026</p><p class="vote-date">投票日 11 月 28 日</p>
       {candidates2026 && <p class="data-stage"><a href={candidates2026.source.url}>{candidateSourceLabel(candidates2026.source)}</a><br />製表 {candidates2026.source.tableDate}・{candidates2026.source.note}</p>}
-      <nav aria-label="選舉年份"><span aria-current="page">2026 候選人</span><a href="/elections/2022/">2022 選舉結果 →</a></nav>
+      <nav aria-label="選舉年份"><span aria-current="page">2026 選舉</span><a href="/elections/2022/">2022 選舉結果 →</a></nav>
     </div>
   </header>
-  <ShareActions client:load title="2026 九合一選舉候選人｜政治人物背景資料庫" url={pageUrl ?? Astro.url.href} imageUrl="/og/elections-2026.png" imageName="2026-九合一選舉候選人.png" currentState />
-  <nav class="section-nav" aria-label="選舉查詢"><a href="#finder-title">找候選人</a><a href="#election-map">地圖查詢</a><a href="#timeline-title">選務時程</a><a href="#stats-title">參選概況</a><a href="#full-roster">完整名冊</a></nav>
+  <ShareActions client:load title="2026 九合一選舉開票｜政治人物背景資料庫" url={pageUrl ?? Astro.url.href} imageUrl="/og/elections-2026.png" imageName="2026-九合一選舉候選人.png" currentState />
+  <nav class="section-nav" aria-label="選舉查詢"><a href="#counts">縣市長開票</a><a href="#other-counts">其他選舉與公投</a><a href="#finder-title">找候選人</a><a href="#election-map">地圖查詢</a><a href="#timeline-title">選務時程</a><a href="#stats-title">參選概況</a><a href="#full-roster">完整名冊</a></nav>
+  <section id="counts" aria-labelledby="counts-heading">
+    <h2 id="counts-heading">全國縣市長開票</h2>
+    <p>各縣市列出票數前兩名；點選縣市可看完整得票與議員選區。頁面開啟時每分鐘查詢一次。票數僅計入已回報投票所，當選名單以選委會公告為準。</p>
+    <div class="count-grid">{COUNTY_KEYS.map(c => <CountyCount code={c.code} heading={c.name} href={countyPagePath(c.key) + '#counts'} />)}</div>
+    <nav id="other-counts" class="other-counts" aria-label="其他選舉與公投開票">
+      <strong>中選會各類開票</strong>
+      <a href="https://vote.cec.gov.tw/2026-local/zh-TW/indexP.html?cr=0&amp;nid=Gfd0">鄉鎮市長、原住民區長 ↗</a>
+      <a href="https://vote.cec.gov.tw/2026-local/zh-TW/indexP.html?cr=0&amp;nid=Ifd0">鄉鎮市民代表、原住民區民代表 ↗</a>
+      <a href="https://vote.cec.gov.tw/2026-local/zh-TW/indexP.html?cr=0&amp;nid=Osd0">村里長 ↗</a>
+      <a href="https://vote.cec.gov.tw/2026-ref/zh-TW/indexP.html">第 22 案公投 ↗</a>
+    </nav>
+  </section>
+  <style>.other-counts{display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;padding:1rem 0;border-block:1px solid var(--rule)}.count-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:1.25rem 2rem}#counts{margin-block:2rem}#counts h2{font-size:2rem;margin-bottom:.35rem}</style>
   {finderDataset && <ElectionFinder client:load {countyCounts} dataUrl={finderDataset.url} />}
 
   <details class="map-disclosure" id="election-map" open>

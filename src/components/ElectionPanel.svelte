@@ -113,7 +113,7 @@
   });
 
   import { selectCandidates, focusCountyCode } from '../lib/candidateView';
-  import { candidateSourceLabel, type CountyCandidates, type NationalCandidates } from '../lib/candidateTypes';
+  import { type CountyCandidates, type NationalCandidates } from '../lib/candidateTypes';
 
   // 2026 候選人：只在 upcoming 時載入。全國檔一次；縣市檔依目前聚焦的縣市按需載入並快取。
   // 載入失敗時顯示獨立錯誤與重試，不將網路失敗誤當成尚無選舉結果。
@@ -256,7 +256,7 @@
       </div>
       {/if}
     </div>
-    <p class="edition-sub">{current.status === 'done' ? current.electionName : '選舉尚未舉行'}</p>
+    <p class="edition-sub">{current.status === 'done' ? current.electionName : '115 年地方公職人員選舉'}</p>
     <p class="dateline">
       投票日 2026 年 11 月 28 日{#if daysToNext !== null && daysToNext > 0}，尚餘 {daysToNext} 天{/if}
     </p>
@@ -287,13 +287,7 @@
            ——取代原本「投票日與倒數」放大處理的做法，因為那個資訊現在已經在上面
            的 dateline 出現過一次，不必在這裡重複放大。 -->
       <p class="lede">
-        {#if candNational}
-          候選人名單已出爐：{candidateSourceLabel(candNational.source)}。開票後本頁將更新為 2026 年結果。
-          點選地圖上的縣市可查看首長與議員候選人。
-        {:else}
-          開票日起本頁將更新為 2026 年結果。地圖上的行政區界線仍是既有資料，可照常
-          點選、下鑽、縮放，但目前沒有選舉結果可顯示。
-        {/if}
+        點選地圖查看各縣市候選人，或前往<a href="/elections/#counts">全國開票總覽</a>查看得票與回報進度。
       </p>
     {:else}
       <!-- 導言／年度標示：文字已改為明示「非 2026 年選情」並導向 2026 名單。 -->

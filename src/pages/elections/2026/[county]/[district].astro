@@ -1,4 +1,5 @@
 ---
+import CountyCount from "../../../../components/CountyCount.astro";
 import CandidateComparison from '../../../../components/CandidateComparison.svelte';
 import CareerSources from '../../../../components/CareerSources.astro';
 import CandidateReactions from '../../../../components/CandidateReactions.svelte';
@@ -82,6 +83,8 @@ const jsonLd = [
     <ShareActions client:load currentState title={heading} url={pageUrl} imageUrl={portraitCardPath(districtCardId(county.key, district.no))} imageName={`2026-${county.name}-${district.label}.png`} />
   </header>
 
+  <div id="counts"><CountyCount code={county.code} district={district.no} heading={district.label + '議員開票'} /></div>
+  <p>票數依已回報投票所累計。當選名單以選委會公告為準。</p>
   <section class="scope" aria-labelledby="scope-title">
     <h2 id="scope-title">選區範圍與名單狀態</h2>
     <p>{districtAreaSummary(area)}</p>
