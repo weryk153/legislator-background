@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { hexFillHeight } from '../lib/hexVoteFill';
   import { squashStyle } from '../lib/squash';
   import { onMount } from 'svelte';
   import { partyColor, summarizeCount, type CountyResult } from '../lib/countyResult';
@@ -51,18 +52,26 @@
 </script>
 {#snippet cartogram(year:number)}
   <svg class="tile-map" viewBox="-43 -42 452 545" aria-label={year+' 縣市長等面積示意圖'}>
+    <defs><clipPath id={'hex-cell-'+year}><path d="M0 -35 34 -18 34 18 0 35 -34 18 -34 -18Z"/></clipPath></defs>
     {#each areas as c}
       {@const r = values(c,year)}
+      {@const height = hexFillHeight(r.share)}
       {@const xy = tiles[c.county]}
-      <a href={c.href} aria-label={c.county+'，'+r.name+'，'+r.party+'，查看兩屆對照'}
+      <a href={c.href} aria-label={c.county+'，'+r.name+'，'+r.party+'，'+(r.share === null ? '尚無得票率' : r.share.toFixed(2)+'%')+'，查看兩屆對照'}
         class:highlight={hovered===c.code} onpointerenter={()=>hovered=c.code} onpointerleave={()=>hovered=''}
         onfocus={()=>hovered=c.code} onblur={()=>hovered=''} style:--hue={partyColor(r.party)}>
         <title>{c.county} · {r.name} · {r.party} · {r.share?.toFixed(2) ?? '—'}%</title>
         <g style:--tile-delay={(xy[1]*30)+'ms'} transform={'translate('+xy[0]*74+' '+xy[1]*56+')'}>
           <path class="tile" d="M0 -35 34 -18 34 18 0 35 -34 18 -34 -18Z"/>
-          <path class="stripe" d="M-20 -22 0 -32 20 -22" fill="none"/>
-          <text y="-2" class="county-label">{c.county}</text>
-          <text y="14" class="person-label" textLength={r.name.length>4 ? 59 : undefined} lengthAdjust="spacingAndGlyphs">{r.name}</text>
+          <g clip-path={'url(#hex-cell-'+year+')'} aria-hidden="true">
+            <rect class="liquid" x="-34" y={35-height} width="68" height={height}/>
+            {#if height > 0 && height < 70}<path class="waterline" d={'M-34 '+(35-height)+'h68'}/>{/if}
+          </g>
+          <path class="rails" d="M-31 -9v-7l9 -5m44 0 9 5v7M-31 9v6l6 3m50 0 6 -3v-6"/>
+          <path class="signal-mark" d="M-6 -29l6 -3 6 3"/>
+          <text y="-9" class="county-label">{c.county}</text>
+          <text y="5" class="person-label" textLength={r.name.length>4 ? 56 : undefined} lengthAdjust="spacingAndGlyphs">{r.name}</text>
+          <text y="21" class="share-label">{r.share === null ? '—' : r.share.toFixed(1)+'%'}</text>
         </g>
       </a>
     {/each}
@@ -95,7 +104,7 @@
 </section>
 {:else}
 <section class="national eva" aria-labelledby="atlas-title">
-  <div class="heading"><h2 class="tcard" id="atlas-title"><span class="tcard-v">選舉特輯</span><span class="sq" style={squashStyle('縣市長版圖',.54)}>縣市長版圖</span></h2><p>每格一縣市。點選姓名，查看兩屆得票。</p></div>
+  <div class="heading"><h2 class="tcard" id="atlas-title"><span class="tcard-v">選舉特輯</span><span class="sq" style={squashStyle('縣市長版圖',.54)}>縣市長版圖</span></h2><p>色塊面積代表格內候選人得票率；點選縣市查看票數。</p></div>
   <fieldset class="year-picker"><legend class="sr-only">選擇地圖年份</legend>
     <label><input type="radio" name="atlas-year" value="2022" />2022 當選</label>
     <label><input type="radio" name="atlas-year" value="2026" checked />2026 領先</label>
@@ -154,7 +163,7 @@
   figcaption b{font:800 17px var(--serif)}
   .tile-map{display:block;width:100%;height:auto;max-height:490px;margin:9px auto}
   .tile{fill:color-mix(in srgb,var(--hue) 24%,var(--bg));stroke:color-mix(in srgb,var(--hue) 55%,var(--bg));stroke-width:1}
-  .stripe{stroke:var(--hue);stroke-width:3}.tile-map text{fill:var(--fg);text-anchor:middle;pointer-events:none}
+  .tile-map text{fill:var(--fg);text-anchor:middle;pointer-events:none}
   .county-label{font:900 17px var(--serif)}.person-label{font:400 12px var(--sans)}
   .highlight .tile,.tile-map a:focus-visible .tile{stroke:var(--fg);stroke-width:2.4;fill:color-mix(in srgb,var(--hue) 48%,var(--bg))}
   .keys{justify-content:start;margin:10px 0}.keys i{display:inline-block;width:8px;height:8px;margin-right:5px}
@@ -184,8 +193,14 @@
   .maps figcaption b {color:var(--screen-ink);padding:2px 12px 3px 22px;background:#49364f;clip-path:polygon(12px 0,100% 0,100% 100%,0 100%)}
   .maps figure:last-child figcaption b {background:var(--lit);color:var(--screen)}
   .tile-map {background-image:radial-gradient(#4a3a4c .65px,transparent .85px);background-size:12px 12px}
-  .tile {fill:color-mix(in srgb,var(--hue) 46%,var(--screen));stroke:color-mix(in srgb,var(--hue) 75%,#fff);stroke-width:1.1}
-  .stripe {stroke:color-mix(in srgb,var(--hue) 75%,#fff)}
+  .tile {fill:#26202e;stroke:color-mix(in srgb,var(--hue) 75%,#fff);stroke-width:1.1}
+  .liquid {fill:color-mix(in srgb,var(--hue) 83%,#181323)}
+  .waterline {stroke:color-mix(in srgb,var(--hue) 65%,white);stroke-width:1}
+  .rails,.signal-mark {fill:none;stroke:var(--signal);stroke-width:1.1}
+  .signal-mark {stroke-width:2}
+  .share-label {font:800 12px var(--sans);font-variant-numeric:tabular-nums}
+  .tile-map text {paint-order:stroke;stroke:#181323;stroke-width:1.8px;stroke-linejoin:round}
+  .highlight .rails,.tile-map a:focus-visible .rails {stroke:var(--lit);stroke-width:2}
   .tile-map text {fill:var(--screen-ink)}
   .highlight .tile,.tile-map a:focus-visible .tile {fill:#4b3b50;stroke:var(--lit);stroke-width:3}
   .keys,.map-end,.national>.meta {padding-inline:clamp(12px,2vw,24px);color:var(--muted-screen)}
