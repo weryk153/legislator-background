@@ -38,6 +38,7 @@
     const minimum = Math.min(...races.map(r=>r.margin));
     return races.filter(r=>r.margin === minimum);
   });
+  const fullyReported = $derived(areas.filter(c => c.result.total && c.result.reported===c.result.total).length);
   const fmt = new Intl.NumberFormat('zh-TW');
   onMount(() => {
     const controller = new AbortController();
@@ -102,7 +103,8 @@
       {#if leader.votes !== null && challengers.length}
         {@const second = challengers[0]}
         <section class="race-duel" aria-label="2026 縣市長前兩名對決">
-          <div class="race-caption"><b>2026 縣市長對決</b><span>票差 <strong>{fmt.format(leader.votes-second.votes)}</strong> 票</span></div>
+          <div class="race-caption"><b>2026 縣市長對決</b><span class="status-lamp">{leader.reported===leader.total ? '全數回報' : '計票中'}</span></div>
+          <div class="margin-readout"><span>領先票差</span><strong>{fmt.format(leader.votes-second.votes)}</strong><small>票</small></div>
           <div class="arena">
             {#each [leader, second] as candidate, i}
               <article style:--team={partyColor(i===1 && challengers.length>1 ? '並列' : candidate.party)}>
@@ -110,12 +112,14 @@
                 <h3>{i===1 ? challengers.map(r=>r.name).join('、') : candidate.name}</h3>
                 <p>{i===1 ? [...new Set(challengers.map(r=>r.party))].join('、') : candidate.party}</p>
                 <b class="match-share">{candidate.share?.toFixed(2)}<small>%</small></b>
+                <div class="meter-bank" aria-hidden="true"><i style:width={(candidate.share ?? 0)+'%'}/></div>
                 <p>{i===1 && challengers.length>1 ? '各 ' : ''}{fmt.format(candidate.votes ?? 0)} 票</p>
               </article>
             {/each}
             <span class="versus" aria-hidden="true">VS</span>
           </div>
-          <p class="meta">{leader.note} · 中選會 {leader.time}{failed[selected.race] ? ' · 暫顯上次資料' : ''}</p>
+          <div class="telemetry"><div><small>已回報投票所</small><b>{fmt.format(leader.reported ?? 0)} ／ {fmt.format(leader.total ?? 0)}</b></div><div><small>回報進度</small><b>{leader.total ? ((leader.reported ?? 0)/leader.total*100).toFixed(1)+'%' : '—'}</b></div><div><small>中選會資料時間</small><b>{leader.time}</b></div></div>
+          {#if failed[selected.race]}<p class="meta">暫顯上次資料</p>{/if}
         </section>
       {:else if leader.party === '並列'}
         <p class="tie">2026 並列領先 · {leader.name} · 票差 0 票</p>
@@ -142,7 +146,7 @@
 </section>
 {:else if !tableOnly}
 <section class="national eva" aria-labelledby="atlas-title">
-  <div class="heading"><h2 class="tcard" id="atlas-title"><span class="tcard-v">選舉特輯</span><span class="sq" style={squashStyle('縣市長版圖',.54)}>縣市長版圖</span></h2><p>色塊面積代表格內候選人得票率；點選縣市查看票數。</p></div>
+  <div class="heading"><h2 class="tcard" id="atlas-title"><span class="tcard-v">選舉特輯</span><span class="sq" style={squashStyle('縣市長版圖',.54)}>縣市長版圖</span></h2><p>色塊面積代表格內候選人得票率；點選縣市查看票數。</p><div class="report-status"><small>投票所全數回報</small><b>{fullyReported}<span> ／ {areas.length} 縣市</span></b></div></div>
   {#if closest.length}
     <div class="close-races">
       <strong>2026 最小票差</strong>
@@ -274,6 +278,22 @@
   .arena h3 {font:900 clamp(26px,3vw,48px)/1.2 var(--serif);margin:6px 0}.arena p,.arena small {font:600 13px var(--sans)}
   .arena .match-share {display:block;font:900 clamp(26px,3vw,44px)/1.3 var(--serif);font-variant-numeric:tabular-nums}
   .versus {position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) skew(-10deg);background:var(--signal);color:var(--screen);padding:2px 7px;font:900 italic 19px var(--sans);pointer-events:none}
+  .report-status{position:relative;border-left:3px solid var(--signal);padding:4px 15px;background:#231a24;color:var(--signal);box-shadow:inset 0 -1px #85513b}
+  .report-status small,.report-status b{display:block}.report-status small{font:700 12px var(--sans);letter-spacing:.07em}
+  .report-status b{font:900 clamp(27px,3.2vw,47px)/1.1 var(--sans);letter-spacing:-.05em}.report-status b span{font:700 13px var(--sans);color:var(--screen-ink)}
+  @media(max-width:760px){.heading p{order:3;flex-basis:100%}.heading .report-status{padding:4px 8px;margin-left:auto}.report-status small{font-size:10px}.report-status b span{font-size:11px}}
+  .margin-readout {position:relative;display:flex;gap:12px;align-items:baseline;padding:12px 18px 6px;border-bottom:1px solid #80482e;background:linear-gradient(115deg,#241813 74%,#452819 74%,#452819 81%,#231919 81%);color:#ff9455}
+  .margin-readout span {writing-mode:vertical-rl;font:800 12px var(--sans);letter-spacing:.13em}
+  .margin-readout strong {font:900 clamp(42px,5.2vw,78px)/1 var(--sans);letter-spacing:-.065em;font-variant-numeric:tabular-nums}
+  .race-duel .race-caption {padding:6px 12px;background:#ff8250;color:#18101a;border:0;border-right:12px solid #9a482e;clip-path:polygon(0 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%)}
+  .status-lamp {font-weight:800}.status-lamp::before{content:"";display:inline-block;width:7px;height:7px;margin-right:6px;background:#242018}
+  .meter-bank{height:9px;margin:5px 0;background:#16121b;position:relative}.meter-bank i{display:block;height:100%;background:color-mix(in srgb,var(--team) 55%,white)}
+  .meter-bank::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 calc(5% - 2px),#211923 calc(5% - 2px) 5%)}
+  .arena article:nth-child(2) .meter-bank i{margin-left:auto}
+  .telemetry {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:#56404b;border:1px solid #56404b}
+  .telemetry div{background:#1d181e;padding:7px}.telemetry small,.telemetry b{display:block}.telemetry small{color:#c4b5b4;font-size:11px}.telemetry b{font:700 clamp(12px,1.4vw,18px) var(--sans);color:#cce999;font-variant-numeric:tabular-nums}
+  .close-races{border-left:6px solid var(--signal);background:linear-gradient(110deg,#382226 0%,#241a22 75%,#412733 75%,#412733 77%,#241a22 77%)}
+  .close-races strong{border-bottom:2px solid var(--signal)}
   .history-heading {margin:20px 0 7px}.national .maps figure:first-child figcaption {border-bottom-color:#9d75ab}
   .national .maps figure:last-child figcaption {border-bottom-color:var(--lit)}
   @media(min-width:761px){.national .maps{gap:3px;background:linear-gradient(165deg,#a67bae,var(--screen) 48%,var(--signal) 50%,var(--screen) 52%,var(--lit))}.national .maps figure:first-child figcaption{flex-direction:row-reverse}}

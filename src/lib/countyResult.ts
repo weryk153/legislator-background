@@ -3,7 +3,7 @@ import { normalizeParty } from './partyNames';
 export interface ResultRow { name: string; party: string; votes: number; share: number }
 export interface ResultTable { rows: ResultRow[]; time: string; reported: number; total: number }
 export interface CountyResult {
-  challengers?: ResultRow[];
+  challengers?: ResultRow[]; reported?: number; total?: number;
   name: string; party: string; share: number | null; votes: number | null; note: string; time: string;
 }
 export function summarizeCount(table: ResultTable): CountyResult {
@@ -15,7 +15,7 @@ export function summarizeCount(table: ResultTable): CountyResult {
     ? table.rows.filter(row => row.votes === nextVotes).map(row => ({ ...row, party: normalizeParty(row.party) }))
     : [];
   return {
-    challengers,
+    challengers, reported:table.reported, total:table.total,
     name: high ? leaders.map(row => row.name).join('、') : '尚無票數',
     party: !high ? '待回報' : leaders.length > 1 ? '並列' : normalizeParty(first.party),
     share: high ? first.share : null, votes: high ? high : null,

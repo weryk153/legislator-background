@@ -9,11 +9,16 @@ export const onRequestGet: PagesFunction = async ({ request }) => {
     const response = await fetch(race.url, { cf: { cacheEverything: true, cacheTtl: 45 } });
     if (!response.ok) throw new Error('source unavailable');
     let heading = '', progress = '', footer = '';
+    const headers: string[] = [];
     const lines: string[][] = [];
     const parser = new HTMLRewriter()
       .on('.vote-table-header-title b', { text(t) { heading += t.text; } })
       .on('.emph-right', { text(t) { progress += t.text; } })
       .on('#vote-table-footer span', { text(t) { footer += t.text; } })
+      .on('thead th', {
+        element() { headers.push(''); },
+        text(t) { headers[headers.length - 1] += t.text; }
+      })
       .on('tbody tr', { element() { lines.push([]); } })
       .on('tbody tr td', {
         element() { lines.at(-1)!.push(''); },
@@ -27,8 +32,12 @@ export const onRequestGet: PagesFunction = async ({ request }) => {
       if (!/^\d[\d,]*$/.test(value)) throw new Error('invalid count');
       return Number(value.replaceAll(',', ''));
     };
+    // Completed counts can include an extra result-marker column.
+    const labels = headers.map(label => label.replace(/\s/g, ''));
+    const columns = ['號次', '姓名', '得票數', '得票率%', '推薦之政黨'].map(label => labels.indexOf(label));
+    if (columns.includes(-1)) throw new Error('unknown table headings');
     const rows = lines.map(cells => {
-      const [num, name, , votes, pct, party] = cells.map(cell => cell.trim());
+      const [num, name, votes, pct, party] = columns.map(index => cells[index].trim());
       const number = integer(num);
       if (!race.rows.some(r => r.number === number && r.name === name) || !/^\d+(\.\d+)?$/.test(pct)) throw new Error('unexpected candidate');
       return { number, name, votes: integer(votes), share: Number(pct), party };
