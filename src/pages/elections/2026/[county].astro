@@ -1,4 +1,5 @@
 ---
+import CountyResultsMap from "../../../components/CountyResultsMap.astro";
 import CountyCount from "../../../components/CountyCount.astro";
 // 2026 縣市選舉頁：/elections/2026/<key>/，22 縣市各一頁。
 //
@@ -155,6 +156,7 @@ const jsonLd = [
     <a href="/">總覽</a><span aria-hidden="true"> › </span><a href="/elections/">九合一選舉</a><span aria-hidden="true"> › </span><span aria-current="page">{name}</span>
   </nav>
 
+  <CountyResultsMap focusCode={county.code} />
   <header class="head">
     <TitleCard vertical="二〇二六" lines={[name, `${name.endsWith("市") ? "市" : "縣"}長・議員選舉`]} heading={countyPageHeading(name)} />
     <p class="status">

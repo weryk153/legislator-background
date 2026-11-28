@@ -9,9 +9,9 @@ import { summarizeCount } from '../lib/countyResult';
 import type { MapArea } from '../lib/mapTypes';
 import snapshot from '../data/election-counts-2026.json';
 import ResultAtlas from './ResultAtlas.svelte';
-import SectionHead from './SectionHead.astro';
 
-const { compare = false } = Astro.props as { compare?: boolean };
+
+const { compare = false, focusCode = "" } = Astro.props as { compare?: boolean; focusCode?: string };
 const national = JSON.parse(readFileSync('public/data/map/national.json','utf8'));
 const topology = national.topology;
 const collection = feature(topology, Object.values(topology.objects)[0] as any) as any;
@@ -25,7 +25,7 @@ const counties = COUNTY_KEYS.map(c => {
   const inset = islandKeys.indexOf(c.key);
   const y = 97 + inset * 88;
   const path = geoPath(inset < 0 ? projection : geoMercator().fitExtent([[17,y],[74,y+38]], f));
-  const [x, cy] = path.centroid(f);
+  path.digits(1);
   const race = c.code.replaceAll('-','').slice(0,5) + '-0';
   const winner = area.race?.candidates.find(p => p.elected);
   const result = summarizeCount(snapshot[race as keyof typeof snapshot]);
@@ -33,11 +33,8 @@ const counties = COUNTY_KEYS.map(c => {
     name: winner?.name ?? '未收錄', party: normalizeParty(winner?.partyName ?? '未收錄'),
     votes: winner?.votes ?? null, share: winner?.share ?? null, note: '2022 縣市長選舉結果', time: ''
   };
-  return { county:c.name, race, inset, x, y:cy, path:path(f)!, result, previous,
-    href: countyPagePath(c.key) + '#counts', historyHref: '/elections/2022/#county-' + c.code };
+  return { code:c.code, county:c.name, race, inset, path:path(f)!, result, previous,
+    href: countyPagePath(c.key) + '#county-comparison', historyHref: '/elections/2022/#county-' + c.code };
 });
 ---
-<SectionHead text={compare ? '兩屆政黨版圖' : '縣市長領先地圖'} id="atlas-title" />
-<nav class="atlas-nav" aria-label="縣市長地圖模式"><a aria-current={!compare ? "page" : undefined} href="/elections/#atlas-title">2026 開票</a><a aria-current={compare ? "page" : undefined} href="/elections/compare/#atlas-title">2022／2026 對比</a></nav>
-<ResultAtlas client:load {compare} {counties} />
-<style>.atlas-nav{display:flex;gap:18px}.atlas-nav a{padding-bottom:4px}.atlas-nav [aria-current]{font-weight:800;text-decoration:none;border-bottom:2px solid var(--accent)}</style>
+<ResultAtlas client:visible {compare} {counties} {focusCode} />

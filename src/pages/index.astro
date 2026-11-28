@@ -1,4 +1,5 @@
 ---
+import CountyResultsMap from "../components/CountyResultsMap.astro";
 import Base from "../layouts/Base.astro";
 import OfficialTable from "../components/OfficialTable.svelte";
 import TitleCard from "../components/TitleCard.astro";
@@ -47,6 +48,7 @@ const jsonLd = [
 ---
 <Base title="政治人物背景資料庫" description={desc}>
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  <CountyResultsMap />
   <section class="lead" aria-label="2026 九合一選舉專題">
     <TitleCard as="h2" vertical="第壱話" lines={["九合一選舉", "全國開票"]} href="/elections/" variant="feature" />
     <div class="lead-text">
