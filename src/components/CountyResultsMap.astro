@@ -26,6 +26,9 @@ const counties = COUNTY_KEYS.map(c => {
   const y = 97 + inset * 88;
   const path = geoPath(inset < 0 ? projection : geoMercator().fitExtent([[17,y],[74,y+38]], f));
   path.digits(1);
+  const [[left, top], [right, bottom]] = path.bounds(f);
+  const pad = Math.max(right-left,bottom-top)*0.08;
+  const bounds = [left-pad,top-pad,right-left+2*pad,bottom-top+2*pad].join(' ');
   const race = c.code.replaceAll('-','').slice(0,5) + '-0';
   const winner = area.race?.candidates.find(p => p.elected);
   const result = summarizeCount(snapshot[race as keyof typeof snapshot]);
@@ -33,7 +36,7 @@ const counties = COUNTY_KEYS.map(c => {
     name: winner?.name ?? '未收錄', party: normalizeParty(winner?.partyName ?? '未收錄'),
     votes: winner?.votes ?? null, share: winner?.share ?? null, note: '2022 縣市長選舉結果', time: ''
   };
-  return { code:c.code, county:c.name, race, inset, path:path(f)!, result, previous,
+  return { code:c.code, county:c.name, race, inset, bounds, path:path(f)!, result, previous,
     href: countyPagePath(c.key) + '#county-comparison', historyHref: '/elections/2022/#county-' + c.code };
 });
 ---
