@@ -1,0 +1,71 @@
+---
+import '../../../styles/tokens.css';
+import '@fontsource-variable/noto-serif-tc';
+import '@fontsource-variable/public-sans/wght.css';
+import CountyResultsMap from '../../../components/CountyResultsMap.astro';
+import { squashStyle } from '../../../lib/squash';
+const title = '地方選舉開票專輯｜2022・2026｜政治人物背景資料庫';
+const description = '從兩屆縣市長版圖，查閱全臺 22 縣市的當選人、領先者與得票。';
+const canonical = new URL(Astro.url.pathname, Astro.site ?? Astro.url);
+---
+<!doctype html>
+<html lang="zh-Hant" data-theme="dark">
+  <head>
+    <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+    <title>{title}</title><meta name="description" content={description}/><link rel="canonical" href={canonical}/>
+    <meta property="og:type" content="website"/><meta property="og:locale" content="zh_TW"/><meta property="og:title" content={title}/><meta property="og:description" content={description}/><meta property="og:url" content={canonical}/><meta property="og:image" content={new URL('/og/elections-2026.png',canonical)}/>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
+  </head>
+  <body>
+    <a class="skip-link" href="#atlas-title">跳至選舉地圖</a>
+    <div class="shell">
+      <header class="mast"><a href="/">政治人物背景資料庫</a><a href="/elections/">選舉總覽 ↗</a></header>
+      <main>
+        <section class="cover" aria-labelledby="cover-title">
+          <div class="cover-copy">
+            <p class="years">2022 <span>／</span> 2026</p>
+            <h1 id="cover-title"><span class="sq" style={squashStyle('地方選舉',.61)}>地方選舉</span><br/><span class="sq" style={squashStyle('開票專輯',.61)}>開票專輯</span></h1>
+            <nav aria-label="專輯內容"><a href="#atlas-title">進入全國雙圖 ↓</a><a href="#comparison-table">逐縣市得票 ↓</a></nav>
+          </div>
+          <div class="cover-art" aria-hidden="true"><span>26</span></div>
+        </section>
+        <CountyResultsMap compare />
+      </main>
+      <footer><a href="/elections/2022/">2022 選舉結果</a><a href="/elections/">2026 選舉總覽</a><a href="https://vote.cec.gov.tw/2026-local/zh-TW/indexP.html">中選會計票表 ↗</a></footer>
+    </div>
+    <script>
+      const panel = document.querySelector('.national');
+      if (panel && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const observer = new IntersectionObserver(entries => {
+          if (entries.some(entry => entry.isIntersecting)) {
+            panel.classList.add('map-intro');
+            observer.disconnect();
+          }
+        }, {threshold:0.08});
+        observer.observe(panel);
+      }
+    </script>
+  </body>
+</html>
+<style>
+  body{margin:0;background:#100e14;color:#fff4e7}.shell{max-width:1370px;margin:auto;padding:0 clamp(14px,4vw,64px) 32px}
+  .mast,footer{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:18px 0;border-bottom:1px solid #584658}
+  .mast a,footer a{color:inherit;text-decoration:none}.mast a:first-child{font:900 23px var(--serif)}a:hover{text-decoration:underline}
+  .cover{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);position:relative;isolation:isolate;overflow:hidden;background:#18141e;border-bottom:5px solid #ff7950;margin:18px 0 32px}
+  .cover-copy{z-index:1;padding:clamp(22px,4vw,56px)}.years{margin:0 0 14px;color:#ff9974;font:800 17px var(--sans);letter-spacing:.18em}.years span{color:#9b759c}
+  h1{font:900 clamp(68px,8.3vw,126px)/.91 var(--serif);margin:0}
+  nav{display:flex;gap:12px 22px;flex-wrap:wrap;margin:24px 0 0}nav a{color:#c9e9a3;text-decoration-thickness:1px;text-underline-offset:5px}
+  .cover-art{position:relative;display:grid;place-items:center;background:repeating-linear-gradient(115deg,#49304e 0 15%,#604368 15% 18%,#342438 18% 40%);clip-path:polygon(25% 0,100% 0,100% 100%,0 100%);overflow:hidden}
+  .cover-art span{font:900 clamp(115px,22vw,325px)/1 var(--serif);letter-spacing:-.13em;color:#291d30;-webkit-text-stroke:1px #d3abcf;transform:translate(-2%,5%)}
+  .cover-art::after{content:"";position:absolute;bottom:0;right:0;width:62%;height:10px;background:repeating-linear-gradient(120deg,#ff7950 0 10px,#17121b 10px 18px)}
+  footer{justify-content:flex-start;border-block:1px solid #584658;margin:32px 0 0;font-size:14px}
+  @media(prefers-reduced-motion:no-preference){
+    .cover-copy{animation:title-in .48s ease-out both}.cover-art{animation:shutter .7s cubic-bezier(.16,1,.3,1) both}
+    :global(.map-intro .tile-map a g){animation:cell-in .42s ease-out backwards;animation-delay:var(--tile-delay)}
+    :global(.tile-map .tile){transition:fill .16s,stroke .16s}
+    @keyframes cell-in{from{opacity:.1}to{opacity:1}}
+    @keyframes title-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+    @keyframes shutter{from{clip-path:polygon(100% 0,100% 0,100% 100%,100% 100%)}to{clip-path:polygon(25% 0,100% 0,100% 100%,0 100%)}}
+  }
+  @media(max-width:620px){.cover{grid-template-columns:minmax(0,1fr) 28%}.cover-copy{padding:22px 12px}.cover-art span{transform:rotate(-90deg);font-size:100px}.mast a:first-child{font-size:18px}nav{font-size:14px}}
+</style>

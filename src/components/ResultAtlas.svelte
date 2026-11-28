@@ -58,7 +58,7 @@
         class:highlight={hovered===c.code} onpointerenter={()=>hovered=c.code} onpointerleave={()=>hovered=''}
         onfocus={()=>hovered=c.code} onblur={()=>hovered=''} style:--hue={partyColor(r.party)}>
         <title>{c.county} · {r.name} · {r.party} · {r.share?.toFixed(2) ?? '—'}%</title>
-        <g transform={'translate('+xy[0]*74+' '+xy[1]*56+')'}>
+        <g style:--tile-delay={(xy[1]*30)+'ms'} transform={'translate('+xy[0]*74+' '+xy[1]*56+')'}>
           <path class="tile" d="M0 -35 34 -18 34 18 0 35 -34 18 -34 -18Z"/>
           <path class="stripe" d="M-20 -22 0 -32 20 -22" fill="none"/>
           <text y="-2" class="county-label">{c.county}</text>
@@ -73,7 +73,7 @@
   <figure class="silhouette"><figcaption>縣市長選舉<span>兩屆對照</span></figcaption>
     <svg viewBox={selected.bounds} aria-label={selected.county+'行政區輪廓'}><path d={selected.path}/></svg></figure>
   <div class="county-story">
-    <a href="/elections/#atlas-title" class="meta">← 全國雙圖</a>
+    <a href="/elections/#atlas-title" class="meta">← 全國雙圖</a> · <a class="meta" href="/elections/2026/special/#atlas-title">開票專輯</a>
     <h2 id="focus-name"><span class="sq" style={squashStyle(selected.county,.68)}>{selected.county}</span></h2>
     <div class="duel">
     {#each years as year}
