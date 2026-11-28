@@ -69,7 +69,7 @@
   </svg>
 {/snippet}
 {#if selected}
-<section class="county-focus" id="county-comparison" aria-labelledby="focus-name">
+<section class="county-focus eva" id="county-comparison" aria-labelledby="focus-name">
   <figure class="silhouette"><figcaption>縣市長選舉<span>兩屆對照</span></figcaption>
     <svg viewBox={selected.bounds} aria-label={selected.county+'行政區輪廓'}><path d={selected.path}/></svg></figure>
   <div class="county-story">
@@ -94,8 +94,8 @@
   </div>
 </section>
 {:else}
-<section class="national" aria-labelledby="atlas-title">
-  <div class="heading"><h2 class="tcard" id="atlas-title"><span class="tcard-v">選舉特輯</span><span class="sq" style={squashStyle('縣市長版圖',.64)}>縣市長版圖</span></h2><p>每格一縣市。點選姓名，查看兩屆得票。</p></div>
+<section class="national eva" aria-labelledby="atlas-title">
+  <div class="heading"><h2 class="tcard" id="atlas-title"><span class="tcard-v">選舉特輯</span><span class="sq" style={squashStyle('縣市長版圖',.54)}>縣市長版圖</span></h2><p>每格一縣市。點選姓名，查看兩屆得票。</p></div>
   <fieldset class="year-picker"><legend class="sr-only">選擇地圖年份</legend>
     <label><input type="radio" name="atlas-year" value="2022" />2022 當選</label>
     <label><input type="radio" name="atlas-year" value="2026" checked />2026 領先</label>
@@ -166,13 +166,44 @@
   .county-story{padding:clamp(16px,3vw,34px)}.county-story h2{font:900 clamp(44px,5vw,76px)/1.12 var(--serif);margin:8px 0 16px}
   .duel article{border-top:4px solid var(--party);padding:8px 0}.duel h3{font:900 clamp(25px,3.2vw,48px)/1.4 var(--serif)}.track{height:4px;background:var(--line);margin:10px 0}.track i{display:block;height:100%;background:var(--party)}.score{font-size:clamp(26px,3vw,43px)}
   nav{justify-content:start;margin-top:12px}.compare-results h2{margin:24px 0}
+  .eva {
+    --screen:#15121a; --screen-ink:#fff5e9; --signal:#ff764c; --lit:#c1e78c;
+    --frame:#534458; --muted-screen:#c5bac9;
+  }
+  .national,.county-focus {background:var(--screen);color:var(--screen-ink);border:1px solid var(--frame)}
+  .heading {position:relative;isolation:isolate;overflow:hidden;align-items:end;margin:0;padding:clamp(16px,2.7vw,34px);border:0;border-bottom:4px solid var(--signal)}
+  .heading::before {content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(117deg,transparent 54%,#302336 54%,#302336 68%,#4d3459 68%,#4d3459 70%,transparent 70%)}
+  .heading::after,.silhouette::after {content:"";position:absolute;right:0;top:0;width:24%;height:8px;background:repeating-linear-gradient(120deg,var(--signal) 0 8px,transparent 8px 13px)}
+  .heading h2 {background:none;color:var(--screen-ink);padding:0;gap:10px;font-size:clamp(60px,8.6vw,124px)}
+  .heading .tcard-v {color:var(--signal);font-size:clamp(13px,1.6vw,21px)}
+  .heading p {color:var(--muted-screen);max-width:15em}
+  .maps {gap:1px;background:var(--frame);padding-bottom:1px}
+  .maps figure {position:relative;background:var(--screen);border:0;padding:14px clamp(8px,2vw,24px) 4px}
+  .maps figcaption {color:var(--screen-ink);border-bottom:1px solid var(--frame);padding:0 0 7px}
+  .maps figcaption strong {color:var(--signal);font-size:clamp(46px,5vw,74px)}
+  .maps figcaption b {color:var(--screen-ink);padding:2px 12px 3px 22px;background:#49364f;clip-path:polygon(12px 0,100% 0,100% 100%,0 100%)}
+  .maps figure:last-child figcaption b {background:var(--lit);color:var(--screen)}
+  .tile-map {background-image:radial-gradient(#4a3a4c .65px,transparent .85px);background-size:12px 12px}
+  .tile {fill:color-mix(in srgb,var(--hue) 46%,var(--screen));stroke:color-mix(in srgb,var(--hue) 75%,#fff);stroke-width:1.1}
+  .stripe {stroke:color-mix(in srgb,var(--hue) 75%,#fff)}
+  .tile-map text {fill:var(--screen-ink)}
+  .highlight .tile,.tile-map a:focus-visible .tile {fill:#4b3b50;stroke:var(--lit);stroke-width:3}
+  .keys,.map-end,.national>.meta {padding-inline:clamp(12px,2vw,24px);color:var(--muted-screen)}
+  .national>.meta {padding-bottom:12px}.map-end{border-color:var(--frame)}
+  .map-end select,.county-story select {background:var(--screen);color:var(--screen-ink);border:1px solid var(--frame)}
+  .county-focus {border-top:4px solid var(--signal)}
+  .silhouette {position:relative;overflow:hidden;background:linear-gradient(119deg,#201725 62%,#44314e 62%,#44314e 76%,#2d2132 76%);color:var(--screen-ink)}
+  .silhouette figcaption span,.county-story h2 {color:var(--signal)}
+  .silhouette svg {fill:#d4bdde;filter:drop-shadow(3px 4px 0 #654b71)}
+  .county-story .meta {color:var(--muted-screen)}.county-story .track{background:var(--frame)}
+  .county-story b,.county-story nav {color:var(--screen-ink)}
   .year-picker{display:none}
   @media(max-width:760px){
-    .year-picker{display:flex;border:0;margin:0 0 12px;padding:0}
-    .year-picker label{position:relative;flex:1;text-align:center;border:1px solid var(--fg);font:800 15px var(--serif);padding:10px;cursor:pointer}
-    .year-picker label:has(:checked){background:var(--block-bg);color:var(--block-fg)}
+    .year-picker{display:flex;border:0;margin:12px;padding:0}
+    .year-picker label{position:relative;flex:1;text-align:center;border:1px solid var(--frame);font:800 15px var(--serif);padding:10px;cursor:pointer}
+    .year-picker label:has(:checked){background:var(--lit);color:var(--screen)}
     .year-picker input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
     .year-picker label:focus-within{outline:2px solid var(--accent);outline-offset:2px}
     .national:has(input[value="2026"]:checked) .maps figure:first-child,.national:has(input[value="2022"]:checked) .maps figure:last-child{display:none}
-    .maps{grid-template-columns:1fr;gap:18px}.tile-map{max-height:465px}.heading{gap:5px}.heading p{padding:4px 0}.county-focus{grid-template-columns:1fr}.silhouette{flex-direction:row;gap:12px;padding:12px 16px}.silhouette figcaption{display:grid;gap:5px}.silhouette svg{height:85px;width:48%}.county-story{padding:16px 0}.duel{gap:12px}}
+    .maps{grid-template-columns:1fr;gap:18px}.tile-map{max-height:465px}.heading{gap:5px}.heading p{padding:4px 0;max-width:none}.county-focus{grid-template-columns:1fr}.silhouette{flex-direction:row;gap:12px;padding:12px 16px}.silhouette figcaption{display:grid;gap:5px}.silhouette svg{height:85px;width:48%}.county-story{padding:16px}.duel{gap:12px}}
 </style>
