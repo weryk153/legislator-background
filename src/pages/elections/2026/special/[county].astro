@@ -1,0 +1,13 @@
+---
+import ElectionSpecial from '../../../../layouts/ElectionSpecial.astro';
+import CountyResultsMap from '../../../../components/CountyResultsMap.astro';
+import { COUNTY_KEYS } from '../../../../lib/countyKeys';
+
+export function getStaticPaths() {
+  return COUNTY_KEYS.map(county => ({ params: { county: county.key }, props: { county } }));
+}
+const { county } = Astro.props;
+---
+<ElectionSpecial title={county.name+'縣市長得票對照｜選舉特輯'} description={county.name+'的 2022 縣市長當選人與 2026 領先者、兩屆得票率及票數。'} skipHref="#county-comparison">
+  <CountyResultsMap feature focusCode={county.code} />
+</ElectionSpecial>

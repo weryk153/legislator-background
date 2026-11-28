@@ -1,7 +1,7 @@
 ---
 import { readFileSync } from 'node:fs';
 import { geoMercator, geoPath } from 'd3-geo';
-import { feature } from 'topojson-client';
+import { feature as topologyFeature } from 'topojson-client';
 import { clipFarExclaves } from '../lib/mapExclaves';
 import { COUNTY_KEYS, countyPagePath } from '../lib/countyKeys';
 import { normalizeParty } from '../lib/partyNames';
@@ -11,10 +11,10 @@ import snapshot from '../data/election-counts-2026.json';
 import ResultAtlas from './ResultAtlas.svelte';
 
 
-const { compare = false, tableOnly = false, focusCode = "" } = Astro.props as { compare?: boolean; tableOnly?: boolean; focusCode?: string };
+const { feature = false, compare = false, tableOnly = false, focusCode = "" } = Astro.props as { feature?: boolean; compare?: boolean; tableOnly?: boolean; focusCode?: string };
 const national = JSON.parse(readFileSync('public/data/map/national.json','utf8'));
 const topology = national.topology;
-const collection = feature(topology, Object.values(topology.objects)[0] as any) as any;
+const collection = topologyFeature(topology, Object.values(topology.objects)[0] as any) as any;
 const shapes = collection.features.map(clipFarExclaves);
 const islandKeys = ['lienchiang','kinmen','penghu'];
 const mainland = shapes.filter((f: any) => !['連江縣','金門縣','澎湖縣'].includes(f.properties.key));
@@ -37,7 +37,8 @@ const counties = COUNTY_KEYS.map(c => {
     votes: winner?.votes ?? null, share: winner?.share ?? null, note: '2022 縣市長選舉結果', time: ''
   };
   return { code:c.code, county:c.name, race, inset, bounds, path:path(f)!, result, previous,
-    href: countyPagePath(c.key) + '#county-comparison', historyHref: '/elections/2022/#county-' + c.code };
+    generalHref: countyPagePath(c.key),
+    href: feature ? '/elections/2026/special/' + c.key + '/' : countyPagePath(c.key) + '#county-comparison', historyHref: '/elections/2022/#county-' + c.code };
 });
 ---
-<ResultAtlas client:visible {compare} {tableOnly} {counties} {focusCode} />
+<ResultAtlas client:visible {feature} {compare} {tableOnly} {counties} {focusCode} />

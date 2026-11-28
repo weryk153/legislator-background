@@ -4,9 +4,9 @@
   import { onMount } from 'svelte';
   import { partyColor, summarizeCount, type CountyResult } from '../lib/countyResult';
   interface County {
-    code:string; county:string; race:string; inset:number; bounds:string; path:string; href:string; historyHref:string; previous:CountyResult; result:CountyResult;
+    code:string; county:string; race:string; inset:number; bounds:string; path:string; href:string; generalHref:string; historyHref:string; previous:CountyResult; result:CountyResult;
   }
-  let {compare, counties, focusCode, tableOnly}: {tableOnly:boolean; compare:boolean; counties:County[]; focusCode:string} = $props();
+  let {feature, compare, counties, focusCode, tableOnly}: {feature:boolean; tableOnly:boolean; compare:boolean; counties:County[]; focusCode:string} = $props();
   let updates = $state<Record<string, CountyResult>>({});
   let failed = $state<Record<string, boolean>>({});
   const areas = $derived(counties.map(c => ({...c, result:updates[c.race] ?? c.result})));
@@ -83,13 +83,13 @@
     <svg viewBox={selected.bounds} aria-label={selected.county+'行政區輪廓'}><path d={selected.path}/></svg></figure>
   <div class="county-story">
     <a href="/elections/2026/special/#atlas-title" class="meta">← 選舉特輯全國雙圖</a>
-    <h2 id="focus-name"><span class="sq" style={squashStyle(selected.county,.68)}>{selected.county}</span></h2>
+    <svelte:element this={feature ? 'h1' : 'h2'} id="focus-name"><span class="sq" style={squashStyle(selected.county,.68)}>{selected.county}</span></svelte:element>
     <div class="duel">
     {#each years as year}
       {@const r = values(selected,year)}
       <article style:--party={partyColor(r.party)}>
         <b>{year} {year===2022 ? '當選' : '領先'}</b>
-        <h3><a href={year===2022 ? selected.historyHref : '#counts'}>{r.name}</a></h3>
+        <h3>{#if feature}{r.name}{:else}<a href={year===2022 ? selected.historyHref : '#counts'}>{r.name}</a>{/if}</h3>
         <p>{r.party}</p><div class="track"><i style:width={(r.share ?? 0)+'%'}></i></div>
         <strong class="score">{r.share?.toFixed(2) ?? '—'}%</strong>
         <p class="meta">{r.votes===null ? '—' : fmt.format(r.votes)} 票</p>
@@ -97,7 +97,7 @@
     {/each}
     </div>
     <p class="meta">2026 · {selected.result.note} · {selected.result.time}{failed[selected.race] ? ' · 暫顯上次資料' : ''}</p>
-    <nav><a href="#counts">完整開票 ↓</a><a href="#council-title">議員選區 ↓</a>
+    <nav><a href={selected.generalHref+'#counts'}>完整開票 {feature ? '↗' : '↓'}</a><a href={selected.generalHref+'#council-title'}>議員選區 {feature ? '↗' : '↓'}</a>
       <label>其他縣市 <select onchange={e=>{if(e.currentTarget.value)location.assign(e.currentTarget.value)}}><option value="">選擇縣市</option>{#each areas.filter(c=>c.code !== focusCode) as c}<option value={c.href}>{c.county}</option>{/each}</select></label>
     </nav>
   </div>
@@ -133,7 +133,7 @@
   <table><thead><tr><th scope="col">縣市</th><th scope="col">2022 當選</th><th scope="col">2026 領先</th></tr></thead>
     <tbody>{#each areas as c}<tr id={'compare-'+c.race}>
       <th scope="row">{c.county}</th>
-      {#each [c.previous,c.result] as r,i}<td><a href={i === 0 ? c.historyHref : c.href}><strong>{r.name}</strong></a><small><i style:background={partyColor(r.party)}></i>{r.party}</small>{r.share?.toFixed(2) ?? '—'}%<small>{r.votes === null ? '—' : fmt.format(r.votes)} 票</small>{#if i===1}<small>{r.note}<br/>{r.time}{failed[c.race] ? ' · 暫顯上次資料' : ''}</small>{/if}</td>{/each}
+      {#each [c.previous,c.result] as r,i}<td><a href={!feature && i === 0 ? c.historyHref : c.href}><strong>{r.name}</strong></a><small><i style:background={partyColor(r.party)}></i>{r.party}</small>{r.share?.toFixed(2) ?? '—'}%<small>{r.votes === null ? '—' : fmt.format(r.votes)} 票</small>{#if i===1}<small>{r.note}<br/>{r.time}{failed[c.race] ? ' · 暫顯上次資料' : ''}</small>{/if}</td>{/each}
     </tr>{/each}</tbody>
   </table>
 </section>
@@ -172,7 +172,7 @@
   .silhouette{display:flex;flex-direction:column;align-items:center;justify-content:space-between;background:var(--block-bg);color:var(--block-fg);padding:20px}
   .silhouette figcaption{display:flex;justify-content:space-between;width:100%;font:800 16px var(--serif)}.silhouette figcaption span{color:var(--block-accent)}
   .silhouette svg{width:82%;height:220px;margin:auto;fill:currentColor}
-  .county-story{padding:clamp(16px,3vw,34px)}.county-story h2{font:900 clamp(44px,5vw,76px)/1.12 var(--serif);margin:8px 0 16px}
+  .county-story{padding:clamp(16px,3vw,34px)}#focus-name{font:900 clamp(44px,5vw,76px)/1.12 var(--serif);margin:8px 0 16px}
   .duel article{border-top:4px solid var(--party);padding:8px 0}.duel h3{font:900 clamp(25px,3.2vw,48px)/1.4 var(--serif)}.track{height:4px;background:var(--line);margin:10px 0}.track i{display:block;height:100%;background:var(--party)}.score{font-size:clamp(26px,3vw,43px)}
   nav{justify-content:start;margin-top:12px}.compare-results h2{margin:24px 0}
   .eva {
@@ -208,7 +208,7 @@
   .map-end select,.county-story select {background:var(--screen);color:var(--screen-ink);border:1px solid var(--frame)}
   .county-focus {border-top:4px solid var(--signal)}
   .silhouette {position:relative;overflow:hidden;background:linear-gradient(119deg,#201725 62%,#44314e 62%,#44314e 76%,#2d2132 76%);color:var(--screen-ink)}
-  .silhouette figcaption span,.county-story h2 {color:var(--signal)}
+  .silhouette figcaption span,#focus-name {color:var(--signal)}
   .silhouette svg {fill:#d4bdde;filter:drop-shadow(3px 4px 0 #654b71)}
   .county-story .meta {color:var(--muted-screen)}.county-story .track{background:var(--frame)}
   .county-story b,.county-story nav {color:var(--screen-ink)}
