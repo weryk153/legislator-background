@@ -8,11 +8,17 @@ import { normalizeParty } from '../lib/partyNames';
 import { summarizeCount } from '../lib/countyResult';
 import type { MapArea } from '../lib/mapTypes';
 import snapshot from '../data/election-counts-2026.json';
+import { loadOfficials } from '../lib/data';
+import { candidatePhotoCredits } from '../lib/candidatePhotos';
+import type { ChiefRace } from '../lib/candidateTypes';
 import ResultAtlas from './ResultAtlas.svelte';
 
 
 const { feature = false, compare = false, tableOnly = false, focusCode = "" } = Astro.props as { feature?: boolean; compare?: boolean; tableOnly?: boolean; focusCode?: string };
 const national = JSON.parse(readFileSync('public/data/map/national.json','utf8'));
+const roster: ChiefRace[] = compare ? JSON.parse(readFileSync('public/data/candidates/2026/national.json','utf8')).races : [];
+const officials = new Map((compare ? await loadOfficials() : []).map(o => [o.slug, o]));
+const credits = candidatePhotoCredits();
 const topology = national.topology;
 const collection = topologyFeature(topology, Object.values(topology.objects)[0] as any) as any;
 const shapes = collection.features.map(clipFarExclaves);
@@ -36,7 +42,14 @@ const counties = COUNTY_KEYS.map(c => {
     name: winner?.name ?? '未收錄', party: normalizeParty(winner?.partyName ?? '未收錄'),
     votes: winner?.votes ?? null, share: winner?.share ?? null, note: '2022 縣市長選舉結果', time: ''
   };
-  return { code:c.code, county:c.name, race, inset, bounds, path:path(f)!, result, previous,
+  const candidates = roster.find(r => r.countyCode === c.code)?.candidates ?? [];
+  const portraits = Object.fromEntries([area.chief, ...candidates].flatMap(person => {
+    if (!person?.slug) return [];
+    const official = officials.get(person.slug);
+    if (!official?.photoUrl || official.name !== person.name) return [];
+    return [[person.name, {src: official.photoUrl, credit: credits.get(person.slug)}]];
+  }));
+  return { portraits, code:c.code, county:c.name, race, inset, bounds, path:path(f)!, result, previous,
     generalHref: countyPagePath(c.key),
     href: feature ? '/elections/2026/special/' + c.key + '/' : countyPagePath(c.key) + '#county-comparison', historyHref: '/elections/2022/#county-' + c.code };
 });

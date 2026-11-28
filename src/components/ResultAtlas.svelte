@@ -4,6 +4,7 @@
   import { onMount } from 'svelte';
   import { partyColor, summarizeCount, type CountyResult } from '../lib/countyResult';
   interface County {
+    portraits:Record<string,{src:string; credit?:{author:string;license:string;commonsUrl:string}}>;
     code:string; county:string; race:string; inset:number; bounds:string; path:string; href:string; generalHref:string; historyHref:string; previous:CountyResult; result:CountyResult;
   }
   let {feature, compare, counties, focusCode, tableOnly}: {feature:boolean; tableOnly:boolean; compare:boolean; counties:County[]; focusCode:string} = $props();
@@ -184,12 +185,28 @@
   <table><thead><tr><th scope="col">縣市</th><th scope="col">2022 當選</th><th scope="col">2026 領先</th></tr></thead>
     <tbody>{#each areas as c}<tr id={'compare-'+c.race}>
       <th scope="row">{c.county}</th>
-      {#each [c.previous,c.result] as r,i}<td><a href={!feature && i === 0 ? c.historyHref : c.href}><strong>{r.name}</strong></a><small><i style:background={partyColor(r.party)}></i>{r.party}</small>{r.share?.toFixed(2) ?? '—'}%<small>{r.votes === null ? '—' : fmt.format(r.votes)} 票</small>{#if i===1}<small>{r.note}<br/>{r.time}{failed[c.race] ? ' · 暫顯上次資料' : ''}</small>{/if}</td>{/each}
+      {#each [c.previous,c.result] as r,i}
+        {@const portrait = c.portraits[r.name]}
+        <td><div class="result-person">{#if portrait}<img src={portrait.src} width="56" height="70" alt="" loading="lazy" />{/if}<div><a href={!feature && i === 0 ? c.historyHref : c.href}><strong>{r.name}</strong></a><small><i style:background={partyColor(r.party)}></i>{r.party}</small>{r.share?.toFixed(2) ?? '—'}%<small>{r.votes === null ? '—' : fmt.format(r.votes)} 票</small>{#if i===1}<small>{r.note}<br/>{r.time}{failed[c.race] ? ' · 暫顯上次資料' : ''}</small>{/if}</div></div></td>{/each}
     </tr>{/each}</tbody>
   </table>
+  {#if areas.some(c => [c.previous,c.result].some(r => c.portraits[r.name]?.credit))}
+    <details class="photo-credits"><summary>候選人照片來源</summary>
+      {#each areas as c}
+        {#each [...new Set([c.previous.name,c.result.name])] as name}
+          {@const credit = c.portraits[name]?.credit}
+          {#if credit}<p>{name} · {credit.author} · <a href={credit.commonsUrl}>{credit.license}</a></p>{/if}
+        {/each}
+      {/each}
+    </details>
+  {/if}
 </section>
 {/if}
 <style>
+  .result-person {display:flex;align-items:flex-start;gap:12px}
+  .result-person img {flex:none;object-fit:cover;object-position:center 20%;border:1px solid var(--line)}
+  .photo-credits {margin-top:12px;font-size:13px;color:var(--muted)}
+  @media(max-width:620px){.result-person{flex-direction:column;gap:5px}.result-person img{width:40px;height:50px}}
   .changed {display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:baseline;margin:1rem 0}
   .changed a{text-decoration:underline;text-underline-offset:3px}
   table { border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums; }
