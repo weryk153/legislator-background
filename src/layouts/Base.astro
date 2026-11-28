@@ -1,4 +1,5 @@
 ---
+import MainNav from "../components/MainNav.astro";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import "../styles/tokens.css";
@@ -32,16 +33,6 @@ const dates = dataFreshness(dataMeta, candidateRoster, countyRosters);
 const SITE_NAME = "政治人物背景資料庫";
 const path = Astro.url.pathname;
 const isHome = path === "/";
-// 主選單包含獨立數據排行入口。
-const NAV = [
-  { href: "/", label: "總覽", match: (p: string) => p === "/" },
-  { href: "/daily/", label: "每日快報", match: (p: string) => p.startsWith("/daily/") },
-  { href: "/elections/", label: "九合一選舉", match: (p: string) => p.startsWith("/elections") },
-  { href: "/rankings/", label: "數據排行", match: (p: string) => p.startsWith("/rankings") },
-  { href: "/donors/", label: "政治獻金", match: (p: string) => p.startsWith("/donors") },
-  { href: "/graph/", label: "關係圖", match: (p: string) => p.startsWith("/graph") },
-  { href: "/about/", label: "關於", match: (p: string) => p.startsWith("/about") },
-];
 // 保留壓扁特粗明朝報頭；窄螢幕預留兩側槽寬與主題切換鈕。
 const mastStyle = fitStyle(SITE_NAME, 0.62, 64, 94);
 ---
@@ -101,9 +92,7 @@ const mastStyle = fitStyle(SITE_NAME, 0.62, 64, 94);
           </button>
         </div>
       </div>
-      <nav class="nav" aria-label="主選單">
-        {NAV.map((n) => <a href={n.href} aria-current={n.match(path) ? "page" : undefined}>{n.label}</a>)}
-      </nav>
+      <MainNav />
     </header>
 
     <main id="main" class="wrap main">
@@ -144,10 +133,6 @@ const mastStyle = fitStyle(SITE_NAME, 0.62, 64, 94);
       a.mast-name:hover .sq { text-decoration: underline; text-decoration-thickness: 3px; }
       .mast-side { display: flex; align-items: flex-end; gap: 12px; }
       .mast-date { margin: 0; font-size: var(--t-xs); color: var(--muted); text-align: right; line-height: 1.5; display: flex; flex-direction: column; }
-      .nav { display: flex; flex-wrap: wrap; gap: 4px 18px; padding: 6px 0; border-bottom: 1px solid var(--fg); font-size: 0.8125rem; font-weight: 700; }
-      .nav a { color: var(--muted); padding: 3px 7px; }
-      .nav a:hover, .nav a[aria-current="page"] { color: var(--fg); }
-      .nav a[aria-current="page"] { background: var(--block-bg); color: var(--block-fg); }
       .toggle {
         display: inline-flex; align-items: center; justify-content: center;
         width: 34px; height: 34px; padding: 0; flex: none;
@@ -159,8 +144,6 @@ const mastStyle = fitStyle(SITE_NAME, 0.62, 64, 94);
       @media (max-width: 560px) {
         /* 窄螢幕報頭放不下日期欄；資料更新日另在頁尾顯示，讀者仍看得到資料新舊。 */
         .mast-date { display: none; }
-        .nav { gap: 4px 6px; font-size: 12px; }
-        .nav a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; }
         .toggle { width: 44px; height: 44px; }
       }
       .ic-moon { display: none; }

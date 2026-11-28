@@ -2,6 +2,7 @@
 import '../../../styles/tokens.css';
 import '@fontsource-variable/noto-serif-tc';
 import '@fontsource-variable/public-sans/wght.css';
+import MainNav from '../../../components/MainNav.astro';
 import CountyResultsMap from '../../../components/CountyResultsMap.astro';
 import { squashStyle } from '../../../lib/squash';
 const title = '地方選舉開票專輯｜2022・2026｜政治人物背景資料庫';
@@ -20,6 +21,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? Astro.url);
     <a class="skip-link" href="#atlas-title">跳至選舉地圖</a>
     <div class="shell">
       <header class="mast"><a href="/">政治人物背景資料庫</a><a href="/elections/">選舉總覽 ↗</a></header>
+      <MainNav />
       <main>
         <section class="cover" aria-labelledby="cover-title">
           <div class="cover-copy">

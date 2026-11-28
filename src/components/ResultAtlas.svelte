@@ -6,7 +6,7 @@
   interface County {
     code:string; county:string; race:string; inset:number; bounds:string; path:string; href:string; historyHref:string; previous:CountyResult; result:CountyResult;
   }
-  let {compare, counties, focusCode}: {compare:boolean; counties:County[]; focusCode:string} = $props();
+  let {compare, counties, focusCode, tableOnly}: {tableOnly:boolean; compare:boolean; counties:County[]; focusCode:string} = $props();
   let updates = $state<Record<string, CountyResult>>({});
   let failed = $state<Record<string, boolean>>({});
   const areas = $derived(counties.map(c => ({...c, result:updates[c.race] ?? c.result})));
@@ -82,7 +82,7 @@
   <figure class="silhouette"><figcaption>縣市長選舉<span>兩屆對照</span></figcaption>
     <svg viewBox={selected.bounds} aria-label={selected.county+'行政區輪廓'}><path d={selected.path}/></svg></figure>
   <div class="county-story">
-    <a href="/elections/#atlas-title" class="meta">← 全國雙圖</a> · <a class="meta" href="/elections/2026/special/#atlas-title">開票專輯</a>
+    <a href="/elections/2026/special/#atlas-title" class="meta">← 選舉特輯全國雙圖</a>
     <h2 id="focus-name"><span class="sq" style={squashStyle(selected.county,.68)}>{selected.county}</span></h2>
     <div class="duel">
     {#each years as year}
@@ -102,7 +102,7 @@
     </nav>
   </div>
 </section>
-{:else}
+{:else if !tableOnly}
 <section class="national eva" aria-labelledby="atlas-title">
   <div class="heading"><h2 class="tcard" id="atlas-title"><span class="tcard-v">選舉特輯</span><span class="sq" style={squashStyle('縣市長版圖',.54)}>縣市長版圖</span></h2><p>色塊面積代表格內候選人得票率；點選縣市查看票數。</p></div>
   <fieldset class="year-picker"><legend class="sr-only">選擇地圖年份</legend>

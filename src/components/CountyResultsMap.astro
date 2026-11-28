@@ -11,7 +11,7 @@ import snapshot from '../data/election-counts-2026.json';
 import ResultAtlas from './ResultAtlas.svelte';
 
 
-const { compare = false, focusCode = "" } = Astro.props as { compare?: boolean; focusCode?: string };
+const { compare = false, tableOnly = false, focusCode = "" } = Astro.props as { compare?: boolean; tableOnly?: boolean; focusCode?: string };
 const national = JSON.parse(readFileSync('public/data/map/national.json','utf8'));
 const topology = national.topology;
 const collection = feature(topology, Object.values(topology.objects)[0] as any) as any;
@@ -40,4 +40,4 @@ const counties = COUNTY_KEYS.map(c => {
     href: countyPagePath(c.key) + '#county-comparison', historyHref: '/elections/2022/#county-' + c.code };
 });
 ---
-<ResultAtlas client:visible {compare} {counties} {focusCode} />
+<ResultAtlas client:visible {compare} {tableOnly} {counties} {focusCode} />
