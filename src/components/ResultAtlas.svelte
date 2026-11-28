@@ -146,7 +146,7 @@
 </section>
 {:else if !tableOnly}
 <section class="national eva" aria-labelledby="atlas-title">
-  <div class="heading"><h2 class="tcard" id="atlas-title"><span class="tcard-v">選舉特輯</span><span class="sq" style={squashStyle('縣市長版圖',.54)}>縣市長版圖</span></h2><p>色塊面積代表格內候選人得票率；點選縣市查看票數。</p><div class="report-status"><small>投票所全數回報</small><b>{fullyReported}<span> ／ {areas.length} 縣市</span></b></div></div>
+  <div class="heading"><h2 class="tcard" id="atlas-title"><span class="tcard-v">選舉特輯</span><span class="sq" style={squashStyle('兩屆縣市長選舉對照',.54)}>兩屆縣市長選舉對照</span></h2><p>色塊面積代表格內候選人得票率；點選縣市查看票數。</p><div class="report-status"><small>投票所全數回報</small><b>{fullyReported}<span> ／ {areas.length} 縣市</span></b></div></div>
   {#if closest.length}
     <div class="close-races">
       <strong>2026 最小票差</strong>
@@ -234,7 +234,7 @@
   .heading {position:relative;isolation:isolate;overflow:hidden;align-items:end;margin:0;padding:clamp(16px,2.7vw,34px);border:0;border-bottom:4px solid var(--signal)}
   .heading::before {content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(117deg,transparent 54%,#302336 54%,#302336 68%,#4d3459 68%,#4d3459 70%,transparent 70%)}
   .heading::after,.silhouette::after {content:"";position:absolute;right:0;top:0;width:24%;height:8px;background:repeating-linear-gradient(120deg,var(--signal) 0 8px,transparent 8px 13px)}
-  .heading h2 {background:none;color:var(--screen-ink);padding:0;gap:10px;font-size:clamp(60px,8.6vw,124px)}
+  .heading h2 {background:none;color:var(--screen-ink);padding:0;gap:10px;font-size:clamp(32px,5vw,70px)}
   .heading .tcard-v {color:var(--signal);font-size:clamp(13px,1.6vw,21px)}
   .heading p {color:var(--muted-screen);max-width:15em}
   .maps {gap:1px;background:var(--frame);padding-bottom:1px}
