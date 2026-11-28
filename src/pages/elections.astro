@@ -145,8 +145,12 @@ const jsonLd = [
       <a href="https://vote.cec.gov.tw/2026-local/zh-TW/indexP.html?cr=0&amp;nid=Osd0">村里長 ↗</a>
       <a href="https://vote.cec.gov.tw/2026-ref/zh-TW/indexP.html">第 22 案公投 ↗</a>
     </nav>
+    <details class="official-viewer">
+      <summary>在本頁查詢鄉鎮市、原住民區與村里開票</summary>
+      <iframe loading="lazy" title="中選會九合一開票查詢，可選擇選舉類別與地區" src="https://vote.cec.gov.tw/2026-local/zh-TW/indexM.html"></iframe>
+    </details>
   </section>
-  <style>.other-counts{display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;padding:1rem 0;border-block:1px solid var(--rule)}.count-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:1.25rem 2rem}#counts{margin-block:2rem}#counts h2{font-size:2rem;margin-bottom:.35rem}</style>
+  <style>.official-viewer{margin-block:1rem}.official-viewer summary{cursor:pointer;font-weight:700}.official-viewer iframe{width:100%;height:75vh;margin-top:1rem;border:1px solid var(--rule)}.other-counts{display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;padding:1rem 0;border-block:1px solid var(--rule)}.count-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:1.25rem 2rem}#counts{margin-block:2rem}#counts h2{font-size:2rem;margin-bottom:.35rem}</style>
   {finderDataset && <ElectionFinder client:load {countyCounts} dataUrl={finderDataset.url} />}
 
   <details class="map-disclosure" id="election-map" open>
