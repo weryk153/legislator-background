@@ -26,6 +26,18 @@
     連江縣:[0,1],金門縣:[0.5,2],澎湖縣:[0,3]
   };
   let hovered = $state('');
+  const closest = $derived.by(() => {
+    const races = areas.flatMap(c => {
+      const leader = c.result;
+      if (leader.votes === null) return [];
+      if (leader.party === '並列') return [{county:c, names:leader.name, margin:0}];
+      const challengers = leader.challengers ?? [];
+      if (!challengers.length) return [];
+      return [{county:c, names:[leader.name, challengers.map(r=>r.name).join('、')].join(' ／ '), margin:leader.votes-challengers[0].votes}];
+    });
+    const minimum = Math.min(...races.map(r=>r.margin));
+    return races.filter(r=>r.margin === minimum);
+  });
   const fmt = new Intl.NumberFormat('zh-TW');
   onMount(() => {
     const controller = new AbortController();
@@ -84,6 +96,32 @@
   <div class="county-story">
     <a href="/elections/2026/special/#atlas-title" class="meta">← 選舉特輯全國雙圖</a>
     <svelte:element this={feature ? 'h1' : 'h2'} id="focus-name"><span class="sq" style={squashStyle(selected.county,.68)}>{selected.county}</span></svelte:element>
+    {#if feature}
+      {@const leader = selected.result}
+      {@const challengers = leader.challengers ?? []}
+      {#if leader.votes !== null && challengers.length}
+        {@const second = challengers[0]}
+        <section class="race-duel" aria-label="2026 縣市長前兩名對決">
+          <div class="race-caption"><b>2026 縣市長對決</b><span>票差 <strong>{fmt.format(leader.votes-second.votes)}</strong> 票</span></div>
+          <div class="arena">
+            {#each [leader, second] as candidate, i}
+              <article style:--team={partyColor(i===1 && challengers.length>1 ? '並列' : candidate.party)}>
+                <small>{i===0 ? '領先' : challengers.length>1 ? '並列第二' : '第二名'}</small>
+                <h3>{i===1 ? challengers.map(r=>r.name).join('、') : candidate.name}</h3>
+                <p>{i===1 ? [...new Set(challengers.map(r=>r.party))].join('、') : candidate.party}</p>
+                <b class="match-share">{candidate.share?.toFixed(2)}<small>%</small></b>
+                <p>{i===1 && challengers.length>1 ? '各 ' : ''}{fmt.format(candidate.votes ?? 0)} 票</p>
+              </article>
+            {/each}
+            <span class="versus" aria-hidden="true">VS</span>
+          </div>
+          <p class="meta">{leader.note} · 中選會 {leader.time}{failed[selected.race] ? ' · 暫顯上次資料' : ''}</p>
+        </section>
+      {:else if leader.party === '並列'}
+        <p class="tie">2026 並列領先 · {leader.name} · 票差 0 票</p>
+      {/if}
+      <h3 class="history-heading">兩屆得票對照</h3>
+    {/if}
     <div class="duel">
     {#each years as year}
       {@const r = values(selected,year)}
@@ -105,6 +143,15 @@
 {:else if !tableOnly}
 <section class="national eva" aria-labelledby="atlas-title">
   <div class="heading"><h2 class="tcard" id="atlas-title"><span class="tcard-v">選舉特輯</span><span class="sq" style={squashStyle('縣市長版圖',.54)}>縣市長版圖</span></h2><p>色塊面積代表格內候選人得票率；點選縣市查看票數。</p></div>
+  {#if closest.length}
+    <div class="close-races">
+      <strong>2026 最小票差</strong>
+      {#each closest as race}
+        <a href={race.county.href}><b>{race.county.county}</b><span>{race.names}</span><em>{fmt.format(race.margin)} 票 ↗</em></a>
+      {/each}
+      <small>依各縣市已回報票數比較</small>
+    </div>
+  {/if}
   <fieldset class="year-picker"><legend class="sr-only">選擇地圖年份</legend>
     <label><input type="radio" name="atlas-year" value="2022" />2022 當選</label>
     <label><input type="radio" name="atlas-year" value="2026" checked />2026 領先</label>
@@ -212,6 +259,24 @@
   .silhouette svg {fill:#d4bdde;filter:drop-shadow(3px 4px 0 #654b71)}
   .county-story .meta {color:var(--muted-screen)}.county-story .track{background:var(--frame)}
   .county-story b,.county-story nav {color:var(--screen-ink)}
+  .close-races {display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;padding:12px clamp(12px,2vw,24px);background:#211a25;border-bottom:1px solid var(--frame)}
+  .close-races strong {color:var(--signal);font:900 16px var(--serif)}.close-races a {display:flex;gap:6px 12px;align-items:baseline;flex-wrap:wrap;text-decoration:none}
+  .close-races a:hover span{text-decoration:underline}.close-races em {color:var(--lit);font-weight:800;font-style:normal}
+  .close-races small {color:var(--muted-screen);font-size:12px}
+  .race-duel {margin:14px 0 18px}
+  .race-caption {display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;border-block:1px solid var(--signal);padding:5px 0}
+  .race-caption b,.history-heading,.tie {font:900 18px var(--serif)}
+  .race-caption span {font-size:13px}.race-caption strong {font:900 24px var(--serif);color:var(--signal)}
+  .arena {position:relative;isolation:isolate;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:hidden;margin:10px 0}
+  .arena article {position:relative;isolation:isolate;padding:clamp(12px,1.5vw,24px);overflow-wrap:anywhere}
+  .arena article::before {content:"";position:absolute;inset:0 -10% 0 0;z-index:-1;background:linear-gradient(110deg,color-mix(in srgb,var(--team) 65%,#201924),#25202c);clip-path:polygon(0 0,100% 0,82% 100%,0 100%)}
+  .arena article:nth-child(2){text-align:right}.arena article:nth-child(2)::before {inset:0 0 0 -10%;clip-path:polygon(19% 0,100% 0,100% 100%,1% 100%);background:linear-gradient(250deg,color-mix(in srgb,var(--team) 65%,#201924),#25202c)}
+  .arena h3 {font:900 clamp(26px,3vw,48px)/1.2 var(--serif);margin:6px 0}.arena p,.arena small {font:600 13px var(--sans)}
+  .arena .match-share {display:block;font:900 clamp(26px,3vw,44px)/1.3 var(--serif);font-variant-numeric:tabular-nums}
+  .versus {position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) skew(-10deg);background:var(--signal);color:var(--screen);padding:2px 7px;font:900 italic 19px var(--sans);pointer-events:none}
+  .history-heading {margin:20px 0 7px}.national .maps figure:first-child figcaption {border-bottom-color:#9d75ab}
+  .national .maps figure:last-child figcaption {border-bottom-color:var(--lit)}
+  @media(min-width:761px){.national .maps{gap:3px;background:linear-gradient(165deg,#a67bae,var(--screen) 48%,var(--signal) 50%,var(--screen) 52%,var(--lit))}.national .maps figure:first-child figcaption{flex-direction:row-reverse}}
   .year-picker{display:none}
   @media(max-width:760px){
     .year-picker{display:flex;border:0;margin:12px;padding:0}

@@ -3,13 +3,19 @@ import { normalizeParty } from './partyNames';
 export interface ResultRow { name: string; party: string; votes: number; share: number }
 export interface ResultTable { rows: ResultRow[]; time: string; reported: number; total: number }
 export interface CountyResult {
+  challengers?: ResultRow[];
   name: string; party: string; share: number | null; votes: number | null; note: string; time: string;
 }
 export function summarizeCount(table: ResultTable): CountyResult {
   const high = Math.max(0, ...table.rows.map(row => row.votes));
   const leaders = table.rows.filter(row => row.votes === high);
   const first = leaders[0];
+  const nextVotes = Math.max(-1, ...table.rows.filter(row => row.votes < high).map(row => row.votes));
+  const challengers = high && leaders.length === 1
+    ? table.rows.filter(row => row.votes === nextVotes).map(row => ({ ...row, party: normalizeParty(row.party) }))
+    : [];
   return {
+    challengers,
     name: high ? leaders.map(row => row.name).join('、') : '尚無票數',
     party: !high ? '待回報' : leaders.length > 1 ? '並列' : normalizeParty(first.party),
     share: high ? first.share : null, votes: high ? high : null,
