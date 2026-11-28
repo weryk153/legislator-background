@@ -1,7 +1,6 @@
 ---
 // 2022 年九合一選舉結果一覽。原本附在 /elections 底部；/elections 改以 2026 為主軸後
 // 使用者要求另外放（2026-10-05），這裡獨立成頁，內容與資料來源不變。
-import CountyResultsMap from "../../components/CountyResultsMap.astro";
 import ElectionResultsOverview from "../../components/ElectionResultsOverview.astro";
 import { countyByCode, countyPagePath } from "../../lib/countyKeys";
 import Base from "../../layouts/Base.astro";
@@ -103,13 +102,12 @@ const jsonLd = [
       <nav aria-label="選舉年份"><a href="/elections/">2026 開票 →</a><span aria-current="page">2022 選舉結果</span></nav>
     </div>
   </header>
-  <nav class="section-nav" aria-label="選舉頁段落"><a href="#atlas-title">當選地圖</a><a href="#distribution-title">當選分布</a><a href="#election-map">地圖查詢</a><a href="#overview-title">22 縣市結果</a></nav>
+  <nav class="section-nav" aria-label="選舉頁段落"><a href="/elections/compare/">2022／2026 對比</a><a href="#distribution-title">當選分布</a><a href="#election-map">地圖查詢</a><a href="#overview-title">22 縣市結果</a></nav>
 
-  <CountyResultsMap year={2022} />
   <ElectionResultsOverview areas={national.areas} />
 
   <details class="map-disclosure" id="election-map" open>
-    <summary><span>選舉結果地圖</span><small>點選縣市，逐層查閱首長、席次與得票</small><span class="expand" aria-hidden="true">＋</span></summary>
+    <summary id="atlas-title"><span>選舉結果地圖</span><small>點選縣市，逐層查閱首長、席次與得票</small><span class="expand" aria-hidden="true">＋</span></summary>
     <div class="map-stage"><ElectionPanel client:visible {years} initialYear={2022} yearHref={YEAR_HREF} embedded /></div>
   </details>
   <script is:inline>

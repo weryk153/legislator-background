@@ -11,7 +11,7 @@ import snapshot from '../data/election-counts-2026.json';
 import ResultAtlas from './ResultAtlas.svelte';
 import SectionHead from './SectionHead.astro';
 
-const { year } = Astro.props as { year: 2022 | 2026 };
+const { compare = false } = Astro.props as { compare?: boolean };
 const national = JSON.parse(readFileSync('public/data/map/national.json','utf8'));
 const topology = national.topology;
 const collection = feature(topology, Object.values(topology.objects)[0] as any) as any;
@@ -28,13 +28,16 @@ const counties = COUNTY_KEYS.map(c => {
   const [x, cy] = path.centroid(f);
   const race = c.code.replaceAll('-','').slice(0,5) + '-0';
   const winner = area.race?.candidates.find(p => p.elected);
-  const result = year === 2026 ? summarizeCount(snapshot[race as keyof typeof snapshot]) : {
+  const result = summarizeCount(snapshot[race as keyof typeof snapshot]);
+  const previous = {
     name: winner?.name ?? '未收錄', party: normalizeParty(winner?.partyName ?? '未收錄'),
     votes: winner?.votes ?? null, share: winner?.share ?? null, note: '2022 縣市長選舉結果', time: ''
   };
-  return { county:c.name, race, inset, x, y:cy, path:path(f)!, result,
-    href: year === 2026 ? countyPagePath(c.key) + '#counts' : '#county-' + c.code };
+  return { county:c.name, race, inset, x, y:cy, path:path(f)!, result, previous,
+    href: countyPagePath(c.key) + '#counts', historyHref: '/elections/2022/#county-' + c.code };
 });
 ---
-<SectionHead text={year === 2026 ? '縣市長領先地圖' : '縣市長當選地圖'} id="atlas-title" />
-<ResultAtlas client:load {year} {counties} />
+<SectionHead text={compare ? '兩屆政黨版圖' : '縣市長領先地圖'} id="atlas-title" />
+<nav class="atlas-nav" aria-label="縣市長地圖模式"><a aria-current={!compare ? "page" : undefined} href="/elections/#atlas-title">2026 開票</a><a aria-current={compare ? "page" : undefined} href="/elections/compare/#atlas-title">2022／2026 對比</a></nav>
+<ResultAtlas client:load {compare} {counties} />
+<style>.atlas-nav{display:flex;gap:18px}.atlas-nav a{padding-bottom:4px}.atlas-nav [aria-current]{font-weight:800;text-decoration:none;border-bottom:2px solid var(--accent)}</style>
