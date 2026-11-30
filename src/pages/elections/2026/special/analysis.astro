@@ -59,13 +59,16 @@ const charts = [
 const chartNumber = (n:number,unit:string) => unit==='%' ? n.toFixed(2)+'%' : n+' 席';
 const markNames:Record<string,string>={'◎':'當選','●':'婦女保障當選','?':'同票待抽籤','＜':'未達最低當選票數','<':'未達最低當選票數','-':'排擠'};
 ---
-<ElectionSpecial title="2026 地方選舉結果分析｜縣市長票差、政黨得票與議員席次" description="比較 22 縣市的首長得票、兩屆黨籍變化與各議員選區逐人結果。" skipHref="#analysis">
+<ElectionSpecial paper title="2026 地方選舉結果分析｜縣市長票差、政黨得票與議員席次" description="比較 22 縣市的首長得票、兩屆黨籍變化與各議員選區逐人結果。" skipHref="#analysis">
 <article id="analysis">
 <a href="/elections/2026/special/">← 選舉特輯</a>
-<h1>2026 地方選舉結果分析</h1>
-<p>全臺縣市長候選人合計獲得 <b>{format(total)} 張有效票</b>。與 2022 年相比，{changes.length} 個縣市的當選人推薦政黨不同。六都由國民黨與民進黨各取三席。</p>
+<header class="edition">
+  <div class="edition-title"><span class="episode">最終話</span><h1><small>2026 地方選舉</small>結果分析</h1></div>
+  <div class="edition-total"><span>全臺縣市長有效票</span><strong>{format(total)}</strong><small>票</small></div>
+</header>
+<p class="intro">與 2022 年相比，<b>{changes.length} 個縣市</b>的當選人推薦政黨不同。六都由國民黨與民進黨各取三席。 <a href="#county-selector">查縣市結果 ↓</a></p>
 <section class="console" aria-labelledby="chart-heading">
-<header class="console-head"><div><p class="yearline">2022 ／ 2026</p><h2 id="chart-heading">兩屆選票對照</h2></div><span class="key"><i></i>2022 <i></i>2026</span></header>
+<header class="console-head"><div><h2 id="chart-heading">兩屆選票對照</h2></div><span class="key"><i></i>2022 <i></i>2026</span></header>
 <nav class="metric-nav" aria-label="圖表指標">{charts.map(chart=><a href={'#chart-'+chart.key}>{chart.title}</a>)}</nav>
 {charts.map(chart=>{
   const rows=chart.rows.filter(r=>r.before || r.after).sort((a,b)=>Math.max(b.before,b.after)-Math.max(a.before,a.after));
@@ -119,23 +122,41 @@ const markNames:Record<string,string>={'◎':'當選','●':'婦女保障當選'
 </script>
 <style>
 article{max-width:1100px;margin:24px auto;font-variant-numeric:tabular-nums}
-h1,h2,h3{font-family:var(--serif);line-height:1.25}h1{font-size:clamp(32px,5vw,62px);margin:.35em 0}h2{margin:1.6em 0 .4em;border-top:3px solid #fa875b;padding-top:.5em}h3{color:#ffa482}p{max-width:66em;line-height:1.65}a{color:#cee8a2}
-.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}th,td{text-align:right;white-space:nowrap;padding:.5em .7em;border-bottom:1px solid #534653}th:first-child,td:first-child{text-align:left}thead{background:#332939}summary{cursor:pointer;padding:10px 0;font-weight:700}details{border-bottom:1px solid #534653}details[open]{padding-bottom:12px}section{scroll-margin-top:1em}li{margin:.45em 0}
+h1,h2,h3{font-family:var(--serif);line-height:1.25}h1{font-size:clamp(32px,5vw,62px);margin:.35em 0}h2{margin:1.6em 0 .4em;border-top:3px solid #a62d20;padding-top:.5em}h3{color:#352522}p{max-width:66em;line-height:1.65}a{color:#85271d}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}th,td{text-align:right;white-space:nowrap;padding:.5em .7em;border-bottom:1px solid #c9bfb2}th:first-child,td:first-child{text-align:left}thead{background:#eae3d6}summary{cursor:pointer;padding:10px 0;font-weight:700}details{border-bottom:1px solid #c9bfb2}details[open]{padding-bottom:12px}section{scroll-margin-top:1em}li{margin:.45em 0}
 
-.console,.county-panel{border:1px solid #67516a;background:#1a151e;padding:clamp(14px,2.3vw,30px);margin-block:2rem}
-.console-head,.county-head{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:2px solid #ff875f}
+.console,.county-panel{border:1px solid #c8beaf;background:#fffcf6;padding:clamp(14px,2.3vw,30px);margin-block:2rem}
+.console-head,.county-head{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:2px solid #b53020}
 .console-head h2,.county-head h3{margin:.15em 0 .35em;border:0;padding:0;font-size:clamp(25px,4vw,44px)}
-.yearline,.gap,.swing{color:#ffa47f}.yearline{font-weight:800;letter-spacing:.15em;margin:0;font-size:12px}
+.yearline,.gap,.swing{color:#94291e}.yearline{font-weight:800;letter-spacing:.15em;margin:0;font-size:12px}
 .key,.seat-legend,.metric-nav,.county-picker{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-.key i,.seat-legend i{display:inline-block;width:12px;height:8px;background:#b597ca}.key i:last-of-type{background:#d1ee8d}
-.metric-nav a,.county-picker a{padding:8px 12px;border:1px solid #705578;text-decoration:none}.metric-nav{margin-top:14px}
-.county-picker a:hover,.county-picker [aria-current],.metric-nav a:hover{background:#cde88c;color:#17151a}
-.plot{margin-top:26px}.plot h3{margin:0}.scale,.match small{color:#c6b9c8;font-size:13px}.scale{margin:4px 0 10px}
-.chart-row{display:grid;grid-template-columns:minmax(70px,1fr) 4fr minmax(100px,1fr);align-items:center;gap:14px;padding:8px 0;border-top:1px solid #483b50}
+.key i,.seat-legend i{display:inline-block;width:12px;height:8px;background:#65546e}.key i:last-of-type{background:#b83224}
+.metric-nav a,.county-picker a{padding:8px 12px;border:1px solid #ada299;text-decoration:none}.metric-nav{margin-top:14px}
+.county-picker a:hover,.county-picker [aria-current],.metric-nav a:hover{background:#f0d5c8;color:#17151a}
+.plot{margin-top:26px}.plot h3{margin:0}.scale,.match small{color:#554e48;font-size:13px}.scale{margin:4px 0 10px}
+.chart-row{display:grid;grid-template-columns:minmax(70px,1fr) 4fr minmax(100px,1fr);align-items:center;gap:14px;padding:8px 0;border-top:1px solid #d2c9ba}
 .lane{display:grid;grid-template-columns:1fr 75px;align-items:center;gap:8px}.lane b,.swing{text-align:right;font-size:13px}
-.track{height:8px;background:repeating-linear-gradient(90deg,#3a3040 0 calc(25% - 1px),#68516b calc(25% - 1px) 25%)}.bar{display:block;height:100%;background:#b597ca}.bar.current{background:#d1ee8d}
+.track{height:8px;background:repeating-linear-gradient(90deg,#ede8dc 0 calc(25% - 1px),#c4baad calc(25% - 1px) 25%)}.bar{display:block;height:100%;background:#65546e}.bar.current{background:#b83224}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.county-head a{font-size:14px}.match{display:grid;grid-template-columns:repeat(3,1fr);margin-top:14px;gap:6px}.match>div{background:#302536;padding:12px;display:grid;align-content:center;gap:4px}.match strong{font:900 clamp(20px,3vw,38px) var(--serif)}.match .gap{background:#382720}
+.county-head a{font-size:14px}.match{display:grid;grid-template-columns:repeat(3,1fr);margin-top:14px;gap:6px}.match>div{background:#ebe4d8;padding:12px;display:grid;align-content:center;gap:4px}.match strong{font:900 clamp(20px,3vw,38px) var(--serif)}.match .gap{background:#f7dcd0}
 .seat-strip{display:flex;height:10px;gap:2px}.seat-legend{margin:12px 0 20px;font-size:14px}.seat-legend i{margin-right:4px}.county-panel h4{margin-bottom:8px}
 @media(max-width:600px){.chart-row{grid-template-columns:5.3em 1fr;gap:4px 6px}.chart-row>strong{grid-row:span 2}.swing{grid-column:2}.lane{grid-template-columns:1fr 59px}.match{grid-template-columns:1fr 1fr}.match .gap{grid-column:1/-1;grid-row:1}.match>div{font-size:13px}.key{font-size:12px}.county-picker{gap:5px}}
+
+.edition{display:grid;grid-template-columns:1.4fr 1fr;align-items:end;gap:20px;border-block:1px solid #30241e;border-top-width:5px;margin-top:10px;padding:20px 0 17px}
+.edition-title{display:flex;align-items:stretch;gap:12px}
+.episode{writing-mode:vertical-rl;border-inline:1px solid #b83224;color:#982719;letter-spacing:.18em;text-align:center;font:900 15px var(--serif);padding:3px}
+.edition h1{margin:0;line-height:1;letter-spacing:-.075em;font-size:clamp(46px,6vw,78px);font-weight:900}
+.edition h1 small{display:block;font:800 clamp(14px,2vw,21px) var(--serif);letter-spacing:.05em;margin:0 0 7px .12em}
+.edition-total{text-align:right;color:#9b281b}.edition-total span{display:block;font-weight:700;color:#463a31}.edition-total strong{font:850 clamp(29px,4.3vw,57px)/1.05 var(--sans);letter-spacing:-.07em}.edition-total small{margin-left:5px}
+.intro{margin:.8em 0 1.5em}.intro a{white-space:nowrap;font-weight:700}
+.console{border:0;border-block:2px solid #2d2420;padding:0 0 20px;background:transparent}
+.console-head{padding:12px 0 9px;border-bottom:1px solid #9b8c7c}.console-head h2{font-size:clamp(23px,3vw,33px);margin:0}
+.key{font:700 14px var(--sans)}.key i:first-child,.bar:not(.current){background:repeating-linear-gradient(135deg,#66526e 0 2px,#f0eaf0 2px 4px);border:1px solid #66526e;box-sizing:border-box}
+.metric-nav{gap:0}.metric-nav a{border:0;border-right:1px solid #aa9e90;padding:2px 14px;font-size:14px}.metric-nav a:first-child{padding-left:0}
+.plot{display:grid;grid-template-columns:minmax(140px,.8fr) minmax(0,3fr);gap:0 22px;margin-top:26px;padding-top:12px;border-top:2px solid #b83224}
+.plot h3{grid-column:1;grid-row:1;font-size:clamp(23px,2.7vw,35px)}.plot .scale{grid-column:1;grid-row:2;line-height:1.6;align-self:start;max-width:14em}
+.plot>.chart-row,.plot>details{grid-column:2}.plot>.chart-row:first-of-type{grid-row:1;border-top:0}.plot>.chart-row:nth-of-type(2){grid-row:2}
+.chart-row{padding:10px 0}.track{height:10px}.county-panel{border:0;border-top:4px solid #a62d20}
+@media(max-width:720px){.plot{display:block}.plot .scale{max-width:none}.edition{gap:8px}.edition-title{gap:6px}.edition-total span{font-size:12px}}
+@media(max-width:420px){.edition h1{font-size:42px}.edition-total strong{font-size:26px}.episode{font-size:12px}}
 </style>
