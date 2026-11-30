@@ -1,0 +1,72 @@
+---
+import {readFileSync} from 'node:fs';
+import ElectionSpecial from '../../../../layouts/ElectionSpecial.astro';
+import snapshot from '../../../../data/election-counts-2026.json';
+import resultMarks from '../../../../data/election-result-marks-2026.json';
+import {COUNTY_KEYS} from '../../../../lib/countyKeys';
+import {normalizeParty} from '../../../../lib/partyNames';
+import type {MapArea} from '../../../../lib/mapTypes';
+
+const old: MapArea[] = JSON.parse(readFileSync('public/data/map/national.json','utf8')).areas;
+const marks: Record<string,Record<string,string>> = resultMarks;
+const parties = new Map<string,{votes:number; previousVotes:number; chiefs:number; previousChiefs:number; seats:number}>();
+function party(name:string) {
+  name = normalizeParty(name);
+  if (!parties.has(name)) parties.set(name,{votes:0,previousVotes:0,chiefs:0,previousChiefs:0,seats:0});
+  return parties.get(name)!;
+}
+const elected = (mark:string) => mark==='◎' || mark==='●';
+const counties = COUNTY_KEYS.map(county => {
+  const prefix=county.code.replaceAll('-','').slice(0,5);
+  const races=Object.entries(snapshot).filter(([k])=>k.startsWith(prefix+'-')).map(([k,r])=>({
+    ...r,chief:k===prefix+'-0',rows:r.rows.map(c=>({...c,mark:marks[k][c.number] ?? ''})).sort((a,b)=>b.votes-a.votes)
+  }));
+  const chief=races.find(r=>r.chief)!;
+  const winner=chief.rows.find(r=>elected(r.mark))!;
+  const second=chief.rows[1];
+  const historical=old.find(a=>a.code===county.code)!.race!;
+  const previous=historical.candidates.find(c=>c.elected)!;
+  party(previous.partyName).previousChiefs++;
+  historical.candidates.forEach(c=>party(c.partyName).previousVotes+=c.votes);
+  party(winner.party).chiefs++;
+  chief.rows.forEach(c=>party(c.party).votes+=c.votes);
+  const districts=races.filter(r=>!r.chief);
+  districts.forEach(d=>d.rows.filter(r=>elected(r.mark)).forEach(c=>party(c.party).seats++));
+  const total=chief.rows.reduce((n,c)=>n+c.votes,0);
+  return {...county,chief,winner,second,previous,total,districts,margin:winner.votes-second.votes,points:100*(winner.votes-second.votes)/total};
+});
+const sorted=[...counties].sort((a,b)=>a.points-b.points);
+const allParties=[...parties].sort((a,b)=>b[1].votes-a[1].votes || b[1].seats-a[1].seats);
+const total=counties.reduce((n,c)=>n+c.total,0);
+const oldTotal=allParties.reduce((n,[,p])=>n+p.previousVotes,0);
+const changes=counties.filter(c=>normalizeParty(c.previous.partyName)!==normalizeParty(c.winner.party));
+const format=(n:number)=>n.toLocaleString('zh-TW');
+const delta=(n:number)=>(n>0?'+':'')+n.toFixed(2);
+const markNames:Record<string,string>={'◎':'當選','●':'婦女保障當選','?':'同票待抽籤','＜':'未達最低當選票數','<':'未達最低當選票數','-':'排擠'};
+---
+<ElectionSpecial title="2026 地方選舉結果分析｜縣市長票差、政黨得票與議員席次" description="比較 22 縣市的首長得票、兩屆黨籍變化與各議員選區逐人結果。" skipHref="#analysis">
+<article id="analysis">
+<a href="/elections/2026/special/">← 選舉特輯</a>
+<h1>2026 地方選舉結果分析</h1>
+<p>全臺縣市長候選人合計獲得 <b>{format(total)} 張有效票</b>。與 2022 年相比，{changes.length} 個縣市的當選人推薦政黨不同。六都由國民黨與民進黨各取三席。</p>
+<h2>首長得票與議會席次</h2>
+<p>全國得票率以各黨縣市長候選人總票數除以全臺首長有效票。增減以百分點表示。議員席次依中選會計票表的當選註記加總。</p>
+<div class="scroll"><table><thead><tr>{['推薦政黨','首長總票數','得票率','較 2022','首長席次（上屆 → 本屆）','本屆議員席次'].map(t=><th>{t}</th>)}</tr></thead><tbody>{allParties.filter(([,p])=>p.votes || p.previousVotes || p.seats).map(([name,p])=><tr><th>{name}</th><td>{format(p.votes)}</td><td>{(100*p.votes/total).toFixed(2)}%</td><td>{delta(100*(p.votes/total-p.previousVotes/oldTotal))}</td><td>{p.previousChiefs} → {p.chiefs}</td><td>{p.seats}</td></tr>)}</tbody></table></div>
+<h2>哪些縣市換了政黨？</h2>
+<p>按兩屆當選時的推薦政黨比較。無黨籍候選人改由政黨推薦，也計入變化。</p>
+<ul>{changes.map(c=><li><b>{c.name}</b>　{c.previous.name}（{normalizeParty(c.previous.partyName)}） → {c.winner.name}（{normalizeParty(c.winner.party)}）</li>)}</ul>
+<h2>哪些縣市最接近？</h2>
+<p>按前兩名票差占該縣市有效票的比例排序。差距最小的是{sorted[0].name}與{sorted[1].name}。點選縣市可看該地的議員選區。</p>
+<div class="scroll"><table><thead><tr>{['縣市','2022 當選','2026 當選','第二名','相差票數','差距（百分點）'].map(t=><th>{t}</th>)}</tr></thead><tbody>{sorted.map(c=><tr><th><a href={'#'+c.key}>{c.name}</a></th><td>{c.previous.name} · {normalizeParty(c.previous.partyName)}</td><td>{c.winner.name} · {normalizeParty(c.winner.party)}</td><td>{c.second.name}</td><td>{format(c.margin)}</td><td>{c.points.toFixed(2)}</td></tr>)}</tbody></table></div>
+<h2>各縣市逐區得票</h2>
+<p>展開選區可查每位候選人的票數、得票率及計票表註記。多席次選區含婦女保障名額，當選以原表註記為準。正式當選人名單以選委會公告為準。</p>
+{counties.map(c=><section id={c.key}><h3>{c.name}</h3>
+{[c.chief,...c.districts].map(r=><details><summary>{r.title.replace(c.name,'').replace('候選人得票數','').trim()} · {r.rows.length} 人</summary>
+<p>投票所 {r.reported}／{r.total} 已回報 · 資料時間 {r.time} · <a href={r.url}>中選會原表 ↗</a></p>
+<div class="scroll"><table><thead><tr>{['號次','姓名','推薦政黨','票數','得票率','計票註記'].map(t=><th>{t}</th>)}</tr></thead><tbody>{r.rows.map(row=><tr><td>{row.number}</td><th>{row.name}</th><td>{normalizeParty(row.party)}</td><td>{format(row.votes)}</td><td>{row.share.toFixed(2)}%</td><td>{markNames[row.mark] ?? (row.mark || '—')}</td></tr>)}</tbody></table></div></details>)}</section>)}
+</article></ElectionSpecial>
+<style>
+article{max-width:1100px;margin:24px auto;font-variant-numeric:tabular-nums}
+h1,h2,h3{font-family:var(--serif);line-height:1.25}h1{font-size:clamp(32px,5vw,62px);margin:.35em 0}h2{margin:1.6em 0 .4em;border-top:3px solid #fa875b;padding-top:.5em}h3{color:#ffa482}p{max-width:66em;line-height:1.65}a{color:#cee8a2}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}th,td{text-align:right;white-space:nowrap;padding:.5em .7em;border-bottom:1px solid #534653}th:first-child,td:first-child{text-align:left}thead{background:#332939}summary{cursor:pointer;padding:10px 0;font-weight:700}details{border-bottom:1px solid #534653}details[open]{padding-bottom:12px}section{scroll-margin-top:1em}li{margin:.45em 0}
+</style>

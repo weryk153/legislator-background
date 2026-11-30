@@ -9,5 +9,6 @@ export function getStaticPaths() {
 const { county } = Astro.props;
 ---
 <ElectionSpecial title={county.name+'縣市長得票對照｜選舉特輯'} description={county.name+'的 2022 縣市長當選人與 2026 領先者、兩屆得票率及票數。'} skipHref="#county-comparison">
+  <p><a href={'/elections/2026/special/analysis/#'+county.key}>查看{county.name}首長及各議員選區完整得票 →</a></p>
   <CountyResultsMap feature focusCode={county.code} />
 </ElectionSpecial>
