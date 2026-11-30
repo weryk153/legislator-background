@@ -1,0 +1,57 @@
+/* Shared edition shell. Year accents identify the cycle; party colors encode votes. */
+html[data-theme="light"] body.special-sheet {
+  --edition-red: #ac2e22;
+  --edition-rule: #d9d9d9;
+  --edition-grey: #626262;
+  font-variant-numeric: tabular-nums;
+}
+.special-title, .special-title>div:first-child, .special-nav {display:flex;align-items:center}
+.special-title {justify-content:space-between;gap:16px;padding:22px 0 17px}
+.special-title>div:first-child {gap:12px}
+.special-title p {margin:0 0 4px;font:700 13px var(--sans);letter-spacing:.09em}
+.special-title h1 {margin:0;font:900 clamp(32px,4.5vw,62px)/1.12 var(--serif);letter-spacing:-.055em}
+.edition-mark {writing-mode:vertical-rl;letter-spacing:.12em;color:var(--edition-red);font:900 15px var(--serif)}
+.special-nav {gap:clamp(15px,3vw,35px);border-block:1px solid var(--edition-rule);flex-wrap:wrap}
+.special-nav a {color:#333;padding:9px 0;text-decoration:none;font-weight:700}
+.special-nav a[aria-current],.special-nav a:hover {color:var(--edition-red);box-shadow:inset 0 -2px var(--edition-red)}
+html[data-theme="light"] body.special-sheet .eva {--screen:white;--screen-ink:#171717;--signal:var(--edition-red);--lit:var(--edition-red);--frame:var(--edition-rule);--muted-screen:#555}
+html[data-theme="light"] body.special-sheet .eva.national,html[data-theme="light"] body.special-sheet .eva.county-focus {border:0}
+html[data-theme="light"] body.special-sheet .national .heading {padding:8px 0 12px;border-bottom:1px solid var(--edition-rule)}
+html[data-theme="light"] body.special-sheet .national .heading h2 {font-size:clamp(24px,3.4vw,43px)}
+html[data-theme="light"] body.special-sheet .eva .heading::before,html[data-theme="light"] body.special-sheet .eva .heading::after,html[data-theme="light"] body.special-sheet .eva .silhouette::after {display:none}
+html[data-theme="light"] body.special-sheet .national .report-status {background:white;box-shadow:none;border:0}
+html[data-theme="light"] body.special-sheet .national .report-status b {font-size:26px}
+html[data-theme="light"] body.special-sheet .national .close-races {background:#f6f6f6;border:0;padding:9px 14px}
+html[data-theme="light"] body.special-sheet .national .close-races strong {border:0}
+html[data-theme="light"] body.special-sheet .national .maps {background:var(--edition-rule);gap:1px}
+html[data-theme="light"] body.special-sheet .national .maps figcaption {flex-direction:row;border-bottom:1px solid var(--frame)}
+html[data-theme="light"] body.special-sheet .national .maps figcaption strong {font-size:clamp(32px,4vw,52px);color:var(--edition-grey)}
+html[data-theme="light"] body.special-sheet .national .maps figure:last-child strong {color:var(--signal)}
+html[data-theme="light"] body.special-sheet .national .maps figcaption b {background:transparent;color:var(--screen-ink);clip-path:none;padding:0}
+html[data-theme="light"] body.special-sheet .tile-map {background:none}
+html[data-theme="light"] body.special-sheet .tile-map .tile {fill:#fafafa;stroke:var(--hue)}
+html[data-theme="light"] body.special-sheet .tile-map .liquid {fill:color-mix(in srgb,var(--hue) 65%,white)}
+html[data-theme="light"] body.special-sheet .tile-map text {stroke:white;stroke-width:2.2px}
+html[data-theme="light"] body.special-sheet .tile-map .rails,html[data-theme="light"] body.special-sheet .tile-map .signal-mark {stroke:#aaa}
+html[data-theme="light"] body.special-sheet .tile-map a:is(:focus-visible,:hover) .tile {stroke:var(--edition-red);stroke-width:3}
+html[data-theme="light"] body.special-sheet .county-focus {grid-template-columns:minmax(140px,.62fr) minmax(0,2fr);gap:clamp(18px,4vw,56px)}
+html[data-theme="light"] body.special-sheet .county-focus .silhouette {background:#f6f6f6;color:#222;padding:16px;align-self:start}
+html[data-theme="light"] body.special-sheet .silhouette svg {fill:#e0e0e0;stroke:#888;stroke-width:1;filter:none}
+html[data-theme="light"] body.special-sheet .county-focus .county-story {padding:0}
+html[data-theme="light"] body.special-sheet .county-story .race-duel {margin-top:0}
+html[data-theme="light"] body.special-sheet .race-duel .race-caption {padding:0 0 8px;background:white;color:#222;border:0;border-bottom:1px solid var(--edition-rule);clip-path:none}
+html[data-theme="light"] body.special-sheet .race-duel .margin-readout {background:white;color:var(--signal);border:0;padding:12px 0}
+html[data-theme="light"] body.special-sheet .arena article {border-top:3px solid var(--team);background:#f6f6f6}
+html[data-theme="light"] body.special-sheet .arena article::before {display:none}
+html[data-theme="light"] body.special-sheet .arena .meter-bank {background:#ddd}
+html[data-theme="light"] body.special-sheet .arena .meter-bank i {background:var(--team)}
+html[data-theme="light"] body.special-sheet .arena .meter-bank::after {display:none}
+html[data-theme="light"] body.special-sheet .race-duel .telemetry {background:var(--frame);border-color:var(--frame);gap:1px}
+html[data-theme="light"] body.special-sheet .telemetry div {background:#fff}html[data-theme="light"] body.special-sheet .telemetry small {color:#555}html[data-theme="light"] body.special-sheet .telemetry b {color:#222}
+html[data-theme="light"] body.special-sheet .duel article>b {color:var(--edition-grey)}html[data-theme="light"] body.special-sheet .duel article:last-child>b {color:var(--edition-red)}
+@media(max-width:760px){
+ .special-title {padding:14px 0}.special-title>div:first-child{gap:6px}.edition-mark{font-size:12px}
+ html[data-theme="light"] body.special-sheet .county-focus {grid-template-columns:1fr;gap:12px}
+ html[data-theme="light"] body.special-sheet .silhouette svg {height:60px}
+ html[data-theme="light"] body.special-sheet .national .heading p {margin:0}
+}

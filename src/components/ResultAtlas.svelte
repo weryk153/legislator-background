@@ -96,8 +96,8 @@
   <figure class="silhouette"><figcaption>縣市長選舉<span>兩屆對照</span></figcaption>
     <svg viewBox={selected.bounds} aria-label={selected.county+'行政區輪廓'}><path d={selected.path}/></svg></figure>
   <div class="county-story">
-    <a href="/elections/2026/special/#atlas-title" class="meta">← 選舉特輯全國雙圖</a>
-    <svelte:element this={feature ? 'h1' : 'h2'} id="focus-name"><span class="sq" style={squashStyle(selected.county,.68)}>{selected.county}</span></svelte:element>
+    {#if !feature}<a href="/elections/2026/special/#atlas-title" class="meta">← 選舉特輯全國雙圖</a>
+    <svelte:element this={feature ? 'h1' : 'h2'} id="focus-name"><span class="sq" style={squashStyle(selected.county,.68)}>{selected.county}</span></svelte:element>{:else}<h2 id="focus-name" class="sr-only">{selected.county}縣市長得票</h2>{/if}
     {#if feature}
       {@const leader = selected.result}
       {@const challengers = leader.challengers ?? []}
@@ -140,14 +140,14 @@
     {/each}
     </div>
     <p class="meta">2026 · {selected.result.note} · {selected.result.time}{failed[selected.race] ? ' · 暫顯上次資料' : ''}</p>
-    <nav><a href={selected.generalHref+'#counts'}>完整開票 {feature ? '↗' : '↓'}</a><a href={selected.generalHref+'#council-title'}>議員選區 {feature ? '↗' : '↓'}</a>
+    <nav>{#if feature}<a href={'/elections/2026/special/analysis/#'+selected.href.split('/').filter(Boolean).at(-1)}>查看逐區得票與議員結果 →</a>{:else}<a href={selected.generalHref+'#counts'}>完整開票 {feature ? '↗' : '↓'}</a><a href={selected.generalHref+'#council-title'}>議員選區 ↓</a>{/if}
       <label>其他縣市 <select onchange={e=>{if(e.currentTarget.value)location.assign(e.currentTarget.value)}}><option value="">選擇縣市</option>{#each areas.filter(c=>c.code !== focusCode) as c}<option value={c.href}>{c.county}</option>{/each}</select></label>
     </nav>
   </div>
 </section>
 {:else if !tableOnly}
 <section class="national eva" aria-labelledby="atlas-title">
-  <div class="heading"><h2 class="tcard" id="atlas-title"><span class="tcard-v">選舉特輯</span><span class="sq" style={squashStyle('兩屆縣市長選舉對照',.54)}>兩屆縣市長選舉對照</span></h2><p>色塊面積代表格內候選人得票率；點選縣市查看票數。</p><div class="report-status"><small>投票所全數回報</small><b>{fullyReported}<span> ／ {areas.length} 縣市</span></b></div></div>
+  <div class="heading"><h2 class="tcard" id="atlas-title">{#if !feature}<span class="tcard-v">選舉特輯</span>{/if}<span class="sq" style={squashStyle('兩屆縣市長選舉對照',.54)}>兩屆縣市長選舉對照</span></h2><p>色塊面積代表格內候選人得票率；點選縣市查看票數。</p><div class="report-status"><small>投票所全數回報</small><b>{fullyReported}<span> ／ {areas.length} 縣市</span></b></div></div>
   {#if closest.length}
     <div class="close-races">
       <strong>2026 最小票差</strong>

@@ -59,13 +59,9 @@ const charts = [
 const chartNumber = (n:number,unit:string) => unit==='%' ? n.toFixed(2)+'%' : n+' 席';
 const markNames:Record<string,string>={'◎':'當選','●':'婦女保障當選','?':'同票待抽籤','＜':'未達最低當選票數','<':'未達最低當選票數','-':'排擠'};
 ---
-<ElectionSpecial paper title="2026 地方選舉結果分析｜縣市長票差、政黨得票與議員席次" description="比較 22 縣市的首長得票、兩屆黨籍變化與各議員選區逐人結果。" skipHref="#analysis">
+<ElectionSpecial heading="結果分析" title="2026 地方選舉結果分析｜縣市長票差、政黨得票與議員席次" description="比較 22 縣市的首長得票、兩屆黨籍變化與各議員選區逐人結果。" skipHref="#analysis">
+<div slot="stat" class="edition-total"><span>全臺縣市長有效票</span><strong>{format(total)}</strong><small>票</small></div>
 <article id="analysis">
-<a href="/elections/2026/special/">← 選舉特輯</a>
-<header class="edition">
-  <div class="edition-title"><span class="episode">最終話</span><h1><small>2026 地方選舉</small>結果分析</h1></div>
-  <div class="edition-total"><span>全臺縣市長有效票</span><strong>{format(total)}</strong><small>票</small></div>
-</header>
 <p class="intro">與 2022 年相比，<b>{changes.length} 個縣市</b>的當選人推薦政黨不同。六都由國民黨與民進黨各取三席。 <a href="#county-selector">查縣市結果 ↓</a></p>
 <section class="console" aria-labelledby="chart-heading">
 <h2 class="sr-only" id="chart-heading">兩屆選票對照</h2>
@@ -122,7 +118,7 @@ const markNames:Record<string,string>={'◎':'當選','●':'婦女保障當選'
   window.addEventListener('hashchange',selectCounty);
 </script>
 <style>
-article{max-width:1100px;margin:24px auto;font-variant-numeric:tabular-nums}
+article{margin:18px auto;font-variant-numeric:tabular-nums}
 h1,h2,h3{font-family:var(--serif);line-height:1.25}h1{font-size:clamp(32px,5vw,62px);margin:.35em 0}h2{margin:1.6em 0 .4em;padding-top:.5em}h3{color:#222}p{max-width:66em;line-height:1.65}a{color:#85271d}
 .scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}th,td{text-align:right;white-space:nowrap;padding:.5em .7em;border-bottom:1px solid #ddd}th:first-child,td:first-child{text-align:left}thead{background:#f4f4f4}summary{cursor:pointer;padding:10px 0;font-weight:700}details{border-bottom:1px solid #ddd}details[open]{padding-bottom:12px}section{scroll-margin-top:1em}li{margin:.45em 0}
 
@@ -143,11 +139,6 @@ h1,h2,h3{font-family:var(--serif);line-height:1.25}h1{font-size:clamp(32px,5vw,6
 .seat-strip{display:flex;height:10px;gap:2px}.seat-legend{margin:12px 0 20px;font-size:14px}.seat-legend i{margin-right:4px}.county-panel h4{margin-bottom:8px}
 @media(max-width:600px){.chart-row{grid-template-columns:5.3em 1fr;gap:4px 6px}.chart-row>strong{grid-row:span 2}.swing{grid-column:2}.lane{grid-template-columns:1fr 59px}.match{grid-template-columns:1fr 1fr}.match .gap{grid-column:1/-1;grid-row:1}.match>div{font-size:13px}.key{font-size:12px}.county-picker{gap:5px}}
 
-.edition{display:grid;grid-template-columns:1.4fr 1fr;align-items:end;gap:20px;border-bottom:1px solid #ddd;margin-top:10px;padding:20px 0 17px}
-.edition-title{display:flex;align-items:stretch;gap:12px}
-.episode{writing-mode:vertical-rl;color:#982719;letter-spacing:.18em;text-align:center;font:900 15px var(--serif);padding:3px}
-.edition h1{margin:0;line-height:1;letter-spacing:-.075em;font-size:clamp(46px,6vw,78px);font-weight:900}
-.edition h1 small{display:block;font:800 clamp(14px,2vw,21px) var(--serif);letter-spacing:.05em;margin:0 0 7px .12em}
 .edition-total{text-align:right;color:#9b281b}.edition-total span{display:block;font-weight:700;color:#444}.edition-total strong{font:850 clamp(29px,4.3vw,57px)/1.05 var(--sans);letter-spacing:-.07em}.edition-total small{margin-left:5px}
 .intro{margin:.8em 0 1.5em}.intro a{white-space:nowrap;font-weight:700}
 .console{border:0;padding:0 0 20px;background:transparent}
@@ -158,6 +149,6 @@ h1,h2,h3{font-family:var(--serif);line-height:1.25}h1{font-size:clamp(32px,5vw,6
 .plot h3{grid-column:1;grid-row:1;font-size:clamp(23px,2.7vw,35px)}.plot .scale{grid-column:1;grid-row:2;line-height:1.6;align-self:start;max-width:14em}
 .plot>.chart-row,.plot>details{grid-column:2}.plot>.chart-row:first-of-type{grid-row:1;border-top:0}.plot>.chart-row:nth-of-type(2){grid-row:2}
 .chart-row{padding:10px 0}.track{height:10px}.county-panel{border:0;border-top:4px solid #a62d20}
-@media(max-width:720px){.plot{display:block}.plot .scale{max-width:none}.edition{gap:8px}.edition-title{gap:6px}.edition-total span{font-size:12px}}
-@media(max-width:420px){.edition h1{font-size:42px}.edition-total strong{font-size:26px}.episode{font-size:12px}}
+@media(max-width:720px){.plot{display:block}.plot .scale{max-width:none}.edition-total span{font-size:12px}}
+@media(max-width:420px){.edition-total strong{font-size:26px}}
 </style>

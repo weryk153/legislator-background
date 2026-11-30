@@ -1,19 +1,8 @@
 ---
 import ElectionSpecial from '../../../layouts/ElectionSpecial.astro';
 import CountyResultsMap from '../../../components/CountyResultsMap.astro';
-import { squashStyle } from '../../../lib/squash';
 ---
-<ElectionSpecial title="地方選舉開票專輯・最終話｜2022・2026｜政治人物背景資料庫" description="對照全臺 22 縣市的縣市長選舉，查看 2022 年當選人、2026 年領先者及兩屆得票率。" skipHref="#atlas-title">
-        <section class="cover" aria-labelledby="cover-title">
-          <div class="cover-copy">
-            <p class="years"><strong class="episode">最終話</strong>2022 <span>／</span> 2026</p>
-            <h1 id="cover-title"><span class="sq" style={squashStyle('地方選舉',.61)}>地方選舉</span><span class="sq" style={squashStyle('開票專輯',.61)}>開票專輯</span></h1>
-            <nav aria-label="專輯內容"><a href="/elections/2026/special/analysis/">開票結果分析 →</a><a href="#atlas-title">進入全國雙圖 ↓</a><a href="#comparison-table">逐縣市得票 ↓</a></nav>
-          </div>
-          <div class="cover-art" aria-hidden="true">
-            <svg viewBox="0 0 200 240" class="crest"><g fill="none" stroke="currentColor"><path d="M28 224 151 29" stroke-width="3"/><path d="m40 204 3-65 14 43Zm18-29 1-69 16 43Zm19-30 3-72 16 44Zm21-33 11-63 13 26Zm24-38 28-63 7 15ZM47 199l69-31-49 11Zm21-33 73-29-51 9Zm22-35 67-25-49 6Zm24-39 56-20-39 2Z" fill="currentColor" stroke="none"/></g></svg>
-            <span>26</span></div>
-        </section>
+<ElectionSpecial heading="地方選舉開票專輯" title="地方選舉開票專輯・最終話｜2022・2026｜政治人物背景資料庫" description="對照全臺 22 縣市的縣市長選舉，查看 2022 年當選人、2026 年領先者及兩屆得票率。" skipHref="#atlas-title">
         <CountyResultsMap compare feature />
 </ElectionSpecial>
     <script>
@@ -29,22 +18,8 @@ import { squashStyle } from '../../../lib/squash';
       }
     </script>
 <style>
-  .cover{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);position:relative;isolation:isolate;overflow:hidden;background:#18141e;border-bottom:3px solid #ff7950;margin:12px 0 20px}
-  .cover-copy{z-index:1;padding:14px clamp(14px,2vw,28px)}.years{margin:0 0 5px;color:#ff9974;font:800 12px var(--sans);letter-spacing:.18em}.years span{color:#9b759c}
-  .episode{margin-inline-end:.8em;padding-inline-end:.8em;border-inline-end:1px solid #9b759c;font:900 14px var(--serif);letter-spacing:.1em}
-  h1{display:flex;flex-wrap:wrap;gap:0 .12em;font:900 clamp(30px,3.4vw,50px)/1.06 var(--serif);margin:0}
-  nav{display:flex;gap:12px 22px;flex-wrap:wrap;margin:8px 0 0;font-size:14px}nav a{color:#c9e9a3;text-decoration-thickness:1px;text-underline-offset:5px}
-  .cover-art{position:relative;display:grid;place-items:center;background:repeating-linear-gradient(115deg,#49304e 0 15%,#604368 15% 18%,#342438 18% 40%);clip-path:polygon(25% 0,100% 0,100% 100%,0 100%);overflow:hidden}
-  .crest{position:absolute;inset:1% auto auto 2%;height:102%;width:72%;color:#e89064;opacity:.31;transform:rotate(-8deg)}
-  .cover-art span{font:900 clamp(58px,7.5vw,100px)/1 var(--serif);letter-spacing:-.13em;color:#291d30;-webkit-text-stroke:1px #d3abcf;transform:translate(-2%,5%)}
-  .cover-art::after{content:"";position:absolute;bottom:0;right:0;width:62%;height:5px;background:repeating-linear-gradient(120deg,#ff7950 0 10px,#17121b 10px 18px)}
-  @media(prefers-reduced-motion:no-preference){
-    .cover-copy{animation:title-in .48s ease-out both}.cover-art{animation:shutter .7s cubic-bezier(.16,1,.3,1) both}
-    :global(.map-intro .tile-map a g){animation:cell-in .42s ease-out backwards;animation-delay:var(--tile-delay)}
-    :global(.tile-map .tile){transition:fill .16s,stroke .16s}
-    @keyframes cell-in{from{opacity:.1}to{opacity:1}}
-    @keyframes title-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-    @keyframes shutter{from{clip-path:polygon(100% 0,100% 0,100% 100%,100% 100%)}to{clip-path:polygon(25% 0,100% 0,100% 100%,0 100%)}}
-  }
-  @media(max-width:620px){.cover{grid-template-columns:minmax(0,1fr) 21%}.cover-copy{padding:12px 10px}.cover-art span{font-size:clamp(44px,12vw,66px)}nav{gap:4px 12px;font-size:13px}}
+@media(prefers-reduced-motion:no-preference){
+  :global(.map-intro .tile-map a g){animation:cell-in .42s ease-out backwards;animation-delay:var(--tile-delay)}
+  @keyframes cell-in{from{opacity:.1}to{opacity:1}}
+}
 </style>
