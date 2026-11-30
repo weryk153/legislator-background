@@ -4,16 +4,20 @@ import ElectionSpecial from '../../../../layouts/ElectionSpecial.astro';
 import snapshot from '../../../../data/election-counts-2026.json';
 import resultMarks from '../../../../data/election-result-marks-2026.json';
 import {COUNTY_KEYS} from '../../../../lib/countyKeys';
+import {partyColor} from '../../../../lib/countyResult';
 import {normalizeParty} from '../../../../lib/partyNames';
 import type {MapArea} from '../../../../lib/mapTypes';
 
 const old: MapArea[] = JSON.parse(readFileSync('public/data/map/national.json','utf8')).areas;
 const marks: Record<string,Record<string,string>> = resultMarks;
-const parties = new Map<string,{votes:number; previousVotes:number; chiefs:number; previousChiefs:number; seats:number}>();
+const parties = new Map<string,{votes:number; previousVotes:number; chiefs:number; previousChiefs:number; previousSeats:number; seats:number}>();
 function party(name:string) {
   name = normalizeParty(name);
-  if (!parties.has(name)) parties.set(name,{votes:0,previousVotes:0,chiefs:0,previousChiefs:0,seats:0});
+  if (!parties.has(name)) parties.set(name,{votes:0,previousVotes:0,chiefs:0,previousChiefs:0,previousSeats:0,seats:0});
   return parties.get(name)!;
+}
+for (const area of old) {
+  for (const entry of area.seats) party(entry.partyName).previousSeats += entry.seats;
 }
 const elected = (mark:string) => mark==='◎' || mark==='●';
 const counties = COUNTY_KEYS.map(county => {
@@ -32,8 +36,13 @@ const counties = COUNTY_KEYS.map(county => {
   chief.rows.forEach(c=>party(c.party).votes+=c.votes);
   const districts=races.filter(r=>!r.chief);
   districts.forEach(d=>d.rows.filter(r=>elected(r.mark)).forEach(c=>party(c.party).seats++));
+  const tally=new Map<string,number>();
+  for (const d of districts) for (const r of d.rows.filter(r=>elected(r.mark))) {
+    const name=normalizeParty(r.party);
+    tally.set(name,(tally.get(name) ?? 0)+1);
+  }
   const total=chief.rows.reduce((n,c)=>n+c.votes,0);
-  return {...county,chief,winner,second,previous,total,districts,margin:winner.votes-second.votes,points:100*(winner.votes-second.votes)/total};
+  return {...county,tally,chief,winner,second,previous,total,districts,margin:winner.votes-second.votes,points:100*(winner.votes-second.votes)/total};
 });
 const sorted=[...counties].sort((a,b)=>a.points-b.points);
 const allParties=[...parties].sort((a,b)=>b[1].votes-a[1].votes || b[1].seats-a[1].seats);
@@ -42,6 +51,12 @@ const oldTotal=allParties.reduce((n,[,p])=>n+p.previousVotes,0);
 const changes=counties.filter(c=>normalizeParty(c.previous.partyName)!==normalizeParty(c.winner.party));
 const format=(n:number)=>n.toLocaleString('zh-TW');
 const delta=(n:number)=>(n>0?'+':'')+n.toFixed(2);
+const charts = [
+  {key:'share', title:'首長得票率', unit:'%', limit:100, rows:allParties.map(([name,p])=>({name, before:100*p.previousVotes/oldTotal, after:100*p.votes/total}))},
+  {key:'chief', title:'縣市長席次', unit:'席', limit:22, rows:allParties.map(([name,p])=>({name, before:p.previousChiefs, after:p.chiefs}))},
+  {key:'council', title:'議員席次', unit:'席', limit:400, rows:allParties.map(([name,p])=>({name, before:p.previousSeats, after:p.seats}))}
+];
+const chartNumber = (n:number,unit:string) => unit==='%' ? n.toFixed(2)+'%' : n+' 席';
 const markNames:Record<string,string>={'◎':'當選','●':'婦女保障當選','?':'同票待抽籤','＜':'未達最低當選票數','<':'未達最低當選票數','-':'排擠'};
 ---
 <ElectionSpecial title="2026 地方選舉結果分析｜縣市長票差、政黨得票與議員席次" description="比較 22 縣市的首長得票、兩屆黨籍變化與各議員選區逐人結果。" skipHref="#analysis">
@@ -49,6 +64,23 @@ const markNames:Record<string,string>={'◎':'當選','●':'婦女保障當選'
 <a href="/elections/2026/special/">← 選舉特輯</a>
 <h1>2026 地方選舉結果分析</h1>
 <p>全臺縣市長候選人合計獲得 <b>{format(total)} 張有效票</b>。與 2022 年相比，{changes.length} 個縣市的當選人推薦政黨不同。六都由國民黨與民進黨各取三席。</p>
+<section class="console" aria-labelledby="chart-heading">
+<header class="console-head"><div><p class="yearline">2022 ／ 2026</p><h2 id="chart-heading">兩屆選票對照</h2></div><span class="key"><i></i>2022 <i></i>2026</span></header>
+<nav class="metric-nav" aria-label="圖表指標">{charts.map(chart=><a href={'#chart-'+chart.key}>{chart.title}</a>)}</nav>
+{charts.map(chart=>{
+  const rows=chart.rows.filter(r=>r.before || r.after).sort((a,b)=>Math.max(b.before,b.after)-Math.max(a.before,a.after));
+  return <section class="plot" id={'chart-'+chart.key}><h3>{chart.title}</h3>
+  <p class="scale">刻度 0–{chart.limit}{chart.unit}　／　{chart.key==='share'?'各黨首長票占全臺首長有效票':chart.key==='chief'?'兩屆各 22 席':'全臺合計 2022 年 910 席、2026 年 919 席'}</p>
+  {[rows.slice(0,4),rows.slice(4)].map((group,index)=>{
+    if (!group.length) return null;
+    const bars=group.map(r=><div class="chart-row"><strong>{r.name}</strong><div class="lanes">
+      {[r.before,r.after].map((v,i)=><div class="lane"><span class="sr-only">{i===0?'2022':'2026'}</span><span class="track"><i class:list={['bar',{current:i===1}]} style={'width:'+v/chart.limit*100+'%'}></i></span><b>{chartNumber(v,chart.unit)}</b></div>)}
+    </div><span class="swing">{chart.key==='share'?delta(r.after-r.before)+' 個百分點':(r.after>r.before?'+':'')+(r.after-r.before)+' 席'}</span></div>);
+    return index===0?bars:<details><summary>其他 {group.length} 個政黨／身分</summary>{bars}</details>;
+  })}
+  </section>
+})}
+</section>
 <h2>首長得票與議會席次</h2>
 <p>全國得票率以各黨縣市長候選人總票數除以全臺首長有效票。增減以百分點表示。議員席次依中選會計票表的當選註記加總。</p>
 <div class="scroll"><table><thead><tr>{['推薦政黨','首長總票數','得票率','較 2022','首長席次（上屆 → 本屆）','本屆議員席次'].map(t=><th>{t}</th>)}</tr></thead><tbody>{allParties.filter(([,p])=>p.votes || p.previousVotes || p.seats).map(([name,p])=><tr><th>{name}</th><td>{format(p.votes)}</td><td>{(100*p.votes/total).toFixed(2)}%</td><td>{delta(100*(p.votes/total-p.previousVotes/oldTotal))}</td><td>{p.previousChiefs} → {p.chiefs}</td><td>{p.seats}</td></tr>)}</tbody></table></div>
@@ -60,13 +92,50 @@ const markNames:Record<string,string>={'◎':'當選','●':'婦女保障當選'
 <div class="scroll"><table><thead><tr>{['縣市','2022 當選','2026 當選','第二名','相差票數','差距（百分點）'].map(t=><th>{t}</th>)}</tr></thead><tbody>{sorted.map(c=><tr><th><a href={'#'+c.key}>{c.name}</a></th><td>{c.previous.name} · {normalizeParty(c.previous.partyName)}</td><td>{c.winner.name} · {normalizeParty(c.winner.party)}</td><td>{c.second.name}</td><td>{format(c.margin)}</td><td>{c.points.toFixed(2)}</td></tr>)}</tbody></table></div>
 <h2>各縣市逐區得票</h2>
 <p>展開選區可查每位候選人的票數、得票率及計票表註記。多席次選區含婦女保障名額，當選以原表註記為準。正式當選人名單以選委會公告為準。</p>
-{counties.map(c=><section id={c.key}><h3>{c.name}</h3>
+<nav id="county-selector" class="county-picker" aria-label="選縣市看票差與議員結果">{counties.map(c=><a href={'#'+c.key}>{c.name}</a>)}</nav>
+{counties.map(c=>{
+  return <section class="county-panel" id={c.key}><header class="county-head"><h3>{c.name}</h3><a href="#county-selector">選其他縣市 ↑</a></header>
+  <div class="match"><div><small>縣市長當選</small><strong>{c.winner.name}</strong>{c.winner.share.toFixed(2)}% · {format(c.winner.votes)} 票</div><div class="gap"><small>領先票差</small><strong>{format(c.margin)} <small>票</small></strong>{c.points.toFixed(2)} 個百分點</div><div><small>得票第二</small><strong>{c.second.name}</strong>{c.second.share.toFixed(2)}% · {format(c.second.votes)} 票</div></div>
+  <h4>議員當選席次</h4><div class="seat-strip">{[...c.tally].map(([name,n])=><i style={'flex:'+n+';background:'+partyColor(name)} title={name+' '+n+'席'}></i>)}</div>
+  <div class="seat-legend">{[...c.tally].map(([name,n])=><span><i style={'background:'+partyColor(name)}></i>{name} <b>{n}</b> 席</span>)}</div>
 {[c.chief,...c.districts].map(r=><details><summary>{r.title.replace(c.name,'').replace('候選人得票數','').trim()} · {r.rows.length} 人</summary>
 <p>投票所 {r.reported}／{r.total} 已回報 · 資料時間 {r.time} · <a href={r.url}>中選會原表 ↗</a></p>
-<div class="scroll"><table><thead><tr>{['號次','姓名','推薦政黨','票數','得票率','計票註記'].map(t=><th>{t}</th>)}</tr></thead><tbody>{r.rows.map(row=><tr><td>{row.number}</td><th>{row.name}</th><td>{normalizeParty(row.party)}</td><td>{format(row.votes)}</td><td>{row.share.toFixed(2)}%</td><td>{markNames[row.mark] ?? (row.mark || '—')}</td></tr>)}</tbody></table></div></details>)}</section>)}
+<div class="scroll"><table><thead><tr>{['號次','姓名','推薦政黨','票數','得票率','計票註記'].map(t=><th>{t}</th>)}</tr></thead><tbody>{r.rows.map(row=><tr><td>{row.number}</td><th>{row.name}</th><td>{normalizeParty(row.party)}</td><td>{format(row.votes)}</td><td>{row.share.toFixed(2)}%</td><td>{markNames[row.mark] ?? (row.mark || '—')}</td></tr>)}</tbody></table></div></details>)}</section>})}
 </article></ElectionSpecial>
+<script>
+  const panels = [...document.querySelectorAll<HTMLElement>('.county-panel')];
+  const links = [...document.querySelectorAll<HTMLAnchorElement>('.county-picker a')];
+  function selectCounty(){
+    const selected = panels.find(p=>'#'+p.id===location.hash) ?? panels.find(p=>!p.hidden) ?? panels[0];
+    for(const panel of panels) panel.hidden=panel!==selected;
+    for(const link of links){
+      if(link.hash==='#'+selected.id) link.setAttribute('aria-current','location');
+      else link.removeAttribute('aria-current');
+    }
+    if(location.hash==='#'+selected.id) selected.scrollIntoView();
+  }
+  selectCounty();
+  window.addEventListener('hashchange',selectCounty);
+</script>
 <style>
 article{max-width:1100px;margin:24px auto;font-variant-numeric:tabular-nums}
 h1,h2,h3{font-family:var(--serif);line-height:1.25}h1{font-size:clamp(32px,5vw,62px);margin:.35em 0}h2{margin:1.6em 0 .4em;border-top:3px solid #fa875b;padding-top:.5em}h3{color:#ffa482}p{max-width:66em;line-height:1.65}a{color:#cee8a2}
 .scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}th,td{text-align:right;white-space:nowrap;padding:.5em .7em;border-bottom:1px solid #534653}th:first-child,td:first-child{text-align:left}thead{background:#332939}summary{cursor:pointer;padding:10px 0;font-weight:700}details{border-bottom:1px solid #534653}details[open]{padding-bottom:12px}section{scroll-margin-top:1em}li{margin:.45em 0}
+
+.console,.county-panel{border:1px solid #67516a;background:#1a151e;padding:clamp(14px,2.3vw,30px);margin-block:2rem}
+.console-head,.county-head{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:2px solid #ff875f}
+.console-head h2,.county-head h3{margin:.15em 0 .35em;border:0;padding:0;font-size:clamp(25px,4vw,44px)}
+.yearline,.gap,.swing{color:#ffa47f}.yearline{font-weight:800;letter-spacing:.15em;margin:0;font-size:12px}
+.key,.seat-legend,.metric-nav,.county-picker{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.key i,.seat-legend i{display:inline-block;width:12px;height:8px;background:#b597ca}.key i:last-of-type{background:#d1ee8d}
+.metric-nav a,.county-picker a{padding:8px 12px;border:1px solid #705578;text-decoration:none}.metric-nav{margin-top:14px}
+.county-picker a:hover,.county-picker [aria-current],.metric-nav a:hover{background:#cde88c;color:#17151a}
+.plot{margin-top:26px}.plot h3{margin:0}.scale,.match small{color:#c6b9c8;font-size:13px}.scale{margin:4px 0 10px}
+.chart-row{display:grid;grid-template-columns:minmax(70px,1fr) 4fr minmax(100px,1fr);align-items:center;gap:14px;padding:8px 0;border-top:1px solid #483b50}
+.lane{display:grid;grid-template-columns:1fr 75px;align-items:center;gap:8px}.lane b,.swing{text-align:right;font-size:13px}
+.track{height:8px;background:repeating-linear-gradient(90deg,#3a3040 0 calc(25% - 1px),#68516b calc(25% - 1px) 25%)}.bar{display:block;height:100%;background:#b597ca}.bar.current{background:#d1ee8d}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.county-head a{font-size:14px}.match{display:grid;grid-template-columns:repeat(3,1fr);margin-top:14px;gap:6px}.match>div{background:#302536;padding:12px;display:grid;align-content:center;gap:4px}.match strong{font:900 clamp(20px,3vw,38px) var(--serif)}.match .gap{background:#382720}
+.seat-strip{display:flex;height:10px;gap:2px}.seat-legend{margin:12px 0 20px;font-size:14px}.seat-legend i{margin-right:4px}.county-panel h4{margin-bottom:8px}
+@media(max-width:600px){.chart-row{grid-template-columns:5.3em 1fr;gap:4px 6px}.chart-row>strong{grid-row:span 2}.swing{grid-column:2}.lane{grid-template-columns:1fr 59px}.match{grid-template-columns:1fr 1fr}.match .gap{grid-column:1/-1;grid-row:1}.match>div{font-size:13px}.key{font-size:12px}.county-picker{gap:5px}}
 </style>
