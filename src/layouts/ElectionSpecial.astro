@@ -30,7 +30,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? Astro.url);
 </html>
 <style>
   body{margin:0;background:#100e14;color:#fff4e7}.shell{max-width:1370px;margin:auto;padding:0 clamp(14px,4vw,64px) 32px}
-  body.paper{background:#f7f3e9;color:#241f1c;color-scheme:light}
+  body.paper{background:#fff;color:var(--fg);color-scheme:light}
   .mast,footer{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:18px 0;border-bottom:1px solid #584658}
   .mast a,footer a{color:inherit;text-decoration:none}.mast a:first-child{font:900 23px var(--serif)}a:hover{text-decoration:underline}
   footer{justify-content:flex-start;border-block:1px solid #584658;margin:32px 0 0;font-size:14px}
