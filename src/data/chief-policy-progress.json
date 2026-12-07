@@ -439,5 +439,264 @@
     "sourceUrl": "https://sntroot.e-land.gov.tw/News_Content.aspx?n=11276&s=133324&sms=12833",
     "reviewedOn": "2026-12-07",
     "updatedAt": "2026-12-07T19:51:17+08:00"
+  },
+  {
+    "policyId": "tsai-yi-yu-2026-01-04-4-news",
+    "topic": "科技基礎設施",
+    "status": "再生水供應評估已決標",
+    "summary": "嘉義縣水利處的執行情形表記載，南科嘉義園區再生水供應可行性評估於 2023 年 9 月 5 日完成決標，2024 年仍在履約。這筆委託的範圍是評估及後續作業。",
+    "next": "評估報告是否驗收？工程何時核定、預計每日可供水多少？",
+    "sourceTitle": "嘉義縣氣候變遷調適執行情形｜公共污水處理廠再生水推動計畫",
+    "sourceUrl": "https://service.cca.gov.tw/File/Get/cca/zh-tw/YIUz1SABikStGdy#page=12",
+    "reviewedOn": "2026-12-07",
+    "updatedAt": "2026-12-07T20:42:26+08:00"
+  },
+  {
+    "policyId": "2026-hsinchu-cheng-tribal-participation",
+    "topic": "族語與文化傳承",
+    "status": "年度計畫已列族語推廣員與家庭獎助",
+    "summary": "新竹縣原住民族行政處 2026 年施政計畫列有專職族語推廣人員，由其進入學校、教會及家庭推廣族語，也規劃獎助三等親家屬在家以族語教導幼兒。",
+    "next": "哪些部落獲得經費自主辦理文化紀錄？年度受益家庭及核銷金額為何？",
+    "sourceTitle": "新竹縣原住民族行政處｜115 年施政計畫",
+    "sourceUrl": "https://ws.hsinchu.gov.tw/Download.ashx?n=5Y6f5L2P5rCR5peP6KGM5pS%2F6JmVMTE15bm05bm05bqm5pa95pS%2F6KiI55WrLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzg1OTcvMjc5MTM4Lzk0MzdiYTNhLTE2YTktNDE4ZC04YjhhLWNlMWE0NzgxNGE2ZC5wZGY%3D#page=1",
+    "reviewedOn": "2026-12-07",
+    "updatedAt": "2026-12-07T20:42:26+08:00"
+  },
+  {
+    "policyId": "cand-陳振中-澎湖縣-2026-04-02-2-news",
+    "topic": "民生與照護",
+    "status": "衛生局已公布直升機後送實例",
+    "summary": "澎湖縣衛生局 2026 年 10 月 28 日公告，10 月 24 日有病人經遠距會診平台啟動後送，由澎湖轉至高雄就醫。文件可確認既有轉診流程曾實際運作。",
+    "next": "後續有無增加備勤資源、縮短轉送時間？其餘交通與照護承諾是否已有方案？",
+    "sourceTitle": "澎湖縣衛生局｜緊急醫療直升機後送紀錄",
+    "sourceUrl": "https://www.penghu.gov.tw/phchb/home.jsp?act=view&dataserno=11510280006&id=136&mserno=201110100002",
+    "reviewedOn": "2026-12-07",
+    "updatedAt": "2026-12-07T20:42:26+08:00"
+  },
+  {
+    "policyId": "2026-wang-mei-hui-all-age-care-0902",
+    "topic": "學校午餐",
+    "status": "免費午餐已實施，次年食材加碼列入預算規劃",
+    "summary": "嘉義市 115 學年度公立國中小及私校國中部午餐免費，市府自編食材補助為國中每生每餐 45 元、國小 40 元。市長另於 10 月說明，規劃 116 年每餐增加 5 元。",
+    "next": "116 年法定預算核定多少？各校從哪一餐開始適用新額度？",
+    "sourceTitle": "嘉義市校園午餐實施說明｜中央社訊息平台原稿",
+    "sourceUrl": "https://www.cna.com.tw/postwrite/chi/443010",
+    "additionalSources": [
+      {
+        "title": "中央社｜市長說明 116 年食材費預算規劃",
+        "url": "https://www.cna.com.tw/news/aloc/202610100125.aspx"
+      }
+    ],
+    "reviewedOn": "2026-12-07",
+    "updatedAt": "2026-12-07T20:42:26+08:00"
+  },
+  {
+    "policyId": "tsai-yi-yu-2026-01-04-4-news",
+    "topic": "工業與居住",
+    "status": "民雄無人機園區開發計畫已有核定經費",
+    "summary": "立法院預算評估記錄，行政院於 2024 年 8 月核定中科院民雄航太暨無人機產業園區開發計畫，總經費 68 億 5,903 萬元由公共建設預算支應。這是中央核定的既有園區計畫。",
+    "next": "園區基礎設施實際完工與招商情形如何？鄰近社宅是否另有基地及預算？",
+    "sourceTitle": "立法院預算評估｜民雄航太暨無人機產業園區",
+    "sourceUrl": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=55983&pid=249848",
+    "reviewedOn": "2026-12-07",
+    "updatedAt": "2026-12-07T20:42:26+08:00"
+  },
+  {
+    "policyId": "2026-chen-ting-fei-tourism-0901",
+    "topic": "區域觀光與產業串聯",
+    "status": "府城、安平與台江已有串聯路線",
+    "summary": "臺南市府於 2024 年 12 月公告，自 2025 年元旦整併兩條觀光公車為每日行駛的 98 府城台江線。這份公告可核對既有旅遊動線，五條觀光軸的整體計畫仍待查。",
+    "next": "五條軸線各有哪些新路段、經費、轉乘安排及旅客停留數據？",
+    "sourceTitle": "臺南市政府｜98 府城台江線整併公告",
+    "sourceUrl": "https://www.tainan.gov.tw/news_content.aspx?n=13370&s=8711967",
+    "reviewedOn": "2026-12-07",
+    "updatedAt": "2026-12-07T20:42:26+08:00"
+  },
+  {
+    "policyId": "2026-wu-hsiu-hua-education-0923",
+    "topic": "語言、閱讀與數位教育",
+    "status": "縣教育處已列出數位學習及閱讀計畫",
+    "summary": "臺東縣教育處列有數位學習推動辦公室、國中小閱讀推動計畫及圖書館閱讀推動教師計畫，可核對既有分工。",
+    "next": "新增哪些學校或幼兒園？城鄉學生的設備及使用差距有無公布？",
+    "sourceTitle": "臺東縣教育處｜資訊暨終身教育科業務",
+    "sourceUrl": "https://www.boe.ttct.edu.tw/home2/page0b.php",
+    "reviewedOn": "2026-12-07",
+    "updatedAt": "2026-12-07T20:42:26+08:00"
+  },
+  {
+    "policyId": "2026-wu-hsiu-hua-education-0923",
+    "topic": "偏鄉師資",
+    "status": "偏遠學校教師久任獎金已有承辦窗口",
+    "summary": "臺東縣教育處學務管理科將偏遠地區學校教師久任獎金、公費生需求提報與分發列為業務，提供核對留任及補充師資措施的起點。",
+    "next": "縣內各學年實際獲獎教師、留任率與未補足缺額各有多少？",
+    "sourceTitle": "臺東縣教育處｜學務管理科業務",
+    "sourceUrl": "https://www.boe.ttct.edu.tw/home2/page0c.php",
+    "reviewedOn": "2026-12-07",
+    "updatedAt": "2026-12-07T20:42:26+08:00"
+  },
+  {
+    "policyId": "2026-wang-mei-hui-all-age-care-0902",
+    "topic": "青年國際參與",
+    "status": "代表國家參加國際體育競賽已有獎勵辦法",
+    "summary": "嘉義市體育獎勵金設置要點將設籍滿一年、經全國性單項協會選拔代表我國參賽的選手列入獎勵對象。文件訂的是競賽獎勵，青年出國旅費、藝文展演與交流仍須另查。",
+    "next": "哪些出國費用可於出發前申請？有無涵蓋藝文團隊的補助辦法？",
+    "sourceTitle": "嘉義市政府｜體育獎勵金設置要點",
+    "sourceUrl": "https://icmp-ws.chiayi.gov.tw/Download.ashx?n=5ZiJ576p5biC6auU6IKy542O5Yu16YeR6Kit572u6KaB6bueLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDMzL3JlbGZpbGUvMTIxOTcvNTkyMzQxLzM5ZWJmNzZhLTU0ZjMtNGJiMS1hYzBhLTI3MjI5YTVlYzVjYS5wZGY%3D#page=1",
+    "reviewedOn": "2026-12-07",
+    "updatedAt": "2026-12-07T20:42:26+08:00"
+  },
+  {
+    "policyId": "2026-wang-mei-hui-all-age-care-0902",
+    "topic": "長者補助評估",
+    "status": "80 歲以上長者健保費已有試辦補助",
+    "summary": "嘉義市 2026 年 7 月起對設籍滿六個月、年滿 80 歲者試辦健保費補助，免另行申請，當年度每人每月最高 826 元。",
+    "next": "補助是否放寬年齡或提高上限？假牙補助的資格與額度是否另有修正？",
+    "sourceTitle": "嘉義市長者健保費試辦說明｜中央社訊息平台原稿",
+    "sourceUrl": "https://www.cna.com.tw/postwrite/chi/438245",
+    "reviewedOn": "2026-12-07",
+    "updatedAt": "2026-12-07T20:42:26+08:00"
+  },
+  {
+    "policyId": "mayor-lienchiang-2026-10-02-1-news",
+    "topic": "在地醫療與後送",
+    "status": "連江已有駐地備勤航空器及遠距轉診機制",
+    "summary": "衛福部 2025 年 6 月說明，連江已配置航空器駐地備勤，離島可透過遠距會診平台辦理空中轉診。部立醫院選址與指定醫院即時接治須另查。",
+    "next": "是否簽訂新的接治協議？後送等候時間及北竿醫院設置計畫有無公布？",
+    "sourceTitle": "衛生福利部｜離島空中轉診醫療後送",
+    "sourceUrl": "https://www.mohw.gov.tw/cp-7177-82874-1.html",
+    "reviewedOn": "2026-12-07",
+    "updatedAt": "2026-12-07T20:42:26+08:00"
+  },
+  {
+    "policyId": "chenyu-jen-2026-09-28-2-news",
+    "topic": "教師支持與幼教",
+    "status": "教師個別諮商已有服務辦法",
+    "summary": "金門縣辦法涵蓋縣府主管高中以下學校專任教師及任職滿一學期的代理教師。個別諮商原則每人每年八次，特殊情形經評估可增至十二次。",
+    "next": "教師減負、幼教人力及小班化有無新增編制與預算？",
+    "sourceTitle": "金門縣政府｜教師諮商輔導支持體系設立及服務辦法",
+    "sourceUrl": "https://law.kinmen.gov.tw/LawContent.aspx?id=GL000642",
+    "reviewedOn": "2026-12-07",
+    "updatedAt": "2026-12-07T20:42:26+08:00"
+  },
+  {
+    "policyId": "chenyu-jen-2026-09-28-2-news",
+    "topic": "學習與共融",
+    "status": "教育處已訂數位公開課的年度目標",
+    "summary": "金門縣 114 年教育施政計畫把數位學習模式公開課列為績效指標，目標 25 場。這是計畫場次，實際開課及學生學習成果仍待執行報告。",
+    "next": "後續年度有無 AI 素養課程、共融支持及實際參與校數？",
+    "sourceTitle": "金門縣政府｜114 年教育部門施政計畫與績效目標",
+    "sourceUrl": "https://ws.kinmen.gov.tw/Download.ashx?n=6YeR6ZaA57ij5pS%2F5bqcMTE05bm05bqm5pa95pS%2F6KiI55WrLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzAyL3JlbGZpbGUvMTE5NTQvNzc2NTQ1LzgxMDkwYmI3LTc0MzYtNGZhNi04YTk5LTJjMjE3MTY1NjkyYi5wZGY%3D#page=24",
+    "reviewedOn": "2026-12-07",
+    "updatedAt": "2026-12-07T20:42:26+08:00"
+  },
+  {
+    "policyId": "2026-chen-yu-jen-youth-1120",
+    "topic": "青年與體育專責局處",
+    "status": "組織自治條例仍將體育保健列於教育處",
+    "summary": "金門縣政府組織自治條例列明體育保健由教育處掌理，可據此比對研議中的青年與體育專責局處。",
+    "next": "是否已提出修正草案、編制表及經費？議會何時審議？",
+    "sourceTitle": "金門縣政府｜組織自治條例",
+    "sourceUrl": "https://law.kinmen.gov.tw/LawContent.aspx?id=FL000235",
+    "reviewedOn": "2026-12-07",
+    "updatedAt": "2026-12-07T20:42:26+08:00"
+  },
+  {
+    "policyId": "mayor-pingtung-2026-09-24-2-news",
+    "topic": "產業延伸",
+    "status": "屏東園區已將太空科技列入產業規劃",
+    "summary": "南科管理局的屏東園區規劃列出地面接收設備、衛星及火箭零組件等方向，並規劃串聯縣內科研火箭發射場域。",
+    "next": "哪些廠商已獲准進駐或投產？縣府投入的供應鏈輔導經費是多少？",
+    "sourceTitle": "國科會南科管理局｜屏東園區產業定位",
+    "sourceUrl": "https://www.stsp.gov.tw/web/WEB/Jsp/Page/cindex.jsp?frontTarget=DEFAULT&thisRootID=732",
+    "reviewedOn": "2026-12-07",
+    "updatedAt": "2026-12-07T20:42:26+08:00"
+  },
+  {
+    "policyId": "2026-ho-hsin-chun-sanitation-0924",
+    "topic": "人力與轉正",
+    "status": "環保局已公告儲備隊員甄選名額",
+    "summary": "臺中市環保局 115 年度甄選預計進用 200 人，其中一般組 75 人、儲備駕駛 100 人、社會關懷組 25 人。公告記載招募名額，正式編制與轉正速度仍待人事資料。",
+    "next": "實際進用及轉正各多少人？等候轉正的時間是否縮短？",
+    "sourceTitle": "臺中市環保局｜115 年度儲備清潔隊員甄選",
+    "sourceUrl": "https://www.taichung.gov.tw/8868/8872/9962/3261226",
+    "reviewedOn": "2026-12-07",
+    "updatedAt": "2026-12-07T20:42:26+08:00"
+  },
+  {
+    "policyId": "ho-hsin-chun-direct-edae3b68e3",
+    "topic": "敬老卡與口腔健康",
+    "status": "敬老愛心卡每月 1,000 點，餘點月底歸零",
+    "summary": "臺中市府在點數澄清公告中說明，每月提供 1,000 點，當月未用完即歸零。可用這項既有規則比對選前的點數累積主張。",
+    "next": "是否修正點數效期、使用場域及假牙補助上限？",
+    "sourceTitle": "臺中市政府｜敬老愛心卡點數與使用規則",
+    "sourceUrl": "https://www.taichung.gov.tw/3328598/post",
+    "reviewedOn": "2026-12-07",
+    "updatedAt": "2026-12-07T20:42:26+08:00"
+  },
+  {
+    "policyId": "ho-hsin-chun-direct-edae3b68e3",
+    "topic": "職訓與高齡就業",
+    "status": "勞工局已辦理含 AI 應用在內的職訓",
+    "summary": "臺中市勞工局 115 年度公告列出 AI、半導體及無人機等課程。各類職訓合計逾 2,600 參訓人次，公告未單列 AI 或高齡學員人數。",
+    "next": "專屬 AI 平台與樂齡人才中心是否成立？媒合就業人數為何？",
+    "sourceTitle": "臺中市勞工局｜115 年度多元職業訓練辦理情形",
+    "sourceUrl": "https://www.taichung.gov.tw/8868/8872/9962/3384295",
+    "reviewedOn": "2026-12-07",
+    "updatedAt": "2026-12-07T20:42:26+08:00"
+  },
+  {
+    "policyId": "2026-lai-jui-lung-youth-0709",
+    "topic": "身心健康與參與",
+    "status": "青年公共參與已列入年度施政計畫",
+    "summary": "高雄市青年局 115 年度計畫列出青年事務委員會、公民培訓、工作坊及社區參與。可核對公共參與部分，青年心理健康與職場運動措施仍待查。",
+    "next": "各項活動是否執行？心理支持與職場運動有無另編經費？",
+    "sourceTitle": "高雄市青年局｜115 年度施政計畫",
+    "sourceUrl": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/412/RelFile/74256/68161/af8b89ca-c192-4bb3-9538-f08116100eed.pdf#page=3",
+    "reviewedOn": "2026-12-07",
+    "updatedAt": "2026-12-07T20:42:26+08:00"
+  },
+  {
+    "policyId": "2026-lai-family-support-1101",
+    "topic": "育兒基金與空間",
+    "status": "既有新生兒禮包已有發放紀錄",
+    "summary": "高雄市社會局向議會報告，2025 年 7 至 12 月共發放 6,134 份新生兒禮包，內含育兒資訊及嬰幼兒用品。",
+    "next": "禮包是否按家庭需求調整？育兒基金、公園及兒童圖書館有無各自的預算？",
+    "sourceTitle": "高雄市議會｜社會局第 4 屆第 7 次定期大會業務報告",
+    "sourceUrl": "https://cissearch.kcc.gov.tw/Upload/Attachment/BusinessReport/1702/ad6da874-206a-47a6-a6ca-fa31235d4949.pdf#page=15",
+    "reviewedOn": "2026-12-07",
+    "updatedAt": "2026-12-07T20:42:26+08:00"
+  },
+  {
+    "policyId": "2026-lai-family-support-1101",
+    "topic": "敬老與銀髮健康",
+    "status": "敬老卡現行標準為每季 1,800 點",
+    "summary": "高雄市公告，首次辦卡當季按剩餘月份給點，其後每季 1,800 點。完整四季合計 7,200 點，可用來對照每年 15,000 點的承諾。",
+    "next": "點數何時調整？新增哪些特約場館、無障礙步道及銀髮健身據點？",
+    "sourceTitle": "高雄市政府｜敬老卡優惠及首次領點規則",
+    "sourceUrl": "https://older.kcg.gov.tw/cp.aspx?n=4B8F94057BD83363",
+    "reviewedOn": "2026-12-07",
+    "updatedAt": "2026-12-07T20:42:26+08:00"
+  },
+  {
+    "policyId": "chensu-yueh-2026-10-15-4-news",
+    "topic": "產業轉型",
+    "status": "既有產業轉型補貼已公告受理",
+    "summary": "彰化縣府公布 115 年產業升級轉型計畫，整體預算 3.8 億元，涵蓋低碳智慧化設備等多種項目，單一工廠最高補助 200 萬元。",
+    "next": "核定哪些智慧化案件？產業加速辦公室及 AI 驗證中心是否成立？",
+    "sourceTitle": "彰化縣政府｜產業升級轉型補貼公告",
+    "sourceUrl": "https://www.chcg.gov.tw/ch2/print_all.aspx?bull_id=425836",
+    "reviewedOn": "2026-12-07",
+    "updatedAt": "2026-12-07T20:42:26+08:00"
+  },
+  {
+    "policyId": "cand-林國漳-宜蘭縣-direct-89387de37e",
+    "topic": "農業風險與轉型",
+    "status": "農業部已公告宜蘭颱風災害救助",
+    "summary": "農業部公告宜蘭全縣農產業可申請 115 年蓓託颱風現金救助及低利貸款，由公所於 10 月 27 日至 11 月 9 日受理。這是特定災害的救助紀錄。",
+    "next": "縣府是否另訂最高 95% 的保險補助？適用作物、保單和自付額為何？",
+    "sourceTitle": "行政院公報｜農業部宜蘭縣天然災害救助公告",
+    "sourceUrl": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032197/ch07/type3/gov88/num33/Eg.pdf#page=1",
+    "reviewedOn": "2026-12-07",
+    "updatedAt": "2026-12-07T20:42:26+08:00"
   }
 ]
