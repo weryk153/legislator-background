@@ -9,6 +9,7 @@ import Sources from "../../components/Sources.astro";
 import CareerSources from "../../components/CareerSources.astro";
 import CandidateChannels from "../../components/CandidateChannels.astro";
 import { loadCandidateChannels } from "../../lib/candidateChannels";
+import CouncilActivity from "../../components/CouncilActivity.astro";
 import CandidatePolicies from "../../components/CandidatePolicies.astro";
 import debateReviews from "../../data/debate-reviews.json";
 import CandidateEducation from "../../components/CandidateEducation.astro";
@@ -24,7 +25,7 @@ import { loadGraph } from "../../lib/loadGraph";
 import { categorizeCareer, careerText, careerPeriod, groupCareerSources, type CareerCategory } from "../../lib/careerCategory";
 import FirstRunBadge from '../../components/FirstRunBadge.svelte';
 import { loadCandidacies, excludedCandidacies } from "../../lib/candidacy";
-import { countyPagePath } from "../../lib/countyKeys";
+import { COUNTY_KEYS, countyPagePath } from "../../lib/countyKeys";
 import RelationshipGraph from "../../components/RelationshipGraph.svelte";
 import { officeRole, officialPageTitle, shortParty } from "../../lib/seoTitle";
 import { partyEmblem } from "../../lib/partyEmblems";
@@ -133,7 +134,9 @@ const summaryCard = (await loadShareCards()).get(personCardId(o.slug));
 const hasSummary = hasPortraitContent(summaryCard);
 const photoCredit = candidatePhotoCredits().get(o.slug);
 const emblem = partyEmblem(o.party);
+const councilCounty = o.officeType === 'councilor' ? COUNTY_KEYS.find(c => o.district.startsWith(c.name)) : candidacy?.role.endsWith('議員') ? COUNTY_KEYS.find(c => c.key === candidacy.countyKey) : undefined;
 const sections = [
+  ...(councilCounty ? [{ id: "council-record", label: "提案與質詢" }] : []),
   ...(candidacy ? [{ id: "policies", label: "2026 政見" }] : []),
   ...(candidacy && policies && debateReviews.debates.some(debate => debate.participants.some(p => p.slug === o.slug)) ? [{ id: "debate-evidence", label: "辯論與查核" }] : []),
   ...(candidacy ? [{ id: "education", label: "學歷" }] : []),
@@ -259,6 +262,7 @@ const jsonLd = [
     <p class="nav-note">各筆資料皆附公開出處<br />請點選連結核對原文</p>
   </nav>
   <div class="profile-content">
+  {councilCounty && <CouncilActivity slug={o.slug} name={o.name} county={councilCounty.name} served={o.officeType === 'councilor'} />}
   {Astro.props.news.length > 0 && <section><h2>近期選舉快報</h2><ul>{Astro.props.news.map(item => <li><time>{item.date}</time> · <a href={item.href}>{item.title}</a></li>)}</ul></section>}
   {o.slug === "cand-李四川-新北市" && <p><a href="/tracking/new-taipei/">新北市政見追蹤 · 青創貸款額度 →</a></p>}
   {candidacy && <CandidatePolicies policies={policies} review={policyReview} />}

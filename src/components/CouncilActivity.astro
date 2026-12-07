@@ -1,0 +1,34 @@
+---
+import { councilActivity } from '../lib/councilActivity';
+interface Props { slug: string; county: string; name: string; served: boolean }
+const { slug, county, name, served } = Astro.props;
+const { archive, curated } = councilActivity(slug, county, name, served);
+const motions = curated.filter(a => a.kind === '臨時動議');
+const questions = curated.filter(a => a.kind === '質詢');
+const other = curated.filter(a => !motions.includes(a) && !questions.includes(a));
+---
+<section id="council-record">
+  <h2>{name}的議會問政</h2>
+  <p>{county}議會 · 2022–2026 屆期。以下顯示已收錄的個人紀錄。</p>
+  <h3>提案與動議</h3>
+  {motions.map(a => <p><strong>{a.title}</strong>　{a.summary} <a href={a.url}>{a.source} ↗</a></p>)}
+  {archive?.bills.length ? <ul>{archive.bills.map(b => <li>{b.title}
+    <div><a href={b.id}>提案人與案文 ↗</a>{b.id.includes(".cc.govapi.tw/") && <>　<a href={'https://all.cc.govapi.tw/api/bills/'+b.id.split('/').pop()}>原始資料 ↗</a></>}{b.source && <>　<a href={b.source}>來源文件或議事系統 ↗</a></>}</div>{!b.source && b.file && <small>出處 · {b.file}</small>}
+  </li>)}</ul> : !motions.length && <p class="muted">尚未收錄可核對的個人提案。</p>}
+  {archive && <a href={archive.archive+'/bills?term='+archive.term}>查此屆個人提案索引 ↗</a>}
+  <h3>質詢</h3>
+  {questions.map(a => <p><strong>{a.title}</strong>　{a.summary} <a href={a.url}>{a.source} ↗</a></p>)}
+  {archive?.questions.map(q => <p>「{q.quote}」 <a href={q.url}>{q.date} 發言逐字稿 ↗</a></p>)}
+  {!questions.length && !archive?.questions.length && <p class="muted">尚未收錄可核對的個人質詢。</p>}
+  {archive && <a href={archive.archive+'/speeches?term='+archive.term}>查此屆個人發言逐字稿 ↗</a>}
+  {archive && <a class="api" href={'https://all.cc.govapi.tw/api/meet_transcripts?'+new URLSearchParams({'議會代碼':new URL(archive.archive).hostname.split('.')[0],'對應代碼':archive.memberId,'屆':String(archive.term)})}>發言原始資料 ↗</a>}
+  {other.map(a => <p><strong>{a.kind} · {a.title}</strong>　{a.summary} <a href={a.url}>{a.source} ↗</a></p>)}
+  {archive && <p class="muted">議案與逐字稿索引取自<a href="https://github.com/openfunltd/cc.govapi.tw">歐噴資料庫（CC BY）</a>。本頁選列具名提案與問政紀錄。</p>}
+</section>
+<style>
+section {padding:1rem 0;scroll-margin-top:1rem}
+h2,h3 {font-family:var(--serif)} h3 {margin:1.25rem 0 .5rem}
+ul {padding:0;list-style:none} li {padding:.65rem 0;border-bottom:1px solid var(--line)}
+li, p {line-height:1.65;overflow-wrap:anywhere} li div,.muted {font-size:.9rem;color:var(--muted)}
+.api {margin-left:1em} a {text-decoration:underline;text-underline-offset:3px}
+</style>

@@ -28,3 +28,28 @@ it.each(COUNTY_KEYS)('$name 的追蹤項目屬於當選首長，問政及進度�
     if (action.publishedOn) expect(action.publishedOn <= action.reviewedOn).toBe(true);
   }
 });
+
+import { localRaces } from '../src/lib/localOversight';
+import { readFileSync } from 'node:fs';
+import { councilActivity } from '../src/lib/councilActivity';
+
+it.each(COUNTY_KEYS)('$name 的各選區當選人均可點入個人資料', county => {
+  for (const race of localRaces(county).slice(1)) {
+    expect(race.winners.length).toBeGreaterThan(0);
+    for (const winner of race.winners) expect(winner.slug).toBeTruthy();
+  }
+});
+
+it('議案的連結指向當屆的案文，逐字稿定位到個人發言', () => {
+  const records = JSON.parse(readFileSync('src/data/council-activity.json','utf8'));
+  for (const slug of Object.keys(records)) {
+    const { archive } = councilActivity(slug, '', '', true);
+    expect(archive.memberId).toBeTruthy();
+    for (const bill of archive.bills) {
+      const url = new URL(bill.id);
+      expect(url.pathname.includes('/info/'+archive.term+'/bill/') || url.hostname === 'www.mcc.gov.tw').toBe(true);
+      expect(bill.source || bill.file).toBeTruthy();
+    }
+    for (const question of archive.questions) expect(new URL(question.url).hash).toMatch(/^#speech-/);
+  }
+});
