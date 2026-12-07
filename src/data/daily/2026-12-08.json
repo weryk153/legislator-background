@@ -1,0 +1,68 @@
+{
+  "number": 25,
+  "date": "2026-12-08",
+  "label": "早報",
+  "cutoffAt": "2026-12-08T07:03:35+08:00",
+  "publishedAt": "2026-12-08T07:03:35+08:00",
+  "updatedAt": "2026-12-08T07:03:35+08:00",
+  "stories": [
+    {
+      "category": "election",
+      "eventOn": "2026-12-07",
+      "reminder": false,
+      "positions": [],
+      "people": [],
+      "id": "yunlin-hualien-recount-certificates",
+      "region": "雲林縣、花蓮縣",
+      "shortTitle": "雲林、花蓮：縣長當選證書擇日致送",
+      "title": "雲林縣長選舉開始驗票，中選會說明雲林、花蓮交接安排",
+      "summary": [
+        "雲林縣長選舉原開票結果由劉建國領先張嘉郡 173 票。張嘉郡聲請重新計票後，法院於 12 月 7 日開始驗票。中選會當天暫緩向劉建國致送當選證書，表示花蓮縣也會另擇日期致送。"
+      ],
+      "qualification": "中選會說明，證書何時送達不影響新舊任縣長交接。173 票是雲林重新計票前的差距。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "中央社",
+          "title": "中選會說明雲林、花蓮當選證書與交接安排",
+          "url": "https://www.cna.com.tw/news/aipl/202612070219.aspx",
+          "publishedOn": "2026-12-07",
+          "reviewedAt": "2026-12-08T07:03:35+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "公視新聞網",
+          "title": "劉建國當選證書臨時延期頒發，中選會說明驗票安排",
+          "url": "https://news.pts.org.tw/article/839019",
+          "publishedOn": "2026-12-07",
+          "reviewedAt": "2026-12-08T07:03:35+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "eventOn": "2026-12-07",
+      "reminder": false,
+      "positions": [],
+      "people": [],
+      "id": "yilan-datong-township-recount",
+      "region": "宜蘭縣",
+      "shortTitle": "大同鄉長：重新計票相差 2 票",
+      "title": "宜蘭大同鄉長選舉完成重新計票，賴正蘭以 2 票領先胡文聰",
+      "summary": [
+        "宜蘭地院依胡文聰聲請，12 月 7 日在大同鄉公所重新清點 10 個投開票所的選票，當天下午 1 時 30 分完成。法院公布，賴正蘭獲 1,934 張有效票，胡文聰獲 1,932 張。"
+      ],
+      "qualification": "這是宜蘭大同鄉長選舉的重新計票結果。",
+      "sources": [
+        {
+          "kind": "official",
+          "publisher": "臺灣宜蘭地方法院",
+          "title": "辦理 115 年大同鄉鄉長選舉聲請重新計票事件新聞稿",
+          "url": "https://www.judicial.gov.tw/tw/cp-1888-1662615-e4bea-1.html",
+          "publishedOn": "2026-12-07",
+          "reviewedAt": "2026-12-08T07:03:35+08:00"
+        }
+      ]
+    }
+  ]
+}
