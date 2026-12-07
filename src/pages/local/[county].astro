@@ -1,0 +1,61 @@
+---
+import { readFileSync } from 'node:fs';
+import Base from '../../layouts/Base.astro';
+import { COUNTY_KEYS, countyPagePath } from '../../lib/countyKeys';
+import { loadOfficials } from '../../lib/data';
+import type { CountyCandidates, CandidateEntry } from '../../lib/candidateTypes';
+import snapshot from '../../data/election-counts-2026.json';
+import marks from '../../data/election-result-marks-2026.json';
+import national from '../../../public/data/candidates/2026/national.json';
+import { normalizeNameChars } from '../../lib/nameVariant';
+import { districtTowns } from '../../lib/countyPage';
+import { normalizeParty } from '../../lib/partyNames';
+
+export async function getStaticPaths() {
+  const people = new Map((await loadOfficials()).map(p => [p.slug, p]));
+  return COUNTY_KEYS.map(county => ({ params: { county: county.key }, props: { county, people } }));
+}
+const { county, people } = Astro.props;
+const roster: CountyCandidates = JSON.parse(readFileSync('public/data/candidates/2026/county/'+county.code+'.json','utf8'));
+const map = JSON.parse(readFileSync('public/data/map/county/'+county.code+'.json','utf8')) as { areas: { code: string; name: string }[] };
+const towns = districtTowns(roster.townToDistrict, new Map(map.areas.map(a => [a.code, a.name])));
+const nameKey = (name: string) => normalizeNameChars(name).replace(/\s/g,'').replace(/’/g,'ʼ').replace(/黄/g,'黃');
+const chief = national.races.find(r => r.countyCode === county.code)!;
+const prefix = county.code.replaceAll('-','').slice(0,5);
+function result(no: number, label: string, candidates: CandidateEntry[], scope?: string) {
+  const key = (prefix+'-'+no) as keyof typeof snapshot;
+  const race = snapshot[key];
+  const flags: Record<string,string> = marks[key];
+  const winners = race.rows.filter(p => ['◎','●'].includes(flags[p.number])).map(row => {
+    const slug = candidates.find(p => nameKey(p.name) === nameKey(row.name) && p.number === row.number)?.slug;
+    return { ...row, person: slug ? people.get(slug) : null };
+  });
+  return { no, label, scope, url: race.url, winners };
+}
+const races = [result(0, county.name+'長',chief.candidates), ...roster.districts.map(d => result(d.no, d.label, d.candidates, d.scope ?? towns.get(d.no)?.join('、')))];
+---
+<Base title={county.name+'｜2026 首長與議員當選名單'} description={'依中選會計票表查詢'+county.name+'首長與各選區議員的當選註記、得票與人物背景。'}>
+  <a href="/#counties">← 全部縣市</a>
+  <h1>{county.name}當選名單</h1>
+  <p>2026 地方選舉 · 依中選會計票表當選註記整理　<a href={countyPagePath(county.key)+'#council-title'}>查選區範圍</a></p>
+  <nav aria-label="選擇職位或議員選區">{races.map(r => <a href={'#district-'+r.no}>{r.label}</a>)}</nav>
+  {races.map(r => <section id={'district-'+r.no}>
+    <header><h2>{r.label}</h2><a href={r.url}>中選會計票表 ↗</a></header>
+    {r.scope && <p>{r.scope}</p>}
+    <ul>{r.winners.map(p => <li>
+      {p.person ? <a class="person" href={'/officials/'+p.person.slug+'/'}>
+        {p.person.photoUrl && <img src={p.person.photoUrl} alt="" width="44" height="54" loading="lazy" />}
+        <strong>{p.name}</strong></a> : <strong>{p.name}</strong>}
+      <span>{normalizeParty(p.party)} · {p.votes.toLocaleString('zh-TW')} 票</span>
+    </li>)}</ul>
+    {county.key === 'new-taipei' && r.no === 0 && <a href="/tracking/new-taipei/">查看青創貸款政見追蹤 →</a>}
+  </section>)}
+</Base>
+<style>
+ h1,h2,strong {font-family:var(--serif)} h1 {font-size:clamp(30px,5vw,54px);margin:.5em 0 .2em}
+ nav,ul,header,.person {display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+ nav a {padding:9px;border:1px solid var(--line)} section {margin:26px 0;scroll-margin-top:20px}
+ header {justify-content:space-between;border-top:2px solid var(--fg)} ul {list-style:none;padding:0;align-items:stretch}
+ li {padding:10px 16px;border-left:2px solid var(--line);display:grid;align-content:center;gap:5px}
+ li span, header a {font-size:13px;color:var(--muted)} strong {font-size:22px} img {object-fit:cover;object-position:top} a:hover {text-decoration:underline}
+</style>

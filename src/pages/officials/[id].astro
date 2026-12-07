@@ -260,6 +260,7 @@ const jsonLd = [
   </nav>
   <div class="profile-content">
   {Astro.props.news.length > 0 && <section><h2>近期選舉快報</h2><ul>{Astro.props.news.map(item => <li><time>{item.date}</time> · <a href={item.href}>{item.title}</a></li>)}</ul></section>}
+  {o.slug === "cand-李四川-新北市" && <p><a href="/tracking/new-taipei/">新北市政見追蹤 · 青創貸款額度 →</a></p>}
   {candidacy && <CandidatePolicies policies={policies} review={policyReview} />}
   {candidacy && <CandidateEducation education={education} />}
 

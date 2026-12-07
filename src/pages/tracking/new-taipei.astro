@@ -1,0 +1,24 @@
+---
+import Base from '../../layouts/Base.astro';
+import policies from '../../data/candidate-policies.json';
+const person = policies.candidates.find(p => p.slug === 'cand-李四川-新北市')!;
+const pledge = person.records.find(r => r.id === '2026-li-sichuan-youth-loan-1120')!;
+---
+<Base title="新北市政見追蹤｜青年創業貸款額度" description="對照李四川提出的 500 萬元青年創業貸款上限與新北市青年局公布的申辦辦法。">
+<article>
+<a href="/local/new-taipei/">← 新北市當選名單</a>
+<p class="kicker">新北市 ／ 市長政見追蹤</p>
+<h1>青創貸款，上限提高了嗎？</h1>
+<p>李四川在選前提出調高貸款上限。本站於 <time datetime="2026-12-07">2026 年 12 月 7 日</time>查閱的市府申辦說明仍列 200 萬元，尚待載明新額度與生效日的文件。</p>
+<section><h2>市府公布的額度</h2><b>200 <small>萬元</small></b>
+<p>青年局於 2026 年 8 月 12 日更新申辦說明。這項融資供符合條件、在新北設立未滿五年的公司或商業申請，須經審查。</p>
+<a href="https://www.youth.ntpc.gov.tw/youth/ch/app/data/view?id=151&module=youth0002&serno=87929c10-46d1-4a38-9f86-5f31fc650aa3">新北市青年局｜創新創業信用保證融資貸款 ↗</a></section>
+<section><h2>選前提出的額度</h2><b>500 <small>萬元</small></b>
+<p>{pledge.announcedOn}，李四川主張提高青年創業貸款最高額度。能否申貸及實際核貸金額，仍涉及資格與審查條件。</p>
+<a href={pledge.source.url}>中央社｜競選主張原報導 ↗</a></section>
+<p><a href={'/officials/'+person.slug+'/#policies'}>李四川的人物檔案與其他政見 →</a></p>
+</article></Base>
+<style>
+ article {max-width:760px;margin:12px auto 40px} h1,h2,b {font-family:var(--serif)} h1 {font-size:clamp(32px,5vw,54px);line-height:1.15;margin:.25em 0}
+ p {line-height:1.8}.kicker {color:var(--accent);margin:32px 0 0;font-weight:700} section {border-top:1px solid var(--line-strong);padding:18px 0;margin-top:18px} h2 {margin:0;font-size:18px} b {font-size:44px} small {font-size:18px} a {text-decoration:underline;text-underline-offset:3px}
+</style>

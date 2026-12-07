@@ -1,9 +1,8 @@
 ---
 import Base from "../layouts/Base.astro";
 import OfficialTable from "../components/OfficialTable.svelte";
-import TitleCard from "../components/TitleCard.astro";
+import { COUNTY_KEYS } from "../lib/countyKeys";
 import SectionHead from "../components/SectionHead.astro";
-import ElectionTimeline from "../components/ElectionTimeline.astro";
 import ElectionMargin from "../components/ElectionMargin.svelte";
 import { rosterDataset, marginsDataset } from "../lib/clientDatasets";
 import { queryList } from "../lib/filterSort";
@@ -47,15 +46,13 @@ const jsonLd = [
 ---
 <Base title="政治人物背景資料庫" description={desc}>
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
-  <section class="lead" aria-label="2026 九合一選舉專題">
-    <TitleCard as="h2" vertical="第壱話" lines={["九合一選舉", "全國開票"]} href="/elections/" variant="feature" />
-    <div class="lead-text">
-      <p class="edition">2026 <span>LOCAL ELECTIONS</span></p>
-      <p class="lead-desc">查看各縣市長及議員票數、投票所回報進度與候選人背景。</p>
-      <a class="go" href="/elections/">進入選舉總覽 <span aria-hidden="true">→</span></a>
-    </div>
+  <section class="local" id="counties">
+    <div><p class="eyebrow">2026 地方選舉</p><h2>查我的縣市</h2>
+    <p>選擇縣市，查看當選首長、各選區議員與人物檔案。</p></div>
+    <nav aria-label="查詢縣市當選人">{COUNTY_KEYS.map(c => <a href={'/local/'+c.key+'/'}>{c.name}</a>)}</nav>
   </section>
-
+  <a class="connection-entry" href="/tracking/new-taipei/"><span class="connection-kicker">政見追蹤 · 新北市</span><strong>青創貸款，上限提高了嗎？</strong><span class="connection-hint">對照競選承諾與市府申辦文件</span><span aria-hidden="true" class="connection-arrow">→</span></a>
+  <a class="connection-entry" href="/elections/2026/special/"><span class="connection-kicker">選舉特輯 · 最終話</span><strong>2022 與 2026 地方選舉對照</strong><span class="connection-hint">得票率、席次與縣市票差</span><span aria-hidden="true" class="connection-arrow">→</span></a>
   <a class="connection-entry" href="/daily/"><span class="connection-kicker">每日快報 · {displayDate(latestBrief.date)}</span><strong>{latestBrief.stories[0].title}</strong><span class="connection-hint">本期 {latestBrief.stories.length} 則消息與來源</span><span class="connection-arrow" aria-hidden="true">→</span></a>
 
   <ElectionMargin client:visible dataUrl={margins.url} year={margins.data.year} siteUrl={Astro.site?.href ?? Astro.url.origin} />
@@ -63,11 +60,6 @@ const jsonLd = [
   <a class="connection-entry" href="/graph/connect/"><span class="connection-kicker">換個角度看人物</span><strong>這兩個人，有什麼關係？</strong><span class="connection-hint">選兩個名字，循線查出處</span><span class="connection-arrow" aria-hidden="true">→</span></a>
 
   <a class="connection-entry" href="/rankings/"><span class="connection-kicker">公開資料比較</span><strong>各項數據，怎麼排？</strong><span class="connection-hint">財產、獻金、收錄紀錄，切換指標看排行</span><span class="connection-arrow" aria-hidden="true">→</span></a>
-
-  <section class="home-schedule" aria-label="選務時程">
-    <SectionHead text="選務時程" />
-    <ElectionTimeline />
-  </section>
 
   <div class="roster-heading"><SectionHead text="名冊" /></div>
   <p class="term-note">收錄對象：第11屆立法委員（2024年當選）、2022年當選之縣市首長與縣市議員（任期至2026）。任內已解職者保留並標註「已解職」。</p>
@@ -80,33 +72,13 @@ const jsonLd = [
     .connection-hint { font-size:12px;color:var(--muted);margin-left:auto; }
     .connection-arrow { color:var(--accent);font-size:24px; }
     @media(max-width:640px) { .connection-entry { display:grid;grid-template-columns:1fr auto;padding:16px 20px;gap:6px 12px; }.connection-entry strong { font-size:21px; }.connection-kicker,.connection-hint { grid-column:1;margin:0; }.connection-arrow { grid-column:2;grid-row:1/4; } }
-    /* EVA 字卡構圖：壓扁特粗明朝、黑白大片對比與朱紅直排章節字。 */
-    .lead { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(260px, .8fr); gap: 32px; align-items: center; margin: 0; padding: 24px 28px; background: var(--block-bg); color: var(--block-fg); }
-    .lead :global(.tcard) { padding: 0; justify-self: start; }
-    .lead-text { border-left: 1px solid color-mix(in srgb, var(--block-fg) 28%, transparent); padding-left: 28px; }
-    .edition { display: flex; align-items: baseline; flex-wrap: wrap; gap: 12px; margin: 0 0 8px; font: 700 30px/1 var(--sans); letter-spacing: -.04em; }
-    .edition span { font-size: 10px; font-weight: 500; letter-spacing: .14em; }
-    .lead-desc { margin: 0; max-width: 28em; font-size: 13px; line-height: 1.8; opacity: .8; }
-    .go { display: inline-flex; align-items: center; justify-content: space-between; gap: 28px; margin-top: 14px; padding-bottom: 3px; border-bottom: 1px solid currentColor; font-size: 13px; font-weight: 700; }
-    .go:hover { color: var(--block-accent); }
-    .go span { color: var(--block-accent); font-size: 20px; line-height: 1; }
-    .home-schedule :global(.sh), .roster-heading :global(.sh) { margin-top: 26px; margin-bottom: 14px; font-size: 32px; }
-    .term-note { margin: 0 0 14px; font-size: var(--t-sm); color: var(--faint); max-width: 80ch; line-height: 1.6; }
-    @media (max-width: 900px) {
-      .lead { grid-template-columns: minmax(0, 1.2fr) minmax(220px, 1fr); gap: 24px; padding: 22px; }
-      .lead-text { padding-left: 22px; }
-      .lead { --feature-first-size: 76px; --feature-second-size: 32px; }
-    }
-    @media (max-width: 640px) {
-      .lead { grid-template-columns: minmax(0, 1fr); gap: 18px; padding: 20px; }
-      .lead { --feature-first-size: min(72px, calc((100vw - 100px) / 3.1)); --feature-second-size: min(32px, calc((100vw - 100px) / 4.96)); }
-      .lead-text { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 8px 12px; padding: 14px 0 0; border-left: 0; border-top: 1px solid color-mix(in srgb, var(--block-fg) 28%, transparent); }
-      .edition { font-size: 22px; gap: 8px; margin: 0; }
-      .edition span { font-size: 8px; letter-spacing: .06em; }
-      .lead-desc { grid-column: 1 / -1; grid-row: 2; font-size: 12px; line-height: 1.65; }
-      .go { gap: 10px; font-size: 11px; margin-top: 0; }
-      .home-schedule :global(.sh), .roster-heading :global(.sh) { margin-top: 22px; margin-bottom: 8px; font-size: 28px; }
-      .term-note { font-size: 11px; }
-    }
+    .local {border-top:3px solid var(--fg);border-bottom:1px solid var(--line);padding:24px 0;display:grid;grid-template-columns:minmax(240px,1fr) 2fr;gap:24px}
+    .local h2 {font:900 clamp(32px,4vw,52px)/1.2 var(--serif);margin:6px 0}
+    .local p {margin:4px 0;color:var(--muted)} .local .eyebrow {color:var(--accent);font-weight:700}
+    .local nav {display:grid;grid-template-columns:repeat(auto-fit,minmax(72px,1fr));gap:4px}
+    .local nav a {display:grid;place-items:center;min-height:44px;border-bottom:1px solid var(--line)}
+    .local nav a:hover,.local nav a:focus-visible {background:var(--row-hover);color:var(--accent)}
+    .term-note {color:var(--muted);line-height:1.6} .roster-heading {margin-top:26px}
+    @media(max-width:700px){.local {grid-template-columns:1fr;gap:12px}}
   </style>
 </Base>
