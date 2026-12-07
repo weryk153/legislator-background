@@ -1,4 +1,5 @@
 ---
+import RecentPledgeUpdates from "../components/RecentPledgeUpdates.astro";
 import Base from "../layouts/Base.astro";
 import OfficialTable from "../components/OfficialTable.svelte";
 import { COUNTY_KEYS } from "../lib/countyKeys";
@@ -51,25 +52,10 @@ const jsonLd = [
     <h2>施政監督</h2>
     <a href="/about/#correction">提供更正或補充資料 ↗</a>
   </header>
+  <RecentPledgeUpdates />
   <section class="local" id="counties">
     <div><h2>各縣市施政監督</h2><p>選擇縣市查看首長各項政見的進度，或按選區查詢議員提案、質詢與出處。</p></div>
     <nav aria-label="選擇縣市查看施政監督">{COUNTY_KEYS.map(c => <a href={'/local/'+c.key+'/'}>{c.name}</a>)}</nav>
-  </section>
-  <section class="post-election" aria-labelledby="pledge-heading">
-    <div class="lead-story">
-      <p class="section-label">追蹤中 <span>／ 新北市長政見</span></p>
-      <h2 id="pledge-heading"><a href="/tracking/new-taipei/">青創貸款，<br />上限提高了嗎？</a></h2>
-      <p class="finding">12 月 7 日查閱的市府申辦說明仍列 200 萬元。下一步要核對的是，新辦法何時生效、哪些申請人適用。</p>
-      <a class="read-story" href="/tracking/new-taipei/">看市府文件與李四川的承諾 →</a>
-    </div>
-    <figure class="comparison">
-      <figcaption>新北市創業貸款額度比較</figcaption>
-      <div class="amount"><span>市府申辦文件</span><strong>200<small> 萬元</small></strong></div>
-      <div class="bar baseline"></div>
-      <div class="amount"><span>選前提出上限</span><strong>500<small> 萬元</small></strong></div>
-      <div class="bar promise"></div>
-      <p>文件查核　<time datetime="2026-12-07">2026.12.07</time></p>
-    </figure>
   </section>
   <nav class="records" aria-label="監督查詢工具">
     <a href="/donors/"><strong>政治獻金 ↗</strong><span>查企業捐給誰、捐了多少</span></a>
@@ -97,7 +83,6 @@ const jsonLd = [
     .oversight-head {display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:3px solid var(--fg);padding:12px 0}
     .oversight-head h2 {font:900 clamp(28px,4vw,46px)/1.1 var(--serif);margin:0}
     .oversight-head a {font-size:13px;text-decoration:underline;text-underline-offset:3px}
-    .finding {color:var(--muted);max-width:35em;line-height:1.65;margin:0 0 14px}
     .records {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--fg)}
     .records a {display:grid;gap:5px;padding:18px 12px 18px 0}
     .records strong {font:800 21px/1.3 var(--serif)}
@@ -105,18 +90,6 @@ const jsonLd = [
     .records a:hover strong {text-decoration:underline}
     .archive summary {padding:14px 0;cursor:pointer}
     @media(max-width:640px){.records {grid-template-columns:1fr}.records a {display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:12px 0}.records strong {font-size:18px}.records span {font-size:12px}}
-    .post-election {display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:clamp(20px,5vw,76px);padding:clamp(20px,3vw,42px) 0;border-bottom:3px solid var(--fg)}
-    .section-label {margin:0;color:var(--accent);font-weight:800;letter-spacing:.08em}
-    .section-label span {color:var(--muted)}
-    .lead-story h2 {font:900 clamp(34px,4.1vw,62px)/1.1 var(--serif);margin:12px 0 16px}
-    .read-story {font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
-    .comparison {margin:0;border-left:1px solid var(--line-strong);padding:0 clamp(16px,3vw,44px)}
-    .comparison figcaption {font:700 17px var(--serif)}
-    .amount {display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:12px;font-size:14px}
-    .amount strong {font-size:clamp(24px,3vw,40px);line-height:1}.amount small {font-size:13px}
-    .bar {height:6px;margin-top:5px}.baseline {width:40%;background:var(--fg)} .promise {background:repeating-linear-gradient(120deg,var(--accent) 0 2px,transparent 2px 5px);border:1px solid var(--accent)}
-    .comparison p {font-size:12px;color:var(--muted);margin:12px 0 0}
-    @media(max-width:640px){.post-election {grid-template-columns:1fr;gap:18px}.lead-story h2 br {display:none}.comparison {padding:12px 0 0;border-left:0;border-top:1px solid var(--line)}}
     .local {border-bottom:1px solid var(--line);padding:24px 0;display:grid;grid-template-columns:minmax(240px,1fr) 2fr;gap:24px}
     .local h2 {font:900 clamp(32px,4vw,52px)/1.2 var(--serif);margin:6px 0}
     .local p {margin:4px 0;color:var(--muted)} .local .eyebrow {color:var(--accent);font-weight:700}

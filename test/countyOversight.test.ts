@@ -5,6 +5,17 @@ import policies from '../src/data/candidate-policies.json';
 import marks from '../src/data/election-result-marks-2026.json';
 import national from '../public/data/candidates/2026/national.json';
 import { COUNTY_KEYS } from '../src/lib/countyKeys';
+import { pledgeAnchor } from '../src/lib/pledgeAnchor';
+
+it('各項查核有唯一定位，更新時間可用於首頁排序', () => {
+  const ids = progress.map(p => pledgeAnchor(p.policyId, p.topic));
+  expect(new Set(ids).size).toBe(ids.length);
+  for (const item of progress.filter(p => p.updatedAt)) {
+    expect(item.updatedAt).toMatch(/^\d{4}-\d{2}-\d{2}T.+\+08:00$/);
+    expect(Number.isFinite(Date.parse(item.updatedAt!))).toBe(true);
+    expect(item.updatedAt!.slice(0, 10) >= item.reviewedOn).toBe(true);
+  }
+});
 
 it.each(COUNTY_KEYS)('$name 的追蹤項目屬於當選首長，問政及進度各有來源', county => {
   const race = national.races.find(r => r.countyCode === county.code)!;

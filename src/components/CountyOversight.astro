@@ -1,6 +1,7 @@
 ---
 import policies from '../data/candidate-policies.json';
 import progress from '../data/chief-policy-progress.json';
+import { pledgeAnchor } from '../lib/pledgeAnchor';
 import council from '../data/council-oversight.json';
 
 interface Props { county: string; chiefSlug: string; }
@@ -22,12 +23,13 @@ const actions = council.filter(a => a.county === county);
 <section id="chief-progress">
   <header><h2>首長政見進度</h2><span>2026 年當選 · {chief.name}</span></header>
   <p>共 {cases.length + pending.length} 項主張，其中 {cases.length} 項有進度或既有措施的查核來源，{pending.length} 項執行進度待查。</p>
-  {cases.map(({ item, record, proposal }) => <article>
+  {cases.map(({ item, record, proposal }) => <article id={pledgeAnchor(record.id, proposal.topic)}>
     <h3>{proposal.topic}</h3>
     <p>{proposal.summary}</p>
     <a class="source" href={record.source.url}>競選主張出處 · {record.source.title} ↗</a>
     <div class="evidence"><strong>{item.status}</strong><p>{item.summary}</p>
       <a class="source" href={item.sourceUrl}>{item.sourceTitle} ↗</a>
+      {item.additionalSources?.map(source => <p><a class="source" href={source.url}>{source.title} ↗</a></p>)}
     </div>
     <p><b>下次查核</b>　{item.next}</p>
     <small>資料查核　<time datetime={item.reviewedOn}>{item.reviewedOn}</time></small>
@@ -35,7 +37,7 @@ const actions = council.filter(a => a.county === county);
   {pending.length > 0 && <div class="pending">
     <h3>執行進度待查</h3>
     <p>已收錄競選主張，目前尚無可核對的執行進度。點選項目可讀主張與出處。</p>
-    {pending.map(({ record, proposal }) => <details>
+    {pending.map(({ record, proposal }) => <details id={pledgeAnchor(record.id, proposal.topic)}>
       <summary>{proposal.topic} <small>進度待查</small></summary>
       <p>{proposal.summary}</p><a class="source" href={record.source.url}>{record.source.title} ↗</a>
     </details>)}
@@ -51,6 +53,7 @@ const actions = council.filter(a => a.county === county);
   </article>)}
 </section>
 <style>
+article[id],details[id] {scroll-margin-top:1.2rem} article:target h3 {text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:.2em}
 .pending {margin:1.5rem 0;max-width:55rem} details {border-top:1px solid var(--line);padding:.65rem 0} summary {cursor:pointer;font-weight:650} summary small {display:inline;font-weight:400;margin-left:.5rem}
 section {margin:2rem 0;scroll-margin-top:1rem}
 header {display:flex;align-items:baseline;gap:.5rem 1rem;flex-wrap:wrap;border-top:2px solid var(--fg);padding:.8rem 0;border-bottom:1px solid var(--line)}

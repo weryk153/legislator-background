@@ -1,0 +1,46 @@
+---
+import policies from '../data/candidate-policies.json';
+import progress from '../data/chief-policy-progress.json';
+import { COUNTY_KEYS } from '../lib/countyKeys';
+import { localRaces } from '../lib/localOversight';
+import { pledgeAnchor } from '../lib/pledgeAnchor';
+
+const counties = new Map(COUNTY_KEYS.flatMap(county => {
+  const slug = localRaces(county)[0].winners[0].slug;
+  const chief = policies.candidates.find(person => person.slug === slug);
+  return (chief?.records ?? []).map(record => [record.id, county] as const);
+}));
+const updates = progress.flatMap(item => {
+  if (!item.updatedAt) return [];
+  const county = counties.get(item.policyId);
+  if (!county) throw new Error('無法定位首長政見：' + item.policyId);
+  return [{ ...item, updatedAt: item.updatedAt, county, href: '/local/' + county.key + '/#' + pledgeAnchor(item.policyId, item.topic) }];
+}).sort((a, b) => Date.parse(b.updatedAt) - Date.parse(a.updatedAt));
+---
+{updates.length > 0 && <section id="pledge-updates" aria-labelledby="updates-heading">
+  <header><h2 id="updates-heading">最近政見更新</h2><span>依本站補入查核資料的時間排序</span></header>
+  {[updates.slice(0, 5), updates.slice(5)].map((group, i) => {
+    const List = i === 0 ? 'div' : 'details';
+    return group.length > 0 && <List>
+      {i === 1 && <summary>查看其餘 {group.length} 項更新</summary>}
+      <ul>{group.map(item => <li>
+        <a class="topic" href={item.href}><span>{item.county.name}</span><strong>{item.topic}</strong></a>
+        <span class="status">{item.status}</span>
+        <small><time datetime={item.updatedAt}>{item.updatedAt.slice(0, 10)}</time><a href={item.sourceUrl} aria-label={item.sourceTitle}>查核文件 ↗</a></small>
+      </li>)}</ul>
+    </List>;
+  })}
+</section>}
+<style>
+  section {padding:1.2rem 0;border-bottom:2px solid var(--fg)}
+  header,.topic,small {display:flex;align-items:baseline;gap:.75rem}
+  header {flex-wrap:wrap;margin-bottom:.75rem}
+  h2 {margin:0;font:900 clamp(24px,3vw,36px)/1.2 var(--serif)}
+  header span,time {font-size:.82rem;color:var(--muted)}
+  ul {padding:0;margin:0;list-style:none}
+  li {display:grid;grid-template-columns:1fr 1fr auto;align-items:baseline;gap:.7rem;padding:.75rem 0;border-top:1px solid var(--line)}
+  .topic span {color:var(--muted);white-space:nowrap}.topic strong {font-family:var(--serif);font-size:1.15rem}
+  a:hover,a:focus-visible,small a {text-decoration:underline;text-underline-offset:3px}
+  summary {cursor:pointer;padding:.7rem 0;color:var(--accent)}
+  @media(max-width:740px){li {grid-template-columns:1fr;gap:.3rem}small {justify-content:space-between}.status {font-size:.9rem}}
+</style>
