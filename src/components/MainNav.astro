@@ -2,13 +2,13 @@
 const path = Astro.url.pathname;
 // 主選單包含獨立數據排行入口。
 const NAV = [
-  { href: "/", label: "總覽", match: (p: string) => p === "/" },
-  { href: "/daily/", label: "每日快報", match: (p: string) => p.startsWith("/daily/") },
-  { href: "/elections/", label: "九合一選舉", match: (p: string) => p.startsWith("/elections") && !p.startsWith("/elections/2026/special") },
-  { href: "/elections/2026/special/", label: "選舉特輯", match: (p: string) => p.startsWith("/elections/2026/special") },
+  { href: "/", label: "施政監督", match: (p: string) => p === "/" || p.startsWith("/tracking/") },
   { href: "/rankings/", label: "數據排行", match: (p: string) => p.startsWith("/rankings") },
   { href: "/donors/", label: "政治獻金", match: (p: string) => p.startsWith("/donors") },
   { href: "/graph/", label: "關係圖", match: (p: string) => p.startsWith("/graph") },
+  { href: "/daily/", label: "每日快報", match: (p: string) => p.startsWith("/daily/") },
+  { href: "/elections/", label: "九合一選舉", match: (p: string) => p.startsWith("/elections") && !p.startsWith("/elections/2026/special") },
+  { href: "/elections/2026/special/", label: "選舉特輯", match: (p: string) => p.startsWith("/elections/2026/special") },
   { href: "/about/", label: "關於", match: (p: string) => p.startsWith("/about") },
 ];
 ---

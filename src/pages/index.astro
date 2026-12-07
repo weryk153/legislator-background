@@ -14,7 +14,8 @@ const latestBrief = loadDailyEditions()[0];
 const dataset = await rosterDataset();
 const margins = await marginsDataset();
 const rows = dataset.data;
-const desc = `查詢台灣 ${rows.length} 位立法委員、縣市首長與縣市議員的經歷、司法判決、爭議報導與財產申報，每筆皆附公開資料出處。`;
+const datasetDesc = `查詢台灣 ${rows.length} 位立法委員、縣市首長與縣市議員的經歷、司法判決、爭議報導與財產申報，每筆皆附公開資料出處。`;
+const desc = "追蹤地方首長的競選承諾，對照主管機關文件與生效日期，並查閱政治獻金、財產申報及人物關係的公開紀錄。";
 const siteUrl = Astro.site ? Astro.site.href.replace(/\/$/, "") : "";
 const jsonLd = [
   {
@@ -37,19 +38,24 @@ const jsonLd = [
     "@context": "https://schema.org",
     "@type": "Dataset",
     name: "政治人物背景資料庫 資料集",
-    description: desc,
+    description: datasetDesc,
     url: siteUrl || undefined,
     creator: { "@type": "Organization", name: "政治人物背景資料庫（本站）" },
     citation: "資料彙整自公開來源（立法院開放資料、中央選舉委員會、司法院裁判書系統、監察院公職人員財產申報、維基百科），非官方資料，請以原始出處為準。",
   },
 ];
 ---
-<Base title="政治人物背景資料庫" description={desc}>
+<Base title="施政監督｜政治人物背景資料庫" description={desc}>
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  <header class="oversight-head">
+    <h2>施政監督</h2>
+    <a href="/about/#correction">提供更正或補充資料 ↗</a>
+  </header>
   <section class="post-election" aria-labelledby="pledge-heading">
     <div class="lead-story">
-      <p class="section-label">選後政見追蹤 <span>／ 新北市</span></p>
+      <p class="section-label">追蹤中 <span>／ 新北市長政見</span></p>
       <h2 id="pledge-heading"><a href="/tracking/new-taipei/">青創貸款，<br />上限提高了嗎？</a></h2>
+      <p class="finding">12 月 7 日查閱的市府申辦說明仍列 200 萬元。下一步要核對的是，新辦法何時生效、哪些申請人適用。</p>
       <a class="read-story" href="/tracking/new-taipei/">看市府文件與李四川的承諾 →</a>
     </div>
     <figure class="comparison">
@@ -61,19 +67,22 @@ const jsonLd = [
       <p>文件查核　<time datetime="2026-12-07">2026.12.07</time></p>
     </figure>
   </section>
+  <nav class="records" aria-label="監督查詢工具">
+    <a href="/donors/"><strong>政治獻金 ↗</strong><span>查企業捐給誰、捐了多少</span></a>
+    <a href="/rankings/"><strong>財產與申報紀錄 ↗</strong><span>比較公職人員的公開申報</span></a>
+    <a href="/graph/connect/"><strong>人物關係 ↗</strong><span>查兩人之間的關係與出處</span></a>
+  </nav>
   <section class="local" id="counties">
     <div><h2>查我的縣市</h2><p>2026 當選首長與各選區議員</p></div>
     <nav aria-label="查詢縣市當選人">{COUNTY_KEYS.map(c => <a href={'/local/'+c.key+'/'}>{c.name}</a>)}</nav>
   </section>
+  <details class="archive"><summary>選舉回顧與歷期快報</summary>
   <a class="connection-entry" href="/elections/2026/special/"><span class="connection-kicker">選舉特輯 · 最終話</span><strong>2022 與 2026 地方選舉對照</strong><span class="connection-hint">得票率、席次與縣市票差</span><span aria-hidden="true" class="connection-arrow">→</span></a>
   <a class="connection-entry" href="/daily/"><span class="connection-kicker">每日快報 · {displayDate(latestBrief.date)}</span><strong>{latestBrief.stories[0].title}</strong><span class="connection-hint">本期 {latestBrief.stories.length} 則消息與來源</span><span class="connection-arrow" aria-hidden="true">→</span></a>
 
   <ElectionMargin client:visible dataUrl={margins.url} year={margins.data.year} siteUrl={Astro.site?.href ?? Astro.url.origin} />
 
-  <a class="connection-entry" href="/graph/connect/"><span class="connection-kicker">換個角度看人物</span><strong>這兩個人，有什麼關係？</strong><span class="connection-hint">選兩個名字，循線查出處</span><span class="connection-arrow" aria-hidden="true">→</span></a>
-
-  <a class="connection-entry" href="/rankings/"><span class="connection-kicker">公開資料比較</span><strong>各項數據，怎麼排？</strong><span class="connection-hint">財產、獻金、收錄紀錄，切換指標看排行</span><span class="connection-arrow" aria-hidden="true">→</span></a>
-
+  </details>
   <div class="roster-heading"><SectionHead text="名冊" /></div>
   <p class="term-note">收錄對象：第11屆立法委員（2024年當選）、2022年當選之縣市首長與縣市議員（任期至2026）。任內已解職者保留並標註「已解職」。</p>
   <OfficialTable client:load rows={queryList(rows, { sort: "judgments", search: "" }).slice(0, 24)} initialCount={rows.length} initialRegions={[...new Set(rows.map(r => r.region))]} initialParties={partiesBySeats(rows)} dataUrl={dataset.url} />
@@ -85,6 +94,17 @@ const jsonLd = [
     .connection-hint { font-size:12px;color:var(--muted);margin-left:auto; }
     .connection-arrow { color:var(--accent);font-size:24px; }
     @media(max-width:640px) { .connection-entry { display:grid;grid-template-columns:1fr auto;padding:16px 20px;gap:6px 12px; }.connection-entry strong { font-size:21px; }.connection-kicker,.connection-hint { grid-column:1;margin:0; }.connection-arrow { grid-column:2;grid-row:1/4; } }
+    .oversight-head {display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:3px solid var(--fg);padding:12px 0}
+    .oversight-head h2 {font:900 clamp(28px,4vw,46px)/1.1 var(--serif);margin:0}
+    .oversight-head a {font-size:13px;text-decoration:underline;text-underline-offset:3px}
+    .finding {color:var(--muted);max-width:35em;line-height:1.65;margin:0 0 14px}
+    .records {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--fg)}
+    .records a {display:grid;gap:5px;padding:18px 12px 18px 0}
+    .records strong {font:800 21px/1.3 var(--serif)}
+    .records span,.archive summary {font-size:14px;color:var(--muted)}
+    .records a:hover strong {text-decoration:underline}
+    .archive summary {padding:14px 0;cursor:pointer}
+    @media(max-width:640px){.records {grid-template-columns:1fr}.records a {display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:12px 0}.records strong {font-size:18px}.records span {font-size:12px}}
     .post-election {display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:clamp(20px,5vw,76px);padding:clamp(20px,3vw,42px) 0;border-bottom:3px solid var(--fg)}
     .section-label {margin:0;color:var(--accent);font-weight:800;letter-spacing:.08em}
     .section-label span {color:var(--muted)}
