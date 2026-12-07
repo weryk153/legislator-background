@@ -1,5 +1,6 @@
 ---
 import { readFileSync } from 'node:fs';
+import CountyOversight from "../../components/CountyOversight.astro";
 import Base from '../../layouts/Base.astro';
 import { COUNTY_KEYS, countyPagePath } from '../../lib/countyKeys';
 import { loadOfficials } from '../../lib/data';
@@ -34,9 +35,12 @@ function result(no: number, label: string, candidates: CandidateEntry[], scope?:
 }
 const races = [result(0, county.name+'長',chief.candidates), ...roster.districts.map(d => result(d.no, d.label, d.candidates, d.scope ?? towns.get(d.no)?.join('、')))];
 ---
-<Base title={county.name+'｜2026 首長與議員當選名單'} description={'依中選會計票表查詢'+county.name+'首長與各選區議員的當選註記、得票與人物背景。'}>
+<Base title={county.name+'施政監督｜首長政見與議員問政'} description={'查閱'+county.name+'首長競選承諾、主管機關文件與議員問政紀錄，並依選區查看當選名單。'}>
   <a href="/#counties">← 全部縣市</a>
-  <h1>{county.name}當選名單</h1>
+  <h1>{county.name}施政監督</h1>
+  <nav aria-label="縣市監督導覽"><a href="#chief-progress">首長政見進度 ↓</a><a href="#council-work">議員問政 ↓</a><a href="#winners">當選名單 ↓</a></nav>
+  <CountyOversight county={county.name} chiefSlug={races[0].winners[0].person!.slug} />
+  <h2 id="winners">2026 當選名單</h2>
   <p>2026 地方選舉 · 依中選會計票表當選註記整理　<a href={countyPagePath(county.key)+'#council-title'}>查選區範圍</a></p>
   <nav aria-label="選擇職位或議員選區">{races.map(r => <a href={'#district-'+r.no}>{r.label}</a>)}</nav>
   {races.map(r => <section id={'district-'+r.no}>

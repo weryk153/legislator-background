@@ -1,0 +1,49 @@
+---
+import policies from '../data/candidate-policies.json';
+import progress from '../data/chief-policy-progress.json';
+import council from '../data/council-oversight.json';
+
+interface Props { county: string; chiefSlug: string; }
+const { county, chiefSlug } = Astro.props;
+const chief = policies.candidates.find(p => p.slug === chiefSlug);
+if (!chief) throw new Error(county + '首長缺少政見檔案');
+const cases = progress.flatMap(item => {
+  const record = chief.records.find(r => r.id === item.policyId);
+  if (!record) return [];
+  const proposal = record.proposals.find(p => p.topic === item.topic);
+  if (!proposal) throw new Error('查無政見項目：' + item.policyId);
+  return [{ item, record, proposal }];
+});
+const actions = council.filter(a => a.county === county);
+---
+<section id="chief-progress">
+  <header><h2>首長政見進度</h2><span>2026 年當選 · {chief.name}</span></header>
+  {cases.map(({ item, record, proposal }) => <article>
+    <h3>{proposal.topic}</h3>
+    <p>{proposal.summary}</p>
+    <a class="source" href={record.source.url}>競選主張出處 · {record.source.title} ↗</a>
+    <div class="evidence"><strong>{item.status}</strong><p>{item.summary}</p>
+      <a class="source" href={item.sourceUrl}>{item.sourceTitle} ↗</a>
+    </div>
+    <p><b>下次查核</b>　{item.next}</p>
+    <small>資料查核　<time datetime={item.reviewedOn}>{item.reviewedOn}</time></small>
+  </article>)}
+  <a class="more" href={'/officials/'+chiefSlug+'/'}>查閱{chief.name}的人物檔案與其他政見 →</a>
+</section>
+<section id="council-work">
+  <header><h2>議員做了什麼</h2><span>2022–2026 屆期 · 問政選錄</span></header>
+  {actions.map(a => <article>
+    <h3>{a.title}</h3><p><b>{a.name}</b> · {a.kind}</p><p>{a.summary}</p>
+    <a class="source" href={a.url}>問政紀錄出處 · {a.source} ↗</a>
+    <small>來源刊登　{a.publishedOn ?? '未載日期'}　／　資料查核　{a.reviewedOn}</small>
+  </article>)}
+</section>
+<style>
+section {margin:2rem 0;scroll-margin-top:1rem}
+header {display:flex;align-items:baseline;gap:.5rem 1rem;flex-wrap:wrap;border-top:2px solid var(--fg);padding:.8rem 0;border-bottom:1px solid var(--line)}
+h2,h3 {margin:0;font-family:var(--serif)} h3 {font-size:clamp(22px,3vw,30px)}
+header span,small {color:var(--muted);font-size:.83rem} article {max-width:55rem;padding:1.25rem 0 .5rem;line-height:1.7}
+article p {margin:.35rem 0 .65rem} .evidence {border-left:3px solid var(--accent);padding-left:1rem;margin:1.15rem 0}
+small {display:block;margin:.45rem 0}.source,.more {text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.source {font-size:.9rem}.more {display:inline-block;margin-top:.6rem}
+</style>

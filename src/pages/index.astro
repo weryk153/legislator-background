@@ -15,7 +15,7 @@ const dataset = await rosterDataset();
 const margins = await marginsDataset();
 const rows = dataset.data;
 const datasetDesc = `查詢台灣 ${rows.length} 位立法委員、縣市首長與縣市議員的經歷、司法判決、爭議報導與財產申報，每筆皆附公開資料出處。`;
-const desc = "追蹤地方首長的競選承諾，對照主管機關文件與生效日期，並查閱政治獻金、財產申報及人物關係的公開紀錄。";
+const desc = "查閱全臺 22 縣市議員的問政紀錄，追蹤地方首長的競選承諾，對照主管機關文件與生效日期，並查閱政治獻金、財產申報及人物關係的公開紀錄。";
 const siteUrl = Astro.site ? Astro.site.href.replace(/\/$/, "") : "";
 const jsonLd = [
   {
@@ -51,6 +51,10 @@ const jsonLd = [
     <h2>施政監督</h2>
     <a href="/about/#correction">提供更正或補充資料 ↗</a>
   </header>
+  <section class="local" id="counties">
+    <div><h2>各縣市施政監督</h2><p>選擇縣市，查看首長政見進度、議員問政與查核來源。</p></div>
+    <nav aria-label="選擇縣市查看施政監督">{COUNTY_KEYS.map(c => <a href={'/local/'+c.key+'/'}>{c.name}</a>)}</nav>
+  </section>
   <section class="post-election" aria-labelledby="pledge-heading">
     <div class="lead-story">
       <p class="section-label">追蹤中 <span>／ 新北市長政見</span></p>
@@ -72,10 +76,6 @@ const jsonLd = [
     <a href="/rankings/"><strong>財產與申報紀錄 ↗</strong><span>比較公職人員的公開申報</span></a>
     <a href="/graph/connect/"><strong>人物關係 ↗</strong><span>查兩人之間的關係與出處</span></a>
   </nav>
-  <section class="local" id="counties">
-    <div><h2>查我的縣市</h2><p>2026 當選首長與各選區議員</p></div>
-    <nav aria-label="查詢縣市當選人">{COUNTY_KEYS.map(c => <a href={'/local/'+c.key+'/'}>{c.name}</a>)}</nav>
-  </section>
   <details class="archive"><summary>選舉回顧與歷期快報</summary>
   <a class="connection-entry" href="/elections/2026/special/"><span class="connection-kicker">選舉特輯 · 最終話</span><strong>2022 與 2026 地方選舉對照</strong><span class="connection-hint">得票率、席次與縣市票差</span><span aria-hidden="true" class="connection-arrow">→</span></a>
   <a class="connection-entry" href="/daily/"><span class="connection-kicker">每日快報 · {displayDate(latestBrief.date)}</span><strong>{latestBrief.stories[0].title}</strong><span class="connection-hint">本期 {latestBrief.stories.length} 則消息與來源</span><span class="connection-arrow" aria-hidden="true">→</span></a>
