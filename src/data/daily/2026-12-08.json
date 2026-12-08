@@ -2,9 +2,9 @@
   "number": 25,
   "date": "2026-12-08",
   "label": "早報",
-  "cutoffAt": "2026-12-08T11:57:49+08:00",
+  "cutoffAt": "2026-12-08T18:15:59+08:00",
   "publishedAt": "2026-12-08T07:03:35+08:00",
-  "updatedAt": "2026-12-08T11:57:49+08:00",
+  "updatedAt": "2026-12-08T18:15:59+08:00",
   "stories": [
     {
       "category": "election",
@@ -95,6 +95,31 @@
           "url": "https://www.cna.com.tw/news/aipl/202612080027.aspx",
           "publishedOn": "2026-12-08",
           "reviewedAt": "2026-12-08T11:57:49+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "eventOn": "2026-12-08",
+      "reminder": false,
+      "positions": [],
+      "people": [],
+      "id": "hsinchu-city-speaker-nominations",
+      "region": "新竹市",
+      "shortTitle": "新竹市議會：國民黨推許修睿、陳慶齡",
+      "title": "新竹市正副議長選舉，國民黨推許修睿爭取連任、陳慶齡角逐副議長",
+      "summary": [
+        "國民黨新竹市黨部 8 日召集新當選的市議員開會，決議由現任議長許修睿爭取連任，搭配陳慶齡競選副議長。市黨部表示，將把人選報請黨中央。"
+      ],
+      "qualification": "這次決議是黨團推舉人選。新一屆市議會共有 35 席，議員將於 12 月 25 日投票選出正副議長。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "中央社",
+          "title": "新竹市正副議長選舉　國民黨推許修睿、陳慶齡角逐",
+          "url": "https://www.cna.com.tw/news/aloc/202612080164.aspx",
+          "publishedOn": "2026-12-08",
+          "reviewedAt": "2026-12-08T18:15:59+08:00"
         }
       ]
     }
