@@ -1,6 +1,6 @@
 {
   "electionYear": 2026,
-  "updatedOn": "2026-11-28",
+  "updatedOn": "2026-12-08",
   "rosterDate": "2026-10-16",
   "candidates": [
     {
@@ -1875,7 +1875,7 @@
       "slug": "wangmei-hui",
       "name": "王美惠",
       "role": "嘉義市長",
-      "reviewedOn": "2026-10-16",
+      "reviewedOn": "2026-12-08",
       "status": "collected",
       "note": "已核對並收錄部分公開政策主張，非完整政見清單。",
       "queries": [],
@@ -1887,6 +1887,10 @@
         {
           "title": "中央社：張啓楷打造更宜居幸福嘉義市 王美惠建立全齡照顧體系",
           "url": "https://www.cna.com.tw/news/aipl/202609020219.aspx"
+        },
+        {
+          "title": "嘉義市選委會：第12屆市長公報，第1頁4號",
+          "url": "https://web.cec.gov.tw/api/file/7776fb6c-7d6c-49c6-9528-8b8dee9f5d2d.pdf"
         }
       ]
     },

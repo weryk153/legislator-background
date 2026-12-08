@@ -1,6 +1,6 @@
 {
   "electionYear": 2026,
-  "updatedOn": "2026-11-28",
+  "updatedOn": "2026-12-08",
   "candidates": [
     {
       "slug": "cand-李四川-新北市",
@@ -2490,6 +2490,32 @@
             {
               "topic": "長者補助評估",
               "summary": "提出依市府財政狀況評估健保費與假牙補助，朝逐步放寬方向推動，並非無條件全面補助的承諾。"
+            }
+          ]
+        },
+        {
+          "id": "2026-chiayi-mayor-gazette-4",
+          "title": "本屆選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-08",
+          "source": {
+            "type": "gazette",
+            "title": "嘉義市選委會：第12屆市長公報，第1頁4號",
+            "url": "https://web.cec.gov.tw/api/file/7776fb6c-7d6c-49c6-9528-8b8dee9f5d2d.pdf",
+            "publishedOn": "2026-11-12"
+          },
+          "proposals": [
+            {
+              "topic": "外語學習",
+              "summary": "提出補助學童全民英檢報名費，並加強國中小外語學習。"
+            },
+            {
+              "topic": "工業用地與開發",
+              "summary": "提出開發北港路沿線，擴大後湖工業區及周邊發展，串聯中央產業政策資源。"
+            },
+            {
+              "topic": "高鐵接駁與市區運輸",
+              "summary": "提出改善高鐵站往返市區的交通，擴大公車及公共自行車路網，並運用鐵路高架化後的沿線空間處理停車需求。"
             }
           ]
         }
@@ -9090,6 +9116,72 @@
             {
               "topic": "智慧城市示範",
               "summary": "主張在小型城市適合的場域試行智慧城市技術，涵蓋交通、防災、消防救災與城市碳盤查。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "郭文居",
+      "slug": "cand-郭文居-嘉義市第1選舉區",
+      "role": "嘉義市第1選舉區議員",
+      "records": [
+        {
+          "id": "2026-chiayi-east-gazette-14",
+          "title": "本屆選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-08",
+          "source": {
+            "type": "gazette",
+            "title": "嘉義市選委會：第12屆議員第1選區公報，第3頁14號",
+            "url": "https://web.cec.gov.tw/api/file/2c83bb46-bee1-4de2-a808-ea4544eca0fe.pdf",
+            "publishedOn": "2026-11-12"
+          },
+          "proposals": [
+            {
+              "topic": "公共空間與交通",
+              "summary": "主張活化軍輝橋下空間，改善忠孝北街交通及周邊生活機能。"
+            },
+            {
+              "topic": "樂齡學習",
+              "summary": "提出利用閒置校舍成立樂齡學院。"
+            },
+            {
+              "topic": "運動設施",
+              "summary": "主張活化室內運動空間，建置身障國民運動中心。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "何苡睿",
+      "slug": "cand-何苡睿-嘉義市第1選舉區",
+      "role": "嘉義市第1選舉區議員",
+      "records": [
+        {
+          "id": "2026-chiayi-east-gazette-15",
+          "title": "本屆選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-08",
+          "source": {
+            "type": "gazette",
+            "title": "嘉義市選委會：第12屆議員第1選區公報，第3頁15號",
+            "url": "https://web.cec.gov.tw/api/file/2c83bb46-bee1-4de2-a808-ea4544eca0fe.pdf",
+            "publishedOn": "2026-11-12"
+          },
+          "proposals": [
+            {
+              "topic": "住宅防火",
+              "summary": "主張補助智慧型住宅火災警報器，並替老舊住宅檢查電線安全。"
+            },
+            {
+              "topic": "青年創業",
+              "summary": "提出增加青年創業店租補助，結合嘉義大學與地方產業提供創業輔導、品牌行銷及市場媒合。"
+            },
+            {
+              "topic": "反霸凌與輔導",
+              "summary": "主張連結家庭、社區及學校的反霸凌支持服務，並提供事件發生後的心理輔導。"
             }
           ]
         }
