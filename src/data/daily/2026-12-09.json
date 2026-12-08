@@ -1,0 +1,93 @@
+{
+  "number": 26,
+  "date": "2026-12-09",
+  "label": "早報",
+  "cutoffAt": "2026-12-09T06:59:49+08:00",
+  "publishedAt": "2026-12-09T06:59:49+08:00",
+  "updatedAt": "2026-12-09T06:59:49+08:00",
+  "stories": [
+    {
+      "id": "lieyu-recount-result",
+      "category": "election",
+      "region": "金門縣",
+      "shortTitle": "烈嶼鄉代：驗票後仍差 2 票",
+      "title": "烈嶼鄉民代表驗票完成，林長征與洪雅明仍相差 2 票",
+      "eventOn": "2026-12-08",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "金門地院 8 日公布烈嶼鄉民代表選舉的重新計票結果。法院清點第 57 至 64 號投開票所的選票後，林長征得 465 票，聲請驗票的洪雅明得 463 票，結果與原開票相同。"
+      ],
+      "qualification": "法院於 12 月 7 日晚間完成清點，12 月 8 日公布結果。",
+      "sources": [
+        {
+          "kind": "official",
+          "publisher": "福建金門地方法院",
+          "title": "烈嶼鄉民代表選舉重新計票結果",
+          "url": "https://www.judicial.gov.tw/tw/cp-1888-1663524-66369-1.html",
+          "publishedOn": "2026-12-08",
+          "reviewedAt": "2026-12-09T06:59:49+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "中央社",
+          "title": "金門烈嶼鄉代選舉重新計票　結果與原開票相同",
+          "url": "https://www.cna.com.tw/news/aloc/202612080302.aspx",
+          "publishedOn": "2026-12-08",
+          "reviewedAt": "2026-12-09T06:59:49+08:00"
+        }
+      ]
+    },
+    {
+      "id": "yunlin-recount-second-day",
+      "category": "election",
+      "region": "雲林縣",
+      "shortTitle": "雲林縣長：已驗完 187 所",
+      "title": "雲林縣長驗票兩天完成 187 個投開票所，尚餘 451 所",
+      "eventOn": "2026-12-08",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "雲林地院 8 日晚間說明，當天完成 106 個投開票所，加上首日的 81 所，兩天共清點 110,448 張選票。以全縣 638 個投開票所計算，進度約為 29.3%。"
+      ],
+      "qualification": "法院目前公布清點進度，兩名候選人的票數及票差仍待合議庭審定。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "中天新聞網",
+          "title": "雲林地院說明縣長選舉第二天重新計票進度",
+          "url": "https://ctinews.com/news/items/9pWzMKVgnv",
+          "publishedOn": "2026-12-08",
+          "reviewedAt": "2026-12-09T06:59:49+08:00"
+        }
+      ]
+    },
+    {
+      "id": "pingtung-council-speaker-nominations",
+      "category": "election",
+      "region": "屏東縣",
+      "shortTitle": "屏東縣議會：民進黨推李世斌、羅平道",
+      "title": "屏東正副議長選舉，民進黨推李世斌、羅平道搭檔",
+      "eventOn": "2026-12-08",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "民進黨屏東縣黨部 8 日召集新當選縣議員，決議由李世斌角逐議長、羅平道角逐副議長。據縣黨部說明，新議會 55 席中，民進黨占 16 席、國民黨 19 席、無黨籍 20 席。"
+      ],
+      "qualification": "縣黨部預計 12 月 16 日前將人選送黨中央核備，議員將於 12 月 25 日投票選出正副議長。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "中央社",
+          "title": "屏東縣正副議長選舉　民進黨推李世斌、羅平道角逐",
+          "url": "https://www.cna.com.tw/news/aloc/202612080291.aspx",
+          "publishedOn": "2026-12-08",
+          "reviewedAt": "2026-12-09T06:59:49+08:00"
+        }
+      ]
+    }
+  ]
+}
