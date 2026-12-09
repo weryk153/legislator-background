@@ -2,9 +2,9 @@
   "number": 26,
   "date": "2026-12-09",
   "label": "早報",
-  "cutoffAt": "2026-12-09T11:58:29+08:00",
+  "cutoffAt": "2026-12-09T18:18:09+08:00",
   "publishedAt": "2026-12-09T06:59:49+08:00",
-  "updatedAt": "2026-12-09T11:58:29+08:00",
+  "updatedAt": "2026-12-09T18:18:09+08:00",
   "stories": [
     {
       "id": "lieyu-recount-result",
@@ -120,6 +120,56 @@
           "url": "https://www.cna.com.tw/news/aipl/202612090024.aspx",
           "publishedOn": "2026-12-09",
           "reviewedAt": "2026-12-09T11:58:29+08:00"
+        }
+      ]
+    },
+    {
+      "id": "keelung-council-speaker-kmt-ticket",
+      "category": "election",
+      "region": "基隆市",
+      "shortTitle": "基隆市議會：國民黨推連恩典、呂美玲",
+      "title": "基隆正副議長選舉，國民黨推派連恩典搭檔呂美玲",
+      "eventOn": "2026-12-09",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "國民黨基隆市黨部9日下午邀集黨籍議員當選人，決定推派連恩典參選議長、呂美玲參選副議長。新一屆基隆市議會共32席，國民黨占13席；市黨部主委林沛祥表示，將拜會其他議員爭取支持。"
+      ],
+      "qualification": "議員將在12月25日投票。民進黨市黨部表示，預定11日由新黨團討論人選；民眾黨市黨部表示，會先聽取兩人的議會主張。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "中央社",
+          "title": "國民黨推連恩典、呂美玲搭檔 角逐基隆正副議長",
+          "url": "https://www.cna.com.tw/news/aloc/202612090205.aspx",
+          "publishedOn": "2026-12-09",
+          "reviewedAt": "2026-12-09T18:18:09+08:00"
+        }
+      ]
+    },
+    {
+      "id": "taipei-council-speaker-nominations",
+      "category": "election",
+      "region": "臺北市",
+      "shortTitle": "臺北市議會：民進黨推劉耀仁、洪健益",
+      "title": "臺北正副議長選舉，民進黨推劉耀仁、洪健益，國民黨訂18日初選",
+      "eventOn": "2026-12-09",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "民進黨臺北市議會黨團總召王閔生9日表示，黨團依議員資歷推舉劉耀仁角逐議長、洪健益角逐副議長，並保留跨黨合作空間。國民黨市黨部同日公布，15日、16日受理登記，18日上午舉行黨內投票，必要時當天中午再投第二輪。"
+      ],
+      "qualification": "18日投票由國民黨選出黨內人選。民眾黨黨團總召林珍羽表示，黨團將一致行動，合作對象仍待討論。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "中央社",
+          "title": "綠推劉耀仁配洪健益角逐北市正副議長　藍18日初選、白不設限",
+          "url": "https://www.cna.com.tw/news/aloc/202612090220.aspx",
+          "publishedOn": "2026-12-09",
+          "reviewedAt": "2026-12-09T18:18:09+08:00"
         }
       ]
     }
