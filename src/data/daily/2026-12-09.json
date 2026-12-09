@@ -2,9 +2,9 @@
   "number": 26,
   "date": "2026-12-09",
   "label": "早報",
-  "cutoffAt": "2026-12-09T06:59:49+08:00",
+  "cutoffAt": "2026-12-09T11:58:29+08:00",
   "publishedAt": "2026-12-09T06:59:49+08:00",
-  "updatedAt": "2026-12-09T06:59:49+08:00",
+  "updatedAt": "2026-12-09T11:58:29+08:00",
   "stories": [
     {
       "id": "lieyu-recount-result",
@@ -55,6 +55,14 @@
       "qualification": "法院目前公布清點進度，兩名候選人的票數及票差仍待合議庭審定。",
       "sources": [
         {
+          "kind": "official",
+          "publisher": "臺灣雲林地方法院",
+          "title": "雲林縣長選舉重新計票第二天作業進度說明",
+          "url": "https://www.judicial.gov.tw/tw/cp-1888-1663799-8d74c-1.html",
+          "publishedOn": "2026-12-09",
+          "reviewedAt": "2026-12-09T11:58:29+08:00"
+        },
+        {
           "kind": "news",
           "publisher": "中天新聞網",
           "title": "雲林地院說明縣長選舉第二天重新計票進度",
@@ -86,6 +94,32 @@
           "url": "https://www.cna.com.tw/news/aloc/202612080291.aspx",
           "publishedOn": "2026-12-08",
           "reviewedAt": "2026-12-09T06:59:49+08:00"
+        }
+      ]
+    },
+    {
+      "id": "hualien-recount-third-day-ballots",
+      "category": "election",
+      "region": "花蓮縣",
+      "shortTitle": "花蓮縣長：兩處票袋清點結果",
+      "title": "花蓮縣長驗票過半，兩張空白票歸袋、另兩張有效票計入張峻名下",
+      "eventOn": "2026-12-08",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "花蓮地院 8 日完成花蓮市 64 個投開票所的驗票，累計已查驗全縣 344 所中的 175 所。中央社 9 日報導，中原國小第 49 號投開票所的用餘票比袋上記載少兩張，數量與先前在校內拾獲並送交選委會的兩張空白票相符。雙方律師同意後，這兩張空白票已放回用餘票袋。",
+        "另一處投開票所的用餘票袋裡有兩張圈選張峻的選票。雙方代理人均無異議，現場法官認定兩票有效，計入張峻的得票。"
+      ],
+      "qualification": "上述認定只涉及個別投開票所，全縣最終票差仍待重新計票完成。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "中央社",
+          "title": "花蓮縣長選舉驗票　校園拾獲2張空白票與用餘票短少數量相同",
+          "url": "https://www.cna.com.tw/news/aipl/202612090024.aspx",
+          "publishedOn": "2026-12-09",
+          "reviewedAt": "2026-12-09T11:58:29+08:00"
         }
       ]
     }
