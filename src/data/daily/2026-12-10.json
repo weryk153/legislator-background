@@ -1,0 +1,85 @@
+{
+  "number": 27,
+  "date": "2026-12-10",
+  "label": "早報",
+  "cutoffAt": "2026-12-10T06:59:19+08:00",
+  "publishedAt": "2026-12-10T06:59:19+08:00",
+  "updatedAt": "2026-12-10T06:59:19+08:00",
+  "stories": [
+    {
+      "id": "yunlin-recount-third-day",
+      "category": "election",
+      "region": "雲林縣",
+      "shortTitle": "雲林縣長：驗完318所，還有320所",
+      "title": "雲林縣長驗票接近半數，三天清點174,258張選票",
+      "eventOn": "2026-12-09",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "雲林地院統計，9日完成第188至318號投開票所的重新計票，單日清點131所。加上前兩天，全縣638所已完成318所，還有320所排定自10日起續驗。"
+      ],
+      "qualification": "49.84%是已完成的投開票所占比。個別候選人得票數仍待合議庭審定。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "TVBS新聞網",
+          "title": "雲林縣長3天驗17萬票！得票數暫不公開　剩320所進入下半場",
+          "url": "https://news.tvbs.com.tw/politics/4063145",
+          "publishedOn": "2026-12-09",
+          "reviewedAt": "2026-12-10T06:59:19+08:00"
+        }
+      ]
+    },
+    {
+      "id": "hualien-recount-ji-an",
+      "category": "election",
+      "region": "花蓮縣",
+      "shortTitle": "花蓮縣長：律師團估尚餘126箱",
+      "title": "花蓮縣長驗票轉至吉安鄉，張峻律師團估第四天完成約43箱",
+      "eventOn": "2026-12-09",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "聲請重新計票的張峻委任律師魏辰州9日晚間說明，當天主要查驗吉安鄉的票箱，約完成43箱，估計還有126箱待驗。"
+      ],
+      "qualification": "律師團希望在11日前後完成清點。箱數及預期時程來自律師團說明，最終票數仍待法院公布。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "花蓮縣長驗票第4天再抓2大瑕疵 指印領票未蓋雙章、名冊疑遭拆封",
+          "url": "https://udn.com/vote2026/story/125082/9930318",
+          "publishedOn": "2026-12-09",
+          "reviewedAt": "2026-12-10T06:59:19+08:00"
+        }
+      ]
+    },
+    {
+      "id": "taipei-election-fundraiser-questioning",
+      "category": "election",
+      "region": "臺北市",
+      "shortTitle": "臺北市議員：選前義賣案複訊後4人請回",
+      "title": "北檢偵辦選前義賣案，市議員當選人張延廷等4人複訊後請回",
+      "eventOn": "2026-12-09",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "臺北市中正、萬華區議員當選人張延廷曾在選前以每包10元義賣關廟麵，遭檢舉涉嫌賄選。臺北市調查處9日約談張延廷等4人，晚間移送臺北地檢署複訊，4人均獲請回。"
+      ],
+      "qualification": "張延廷表示，活動用麵為大量採購，每包成本不到30元，並有單據可供核對。他否認賄選。案件仍在偵查，請回是這次複訊的處置。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "中央社",
+          "title": "北檢偵辦義賣案約談後請回　張延廷：只是去說明而已",
+          "url": "https://www.cna.com.tw/news/asoc/202612090351.aspx",
+          "publishedOn": "2026-12-09",
+          "reviewedAt": "2026-12-10T06:59:19+08:00"
+        }
+      ]
+    }
+  ]
+}
