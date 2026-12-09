@@ -1,6 +1,6 @@
 {
   "electionYear": 2026,
-  "updatedOn": "2026-12-08",
+  "updatedOn": "2026-12-09",
   "candidates": [
     {
       "slug": "cand-李四川-新北市",
@@ -2435,6 +2435,32 @@
             {
               "topic": "財政原則",
               "summary": "提出善用新增財源，支持福利、建設與產業發展；本頁未列各項政策的經費估算與財源細項。"
+            }
+          ]
+        },
+        {
+          "id": "2026-chiayi-mayor-gazette-3",
+          "title": "本屆選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-09",
+          "source": {
+            "type": "gazette",
+            "title": "嘉義市選委會｜市長公報，第1頁3號",
+            "url": "https://web.cec.gov.tw/api/file/7776fb6c-7d6c-49c6-9528-8b8dee9f5d2d.pdf",
+            "publishedOn": "2026-11-12"
+          },
+          "proposals": [
+            {
+              "topic": "夜市停車",
+              "summary": "提出在文化公園闢建地下停車場，服務夜市遊客與居民。"
+            },
+            {
+              "topic": "交通安全指標",
+              "summary": "主張四年內將科技執法紅單及車禍死傷各減半。"
+            },
+            {
+              "topic": "大型場館",
+              "summary": "提出興建大巨蛋，供演唱會、體育賽事與工商展覽使用。"
             }
           ]
         }
@@ -9182,6 +9208,72 @@
             {
               "topic": "反霸凌與輔導",
               "summary": "主張連結家庭、社區及學校的反霸凌支持服務，並提供事件發生後的心理輔導。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "陳家平",
+      "slug": "c-陳家平-國民黨-嘉義市第01選舉區",
+      "role": "嘉義市第1選舉區議員",
+      "records": [
+        {
+          "id": "2026-chiayi-east-gazette-13",
+          "title": "本屆選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-09",
+          "source": {
+            "type": "gazette",
+            "title": "嘉義市選委會｜第12屆議員第1選區公報，第3頁13號",
+            "url": "https://web.cec.gov.tw/api/file/2c83bb46-bee1-4de2-a808-ea4544eca0fe.pdf",
+            "publishedOn": "2026-11-12"
+          },
+          "proposals": [
+            {
+              "topic": "育兒支持",
+              "summary": "主張提高新婚生育補助，改善育兒環境。"
+            },
+            {
+              "topic": "遊戲空間",
+              "summary": "提出推動公園3.0，建設全齡親子遊戲場。"
+            },
+            {
+              "topic": "動物照護",
+              "summary": "關注流浪動物照護及安置。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "林昱孜",
+      "slug": "cand-林昱孜-嘉義市第1選舉區",
+      "role": "嘉義市第1選舉區議員",
+      "records": [
+        {
+          "id": "2026-chiayi-east-gazette-16",
+          "title": "本屆選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-09",
+          "source": {
+            "type": "gazette",
+            "title": "嘉義市選委會｜第12屆議員第1選區公報，第3頁16號",
+            "url": "https://web.cec.gov.tw/api/file/2c83bb46-bee1-4de2-a808-ea4544eca0fe.pdf",
+            "publishedOn": "2026-11-12"
+          },
+          "proposals": [
+            {
+              "topic": "醫護留任",
+              "summary": "主張補助醫護人員進修，提高留任獎勵並提供心理支持。"
+            },
+            {
+              "topic": "交通安全",
+              "summary": "主張定期維護交通號誌，落實無障礙道路設計。"
+            },
+            {
+              "topic": "托嬰補助",
+              "summary": "提出提供婦女托嬰補助並提高育兒津貼。"
             }
           ]
         }

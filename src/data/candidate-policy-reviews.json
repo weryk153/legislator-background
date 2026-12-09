@@ -1,6 +1,6 @@
 {
   "electionYear": 2026,
-  "updatedOn": "2026-12-08",
+  "updatedOn": "2026-12-09",
   "rosterDate": "2026-10-16",
   "candidates": [
     {
@@ -1856,7 +1856,7 @@
       "slug": "張啓楷-不分區",
       "name": "張啓楷",
       "role": "嘉義市長",
-      "reviewedOn": "2026-10-28",
+      "reviewedOn": "2026-12-09",
       "status": "collected",
       "note": "已核對並收錄部分公開政策主張，非完整政見清單。",
       "queries": [],
@@ -1868,6 +1868,10 @@
         {
           "title": "台灣民眾黨2026競選網站：張啓楷個人政見",
           "url": "https://www.tpp.org.tw/election2026/candidates/216"
+        },
+        {
+          "title": "嘉義市選委會｜市長公報，第1頁3號",
+          "url": "https://web.cec.gov.tw/api/file/7776fb6c-7d6c-49c6-9528-8b8dee9f5d2d.pdf"
         }
       ]
     },

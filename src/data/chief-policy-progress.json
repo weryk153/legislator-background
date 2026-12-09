@@ -235,7 +235,12 @@
     "topic": "普發現金",
     "status": "縣府已估算賸餘，發放預算待查",
     "summary": "縣府 11 月 18 日估計累計歲計賸餘約 82 億元，其中包含當年度尚待審定的金額。財政處說明，未審定的賸餘不得逕行動支。每人 2 萬元的發放預算與辦法仍待查。",
-    "additionalSources": [{"title": "中央社｜11 月 18 日花蓮縣府財政說明會", "url": "https://www.cna.com.tw/news/aloc/202611180173.aspx"}],
+    "additionalSources": [
+      {
+        "title": "中央社｜11 月 18 日花蓮縣府財政說明會",
+        "url": "https://www.cna.com.tw/news/aloc/202611180173.aspx"
+      }
+    ],
     "next": "是否提出並通過給付預算？發放對象與日期如何訂定？",
     "sourceTitle": "花蓮縣政府｜財政處說明普發現金的財源",
     "sourceUrl": "https://www.hl.gov.tw/News_Content.aspx?n=32725&s=234045&sms=25832",
@@ -1046,5 +1051,155 @@
     ],
     "reviewedOn": "2026-12-08",
     "updatedAt": "2026-12-08T17:22:48+08:00"
+  },
+  {
+    "policyId": "2026-tsai-chiayi-village-tours-1123",
+    "topic": "村落走讀與母語保存",
+    "status": "村落文化計畫核定482.8萬元，民雄已有台語學習基地",
+    "summary": "嘉義縣文化觀光局送議會的明細表記載，文化部於115年3月17日核定兩年度村落文化計畫，中央補助366.55萬元提請墊付，縣款116.25萬元已編列。教育部11月4日在民雄揭牌台語學習基地，規劃合計至少30場營隊、遊學、走讀及展演。",
+    "next": "18鄉鎮各有哪些走讀路線、母語師資與場次？新任期另編多少預算？",
+    "sourceTitle": "嘉義縣議會｜文化觀光局提案明細表，第1頁",
+    "sourceUrl": "https://ws.cyscc.gov.tw/Download.ashx?n=KOeUsjA1KeaYjue0sOihqC5wZGY%3D&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzYzLzE3NDI4LzJlNTkzYzgxLWI4MjktNDI4YS04YTdhLTJiYjg2Y2E3MTc2My5wZGY%3D#page=1",
+    "reviewedOn": "2026-12-09",
+    "updatedAt": "2026-12-09T17:07:15+08:00",
+    "additionalSources": [
+      {
+        "title": "教育部｜嘉義縣民雄台語學習基地揭牌",
+        "url": "https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=D27B2408E05491C8&sms=169B8E91BB75571F"
+      }
+    ]
+  },
+  {
+    "policyId": "tsai-yi-yu-2026-01-04-4-news",
+    "topic": "觀光",
+    "status": "東石海之夏已有850萬元計畫經費",
+    "summary": "縣文化觀光局送議會的明細表載明，115年4月10日核定東石海之夏計畫經費850萬元，其中縣款769萬元已編列，中央補助81萬元提請墊付。交通部雲嘉南濱海國家風景區管理處亦列有東石、布袋遊程。",
+    "next": "山海與林鐵如何串聯？中埔溫泉及梅山太平雲梯纜車有無可行性報告與專案預算？",
+    "sourceTitle": "嘉義縣議會｜文化觀光局提案明細表，第2頁",
+    "sourceUrl": "https://ws.cyscc.gov.tw/Download.ashx?n=KOeUsjA1KeaYjue0sOihqC5wZGY%3D&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzYzLzE3NDI4LzJlNTkzYzgxLWI4MjktNDI4YS04YTdhLTJiYjg2Y2E3MTc2My5wZGY%3D#page=2",
+    "reviewedOn": "2026-12-09",
+    "updatedAt": "2026-12-09T17:07:15+08:00",
+    "additionalSources": [
+      {
+        "title": "雲嘉南濱海國家風景區管理處｜嘉義濱海遊程",
+        "url": "https://www.swcoast-nsa.gov.tw/zh-tw/attraction/chiayi-travelling"
+      }
+    ]
+  },
+  {
+    "policyId": "2026-lai-debate-care-1030",
+    "topic": "學區托育與照顧支持",
+    "status": "三民明仁公托啟用，規劃收托40名幼兒",
+    "summary": "高雄市政府9月16日公告，設於社會住宅的三民明仁公托啟用，可收托40名未滿2歲幼兒，是當時全市第76處公托。社會局將每個國小學區設一處公托列為下一階段目標。",
+    "next": "哪些學區已有服務、哪些仍待設置？長照喘息服務是否另有擴充計畫？",
+    "sourceTitle": "高雄市政府｜三民明仁公共托嬰中心啟用公告",
+    "sourceUrl": "https://www.kcg.gov.tw/CityNews_Detail1.aspx?n=3A379BB94CA5F12D&ss=7EED613DBCCC87C6",
+    "reviewedOn": "2026-12-09",
+    "updatedAt": "2026-12-09T17:07:15+08:00"
+  },
+  {
+    "policyId": "laijui-lung-direct-6c355bb0c3",
+    "topic": "服務與公共參與",
+    "status": "新住民家庭服務已有多語通譯及諮詢轉介",
+    "summary": "高雄市民政局列出新住民家庭服務中心的福利與法律諮詢轉介，以及越南語、泰語、印尼語及柬埔寨語等通譯。使用者可先致電確認各語別服務時段。",
+    "next": "新任期是否擴充就業、教育及公共參與服務？何處可查整合計畫與執行情形？",
+    "sourceTitle": "高雄市政府民政局｜新住民家庭服務中心服務資訊",
+    "sourceUrl": "https://fr6c.kcg.gov.tw/News_Content.aspx?n=408E824F5B87284A&s=A570EA8BDD32F8A2&sms=976E95C721BB34BA",
+    "reviewedOn": "2026-12-09",
+    "updatedAt": "2026-12-09T17:07:15+08:00"
+  },
+  {
+    "policyId": "ho-hsin-chun-direct-edae3b68e3",
+    "topic": "女性健康與參與",
+    "status": "既有公費乳房攝影適用40至74歲女性",
+    "summary": "臺中市衛生局9月2日公布的篩檢資格為40至74歲女性每兩年一次乳房X光攝影。公告所列年齡範圍尚未涵蓋政見提出的30至39歲女性。",
+    "next": "有無增列30至39歲篩檢的市府預算與辦法？夜間停車安全及女性局處首長比例仍待查。",
+    "sourceTitle": "臺中市政府衛生局｜乳癌篩檢服務與適用年齡",
+    "sourceUrl": "https://www.health.taichung.gov.tw/1487424/post",
+    "reviewedOn": "2026-12-09",
+    "updatedAt": "2026-12-09T17:07:15+08:00"
+  },
+  {
+    "policyId": "cand-鄭朝方-新竹縣-2026-10-15-2-news",
+    "topic": "觀光與交通",
+    "status": "北埔老街假日線已列入竹竹288定期票",
+    "summary": "新竹縣政府公布的114年12月18日適用路線表，列出北埔鄉公所營運的0224北埔老街假日線，可使用竹竹288通勤定期票。這份文件記錄選前既有服務。",
+    "next": "新任期是否增班、改善停車或整備峨眉景點？有無編列經費及施工時程？",
+    "sourceTitle": "新竹縣政府｜桃竹竹苗通勤定期票適用路線表，第4頁",
+    "sourceUrl": "https://ws.hsinchu.gov.tw/Download.ashx?n=5qGD56u556u56IuX6YCa5Yuk5a6a5pyf56Wo6YGp55So6Lev57ea6KGoXzIwMjUxMjE4IOaWsOWinuWci%2BmBk%2BWuoumBi%2Bi3r%2Be3muOAkDE4MjRB44CR6Ie65YyX77yN6IuX5qCXKOe2k%2Bael%2BWPo%2BmVt%2BW6mikucGRm&u=LzAwMS9VcGxvYWQvMTYvcmVsZmlsZS85OTc2LzI1NDM3My84NTJmMTUyNi05ODc2LTQ0OWEtYTVlMi02YzdmZWNiNTVjZGIucGRm#page=4",
+    "reviewedOn": "2026-12-09",
+    "updatedAt": "2026-12-09T17:07:15+08:00"
+  },
+  {
+    "policyId": "2026-chiang-wan-an-airport-1008",
+    "topic": "機場遷移與產業用地",
+    "status": "立法院已聽取松山機場遷建報告，選址與經費仍待查",
+    "summary": "10月14日立法院委員會討論松山機場遷建。國防部說明，相關方案須盤點軍民航、緊急應變與運補需求，並納入飛航安全、國防與財政評估。會議紀錄未核定遷建。",
+    "next": "中央與北市是否已提出替代場址、用地安排、預算與離島航線配套？",
+    "sourceTitle": "立法院公報｜第115卷第79期委員會紀錄，第154頁",
+    "sourceUrl": "https://ppg.ly.gov.tw/ppg/PublicationBulletinDetail/download/communique1/final/pdf/115/79/LCIDC01_1157901.pdf#page=157",
+    "reviewedOn": "2026-12-09",
+    "updatedAt": "2026-12-09T17:12:05+08:00"
+  },
+  {
+    "policyId": "ho-hsin-chun-direct-edae3b68e3",
+    "topic": "寵物醫療與領養",
+    "status": "動物之家認養已有免費基礎疫苗",
+    "summary": "臺中市動保處10月10日說明，民眾在市立動物之家認養動物，可獲免費絕育、晶片登記、基礎疫苗及狂犬病預防注射。115年也擴大認養動物的寵物保險補助。",
+    "next": "首次疫苗加碼500元、免費健檢、夜間急診補助及寵物券各有無新預算與申請辦法？",
+    "sourceTitle": "臺中市動物保護防疫處｜動物之家送養與認養福利公告",
+    "sourceUrl": "https://www.animal.taichung.gov.tw/4074460/post",
+    "reviewedOn": "2026-12-09",
+    "updatedAt": "2026-12-09T17:12:05+08:00"
+  },
+  {
+    "policyId": "ho-hsin-chun-direct-edae3b68e3",
+    "topic": "特教與國際交流",
+    "status": "教育局已公告115學年度月薪制特教助理甄選",
+    "summary": "臺中市教育局7月15日公布契約進用月薪制特教學生助理人員簡章，排定8月13日甄試、8月19日分發，可作為核對新任期人力變化的起點。",
+    "next": "各校實際進用多少人、增加多少陪伴時數？每年1億元以上的國際交流預算是否已編列？",
+    "sourceTitle": "臺中市政府教育局｜115學年度月薪制特教學生助理人員甄選簡章",
+    "sourceUrl": "https://www.tc.edu.tw/cms-file/6a56eb1aa886f1569a0bfd58.pdf#page=2",
+    "reviewedOn": "2026-12-09",
+    "updatedAt": "2026-12-09T17:12:05+08:00"
+  },
+  {
+    "policyId": "laijui-lung-direct-fd773c70e1",
+    "topic": "教師與偏鄉支持",
+    "status": "115學年度外籍英語教學計畫可核定102人",
+    "summary": "高雄市教育局1月彙整的雙語教育資源載明，115學年度引進計畫可核定外師99人及全時助理3人，依學校需求核給經費。數字是可核定名額，實際到校人數仍待查。",
+    "next": "新增名額有多少分配至偏鄉？教師住宿、進修及減壓支持是否另有預算？",
+    "sourceTitle": "高雄市政府教育局｜114至115學年度雙語教育資源，第5頁",
+    "sourceUrl": "https://www.dlm.kh.edu.tw/upload/69/101_89997/%E9%9B%99%E8%AA%9E.pdf#page=5",
+    "reviewedOn": "2026-12-09",
+    "updatedAt": "2026-12-09T17:12:05+08:00"
+  },
+  {
+    "policyId": "cand-林國漳-宜蘭縣-direct-89387de37e",
+    "topic": "性別平等",
+    "status": "115年宜蘭生育津貼2萬元，另有產檢交通費3,000元",
+    "summary": "宜蘭縣戶政公告載明，115年出生的新生兒每人補助2萬元，產檢交通費每胎3,000元。本人或配偶須連續設籍縣內滿一年，新生兒在縣內辦理出生登記，原則上須在出生後六個月內申請。這是選前既有措施。",
+    "next": "新任期對健康篩檢、生育自主、平權內閣及育兒服務是否已有分項預算與執行紀錄？",
+    "sourceTitle": "宜蘭縣戶政｜生育津貼及產檢交通費申請資格",
+    "sourceUrl": "https://sntroot.e-land.gov.tw/News_Content.aspx?n=11276&s=133324&sms=12833",
+    "additionalSources": [
+      {
+        "title": "宜蘭縣政府｜115年婦女生育津貼與產檢交通費預算說明",
+        "url": "https://www.e-land.gov.tw/News_Content.aspx?n=2720&s=386609"
+      }
+    ],
+    "reviewedOn": "2026-12-09",
+    "updatedAt": "2026-12-09T17:12:05+08:00"
+  },
+  {
+    "policyId": "2026-liu-chien-kuo-women-new-residents-1105",
+    "topic": "婦女照顧與就業",
+    "status": "虎尾就業中心已有婦女重返職場媒合案例",
+    "summary": "勞動部12月8日記錄，虎尾就業中心合併運用僱用獎助與婦女再就業計畫，協助一名失業婦女在雲林重返行政工作。這是中央就業服務在地執行的個案。",
+    "next": "縣府是否另編重返職場或替代照顧預算？產後育兒、家庭照顧與就業服務如何銜接？",
+    "sourceTitle": "勞動部台灣就業通｜虎尾就業中心婦女再就業媒合紀錄",
+    "sourceUrl": "https://job.taiwanjobs.gov.tw/Internet/special2/woman/docDetail.aspx?docid=42484&uk=2093",
+    "reviewedOn": "2026-12-09",
+    "updatedAt": "2026-12-09T17:12:05+08:00"
   }
 ]
