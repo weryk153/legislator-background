@@ -2,9 +2,9 @@
   "number": 27,
   "date": "2026-12-10",
   "label": "早報",
-  "cutoffAt": "2026-12-10T06:59:19+08:00",
+  "cutoffAt": "2026-12-10T12:06:04+08:00",
   "publishedAt": "2026-12-10T06:59:19+08:00",
-  "updatedAt": "2026-12-10T06:59:19+08:00",
+  "updatedAt": "2026-12-10T12:06:04+08:00",
   "stories": [
     {
       "id": "yunlin-recount-third-day",
@@ -78,6 +78,31 @@
           "url": "https://www.cna.com.tw/news/asoc/202612090351.aspx",
           "publishedOn": "2026-12-09",
           "reviewedAt": "2026-12-10T06:59:19+08:00"
+        }
+      ]
+    },
+    {
+      "id": "taitung-council-speaker-chen-rao",
+      "category": "election",
+      "region": "臺東縣",
+      "shortTitle": "臺東縣議會：陳宏宗、饒慶鈺爭取提名",
+      "title": "陳宏宗表態與饒慶鈺搭檔，爭取臺東縣議會正副議長提名",
+      "eventOn": "2026-12-10",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "陳宏宗10日上午受訪時表示，他將與饒慶鈺搭檔，由他爭取議長、饒慶鈺爭取副議長，兩人正尋求國民黨提名。新一屆臺東縣議會共30席，國民黨取得17席，無黨籍10席，民進黨3席。"
+      ],
+      "qualification": "國民黨縣黨部主委吳秀華表示，若有多組人選表態，黨部會先協調。民進黨縣黨部表示，投票策略仍待討論。正副議長將由新任議員於12月25日就職後選出。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "中央社",
+          "title": "台東正副議長國民黨陳饒配呼聲高　民進黨團未決定",
+          "url": "https://www.cna.com.tw/news/aipl/202612100070.aspx",
+          "publishedOn": "2026-12-10",
+          "reviewedAt": "2026-12-10T12:06:04+08:00"
         }
       ]
     }
