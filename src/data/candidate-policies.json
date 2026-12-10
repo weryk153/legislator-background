@@ -1,6 +1,6 @@
 {
   "electionYear": 2026,
-  "updatedOn": "2026-12-09",
+  "updatedOn": "2026-12-10",
   "candidates": [
     {
       "slug": "cand-李四川-新北市",
@@ -2442,7 +2442,7 @@
           "id": "2026-chiayi-mayor-gazette-3",
           "title": "本屆選舉公報政見選錄",
           "announcedOn": null,
-          "reviewedOn": "2026-12-09",
+          "reviewedOn": "2026-12-10",
           "source": {
             "type": "gazette",
             "title": "嘉義市選委會｜市長公報，第1頁3號",
@@ -2461,6 +2461,14 @@
             {
               "topic": "大型場館",
               "summary": "提出興建大巨蛋，供演唱會、體育賽事與工商展覽使用。"
+            },
+            {
+              "topic": "航空交通",
+              "summary": "主張恢復水上機場國際線航班，拓展國際觀光。"
+            },
+            {
+              "topic": "新婚住宅",
+              "summary": "提出增加社會住宅及可負擔住宅，優先提供給新婚家庭，以減輕租屋、購屋負擔。"
             }
           ]
         }
@@ -8301,7 +8309,7 @@
           "id": "2026-huang-si-ting-gazette-1112",
           "title": "嘉義市第2選區公報：黃思婷",
           "announcedOn": null,
-          "reviewedOn": "2026-11-21",
+          "reviewedOn": "2026-12-10",
           "source": {
             "type": "gazette",
             "title": "嘉義市第2選區公報：黃思婷",
@@ -8311,7 +8319,11 @@
           "proposals": [
             {
               "topic": "醫護權益",
-              "summary": "主張持續爭取及捍衛基層醫療同仁權益，關心護理師勞動保障，爭取毛孩結紮與疫苗注射補助；未列補助金額與財源。"
+              "summary": "主張持續爭取基層醫療人員權益。"
+            },
+            {
+              "topic": "動物照護",
+              "summary": "主張爭取寵物結紮與疫苗注射補助，公報未列金額或適用對象。"
             },
             {
               "topic": "托育與住宅",
