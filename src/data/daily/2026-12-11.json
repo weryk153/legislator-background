@@ -1,0 +1,85 @@
+{
+  "number": 28,
+  "date": "2026-12-11",
+  "label": "早報",
+  "cutoffAt": "2026-12-11T07:01:57+08:00",
+  "publishedAt": "2026-12-11T07:01:57+08:00",
+  "updatedAt": "2026-12-11T07:01:57+08:00",
+  "stories": [
+    {
+      "id": "yunlin-recount-448",
+      "category": "election",
+      "region": "雲林縣",
+      "shortTitle": "雲林縣長：尚餘190所待驗",
+      "title": "雲林縣長驗票完成448所，累計清點249,006張選票",
+      "eventOn": "2026-12-10",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "雲林地院10日完成130個投開票所的重新計票。張嘉郡聲請重計的範圍涵蓋全縣638所，四天已驗完其中448所，剩餘190所排定11日起續驗。"
+      ],
+      "qualification": "70.22%是已驗投開票所的比例。兩位候選人重計後的票差仍待法院審定。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "TVBS新聞網",
+          "title": "雲林縣長驗票Day4！進度破7成「清點24萬票」　明續拚190所",
+          "url": "https://news.tvbs.com.tw/politics/4063652",
+          "publishedOn": "2026-12-10",
+          "reviewedAt": "2026-12-11T07:01:57+08:00"
+        }
+      ]
+    },
+    {
+      "id": "hualien-recount-62-boxes",
+      "category": "election",
+      "region": "花蓮縣",
+      "shortTitle": "花蓮縣長：尚餘62箱待驗",
+      "title": "花蓮縣長驗票再清點64箱，吉安鄉已驗完",
+      "eventOn": "2026-12-10",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "花蓮地院表示，10日驗完吉安鄉剩餘票箱，也清點了壽豐鄉部分投開票所。張峻委任律師丘信德說，全縣344箱尚餘62箱，包括光復鄉及壽豐鄉部分票箱。"
+      ],
+      "qualification": "法院當時預估最快11日完成清點，若來不及則延至14日。游淑貞與張峻重計後的票差仍待確認。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "最快明天完成！花蓮縣長選舉驗票超過8成 剩62個票箱尚未清點",
+          "url": "https://udn.com/news/story/6656/9932924",
+          "publishedOn": "2026-12-10",
+          "reviewedAt": "2026-12-11T07:01:57+08:00"
+        }
+      ]
+    },
+    {
+      "id": "kaohsiung-speaker-coordination",
+      "category": "election",
+      "region": "高雄市",
+      "shortTitle": "高雄市議會：民進黨協調正副議長人選",
+      "title": "高雄市議會正副議長選舉，民進黨把16日列為黨內協調期限",
+      "eventOn": "2026-12-10",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "現任議長康裕成爭取連任，李雨庭與江瑞鴻也搭檔爭取正副議長。民進黨選舉監督小組成員許智傑10日表示，黨內尚未達成共識，將先協調到12月16日。若仍無結果，力求在23日前完成黨內投票。"
+      ],
+      "qualification": "民進黨在新一屆議會65席中取得33席。黨內程序決定推舉人選，正副議長由新任議員於12月25日投票選出。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "綠營高雄市正副議長人選呈現膠著 原民議員高忠德成關鍵票數",
+          "url": "https://udn.com/news/story/125082/9932463",
+          "publishedOn": "2026-12-10",
+          "reviewedAt": "2026-12-11T07:01:57+08:00"
+        }
+      ]
+    }
+  ]
+}
