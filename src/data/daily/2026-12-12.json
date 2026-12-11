@@ -1,0 +1,85 @@
+{
+  "number": 29,
+  "date": "2026-12-12",
+  "label": "早報",
+  "cutoffAt": "2026-12-12T06:58:07+08:00",
+  "publishedAt": "2026-12-12T06:58:07+08:00",
+  "updatedAt": "2026-12-12T06:58:07+08:00",
+  "stories": [
+    {
+      "id": "yunlin-recount-74-remaining",
+      "category": "election",
+      "region": "雲林縣",
+      "shortTitle": "雲林縣長：剩74個票匭待驗",
+      "title": "雲林縣長驗票剩74個票匭，最後一袋用餘票已尋獲",
+      "eventOn": "2026-12-11",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "截至11日，638個票匭中已有564個完成清點。先前找不到的最後一袋用餘票，在同一投開票所的有效票袋裡找到，封口完整。"
+      ],
+      "qualification": "張嘉郡與劉建國兩方陣營預估12日可完成清點。原開票結果相差173票，重計後的票差仍待確認。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "中央社（聯合新聞網刊載）",
+          "title": "遺失用餘票已尋獲…雲林縣長驗票剩74個票匭待驗 預計12日完成",
+          "url": "https://udn.com/vote2026/story/125082/9934984",
+          "publishedOn": "2026-12-11",
+          "reviewedAt": "2026-12-12T06:58:07+08:00"
+        }
+      ]
+    },
+    {
+      "id": "hualien-recount-panel-review",
+      "category": "election",
+      "region": "花蓮縣",
+      "shortTitle": "花蓮縣長：法院說明票數公布時程",
+      "title": "花蓮地院將由合議庭核對重計票數，最快14日公布",
+      "eventOn": "2026-12-11",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "花蓮縣長選舉344箱選票驗畢後，花蓮地院11日晚間說明，須由合議庭確認數據才會公布票數，最快是14日。"
+      ],
+      "qualification": "原開票結果游淑貞領先張峻357票。雙方對驗票的說法仍屬陣營估算，確切票差以法院公布為準。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "花蓮縣長選舉驗票完成！地院將開合議庭確認票數 最快下周一公布",
+          "url": "https://udn.com/news/story/125082/9935024",
+          "publishedOn": "2026-12-11",
+          "reviewedAt": "2026-12-12T06:58:07+08:00"
+        }
+      ]
+    },
+    {
+      "id": "taipei-speaker-tai-steps-aside",
+      "category": "election",
+      "region": "臺北市",
+      "shortTitle": "臺北市議會：戴錫欽不爭取議長連任",
+      "title": "戴錫欽宣布不爭取連任臺北市議長",
+      "eventOn": "2026-12-11",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "臺北市議長戴錫欽11日在臉書表示，他徵詢多數新一屆國民黨籍市議員當選人後，決定不參加本屆議長連任選舉。"
+      ],
+      "qualification": "這項決定針對新一屆議長選舉。戴錫欽在這次聲明中沒有指定接棒人選。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "自由時報",
+          "title": "國民黨台北市議長戴錫欽宣布不競選連任 喊「這4個字」",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5670340",
+          "publishedOn": "2026-12-11",
+          "reviewedAt": "2026-12-12T06:58:07+08:00"
+        }
+      ]
+    }
+  ]
+}
