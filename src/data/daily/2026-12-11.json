@@ -2,9 +2,9 @@
   "number": 28,
   "date": "2026-12-11",
   "label": "早報",
-  "cutoffAt": "2026-12-11T07:01:57+08:00",
+  "cutoffAt": "2026-12-11T12:04:05+08:00",
   "publishedAt": "2026-12-11T07:01:57+08:00",
-  "updatedAt": "2026-12-11T07:01:57+08:00",
+  "updatedAt": "2026-12-11T12:04:05+08:00",
   "stories": [
     {
       "id": "yunlin-recount-448",
@@ -78,6 +78,56 @@
           "url": "https://udn.com/news/story/125082/9932463",
           "publishedOn": "2026-12-10",
           "reviewedAt": "2026-12-11T07:01:57+08:00"
+        }
+      ]
+    },
+    {
+      "id": "taichung-speaker-wu-vote",
+      "category": "election",
+      "region": "臺中市",
+      "shortTitle": "臺中議會：吳佩芸尚在考慮投票意向",
+      "title": "臺中正副議長選舉，吳佩芸表示可能參考民眾黨團意向",
+      "eventOn": null,
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "新一屆臺中市議會共65席，民進黨29席、國民黨28席、民眾黨3席，另有5席無黨籍。無黨籍南屯區議員吳佩芸受訪時說，支持者建議第三勢力合作，她會考慮參考民眾黨團的投票意向。"
+      ],
+      "qualification": "吳佩芸尚未承諾支持特定人選。民眾黨臺中市黨部主委陳清龍表示，仍須與黨中央及議員當選人討論。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "台中正副議長選舉關鍵1票 無黨籍吳佩芸：可能參考民眾黨",
+          "url": "https://udn.com/news/story/125082/9933604",
+          "publishedOn": "2026-12-11",
+          "reviewedAt": "2026-12-11T12:04:05+08:00"
+        }
+      ]
+    },
+    {
+      "id": "tainan-district-three-wang-response",
+      "category": "election",
+      "region": "臺南市",
+      "shortTitle": "臺南立委補選：王義川回應徵召傳聞",
+      "title": "臺南第三選區立委補選，王義川表示尚未接獲徵詢",
+      "eventOn": "2026-12-11",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "陳亭妃當選臺南市長後，她所屬的立委第三選區將辦理補選。民進黨不分區立委王義川11日上午在立法院受訪表示，若黨希望他回臺南參選，他願意做準備。"
+      ],
+      "qualification": "王義川表示，徵召協調小組尚未向他徵詢，他會在接到徵詢後再作考量。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "不分區終究要投入選舉 王義川：若黨要我選台南就做好準備",
+          "url": "https://udn.com/news/story/125082/9933799",
+          "publishedOn": "2026-12-11",
+          "reviewedAt": "2026-12-11T12:04:05+08:00"
         }
       ]
     }
