@@ -2,9 +2,9 @@
   "number": 28,
   "date": "2026-12-11",
   "label": "早報",
-  "cutoffAt": "2026-12-11T12:04:05+08:00",
+  "cutoffAt": "2026-12-11T18:19:12+08:00",
   "publishedAt": "2026-12-11T07:01:57+08:00",
-  "updatedAt": "2026-12-11T12:04:05+08:00",
+  "updatedAt": "2026-12-11T18:19:12+08:00",
   "stories": [
     {
       "id": "yunlin-recount-448",
@@ -35,17 +35,25 @@
       "id": "hualien-recount-62-boxes",
       "category": "election",
       "region": "花蓮縣",
-      "shortTitle": "花蓮縣長：尚餘62箱待驗",
-      "title": "花蓮縣長驗票再清點64箱，吉安鄉已驗完",
-      "eventOn": "2026-12-10",
+      "shortTitle": "花蓮縣長：344箱全數驗完",
+      "title": "花蓮縣長選舉344箱驗完，重計票數待法院公布",
+      "eventOn": "2026-12-11",
       "reminder": false,
       "people": [],
       "positions": [],
       "summary": [
-        "花蓮地院表示，10日驗完吉安鄉剩餘票箱，也清點了壽豐鄉部分投開票所。張峻委任律師丘信德說，全縣344箱尚餘62箱，包括光復鄉及壽豐鄉部分票箱。"
+        "花蓮地院11日傍晚完成全縣13鄉鎮市的驗票作業。張峻委任律師魏辰州表示，依他掌握的情形，張峻與游淑貞的差距縮小近百票。"
       ],
-      "qualification": "法院當時預估最快11日完成清點，若來不及則延至14日。游淑貞與張峻重計後的票差仍待確認。",
+      "qualification": "原開票結果兩人相差357票，重計後的確切票差仍待法院公布。魏辰州說張峻已委託他提出選舉無效之訴，報導時尚未確認遞狀。",
       "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "花蓮縣長驗票完成！律師稱「張峻追回近百票」 選務缺失多將提選舉無效",
+          "url": "https://udn.com/news/story/125082/9934910",
+          "publishedOn": "2026-12-11",
+          "reviewedAt": "2026-12-11T18:19:12+08:00"
+        },
         {
           "kind": "news",
           "publisher": "聯合報",
@@ -128,6 +136,31 @@
           "url": "https://udn.com/news/story/125082/9933799",
           "publishedOn": "2026-12-11",
           "reviewedAt": "2026-12-11T12:04:05+08:00"
+        }
+      ]
+    },
+    {
+      "id": "new-taipei-speaker-registration-close",
+      "category": "election",
+      "region": "新北市",
+      "shortTitle": "新北議會：民進黨議長提名登記截止",
+      "title": "新北市議會民進黨團議長提名登記截止，張維倩、張錦豪、李余典登記",
+      "eventOn": "2026-12-11",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "新北市議會民進黨團11日晚間6時截止受理登記。李余典在截止前加入，與先前登記的張維倩、張錦豪爭取議長提名；副議長則無人登記。"
+      ],
+      "qualification": "這是民進黨團內部提名程序。登記截止時，黨團尚未選出議長提名人。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "自由時報",
+          "title": "李余典壓線登記！新北議會綠營3人爭選議長 副議長綠白合、綠無合受矚",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5670287",
+          "publishedOn": "2026-12-11",
+          "reviewedAt": "2026-12-11T18:19:12+08:00"
         }
       ]
     }
