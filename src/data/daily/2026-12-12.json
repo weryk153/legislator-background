@@ -2,26 +2,33 @@
   "number": 29,
   "date": "2026-12-12",
   "label": "早報",
-  "cutoffAt": "2026-12-12T12:02:10+08:00",
+  "cutoffAt": "2026-12-12T18:13:19+08:00",
   "publishedAt": "2026-12-12T06:58:07+08:00",
-  "updatedAt": "2026-12-12T12:02:10+08:00",
+  "updatedAt": "2026-12-12T18:13:19+08:00",
   "stories": [
     {
       "id": "yunlin-recount-74-remaining",
       "category": "election",
       "region": "雲林縣",
-      "shortTitle": "雲林縣長：最快14日函送驗票結果",
-      "title": "雲林地院說明驗票後續：核對每日紀錄，最快14日函送中選會",
+      "shortTitle": "雲林縣長：驗票完成，張嘉郡接受結果",
+      "title": "雲林縣長驗票完成，張嘉郡表示不提選舉無效之訴",
       "eventOn": "2026-12-12",
       "reminder": false,
       "people": [],
       "positions": [],
       "summary": [
-        "截至11日晚間，638個票匭已清點564個；最後一袋先前未尋獲的用餘票也已找到。",
-        "據12日上午報導，雲林地院表示，清點結束後，法官還要逐日核對驗票紀錄。合議庭最快14日將結果函送中選會，再由中選會公布票數。"
+        "雲林地院12日下午完成最後74個票匭的清點。聲請驗票的張嘉郡表示，她接受敗選結果，也決定不提起選舉無效訴訟。"
       ],
-      "qualification": "法院說明的是預計函送日期，中選會公告票數的時間尚未確定。原開票結果劉建國領先張嘉郡173票。",
+      "qualification": "原開票結果劉建國領先173票。法院仍須核對六天的驗票紀錄，最快14日函送中選會，重計後的確切票差以中選會公告為準。",
       "sources": [
+        {
+          "kind": "news",
+          "publisher": "中央社",
+          "title": "雲林縣長選舉驗票完成　張嘉郡不提選舉無效訴訟",
+          "url": "https://www.cna.com.tw/news/aloc/202612120118.aspx",
+          "publishedOn": "2026-12-12",
+          "reviewedAt": "2026-12-12T18:13:19+08:00"
+        },
         {
           "kind": "news",
           "publisher": "自由時報",
@@ -94,16 +101,17 @@
       "id": "taipei-new-taipei-speaker-local-talks",
       "category": "election",
       "region": "臺北市、新北市",
-      "shortTitle": "雙北議長選舉：民眾黨說明接觸對象",
-      "title": "雙北正副議長選舉，黃國昌證實民眾黨已與地方人士交換意見",
+      "shortTitle": "雙北議長選舉：北市黨團說明協商進度",
+      "title": "雙北議長選舉，民眾黨證實地方接觸；北市民進黨團爭取跨黨支持",
       "eventOn": "2026-12-12",
       "reminder": false,
       "people": [],
       "positions": [],
       "summary": [
-        "民眾黨主席黃國昌12日在新竹市受訪時表示，黨方已就臺北、新北兩市的議長選舉，與有意參選議長者、蔣萬安及李四川溝通。他說，雙方黨中央選後尚未就正副議長選舉展開協商。"
+        "民眾黨主席黃國昌12日在新竹市受訪時表示，黨方已就臺北、新北兩市的議長選舉，與有意參選議長者、蔣萬安及李四川溝通。他說，雙方黨中央選後尚未就正副議長選舉展開協商。",
+        "臺北市議會民進黨團幹事長林亮君12日下午表示，黨團推劉耀仁、洪健益爭取正副議長，也在爭取無黨籍、社民黨及民眾黨議員支持。"
       ],
-      "qualification": "黃國昌說明了地方接觸情形，這次談話未宣布民眾黨將支持哪一組人選。",
+      "qualification": "林亮君表示合作方式仍在討論。民眾黨尚未在上述談話中宣布支持人選。",
       "sources": [
         {
           "kind": "news",
@@ -112,6 +120,39 @@
           "url": "https://news.ltn.com.tw/news/politics/breakingnews/5670622",
           "publishedOn": "2026-12-12",
           "reviewedAt": "2026-12-12T12:02:10+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "自由時報",
+          "title": "北市議長爭霸》林亮君曝綠營共識：尋求在野最大力量、保留合作彈性",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5670971",
+          "publishedOn": "2026-12-12",
+          "reviewedAt": "2026-12-12T18:13:19+08:00"
+        }
+      ]
+    },
+    {
+      "id": "tainan-donghe-village-recount",
+      "category": "election",
+      "region": "臺南市",
+      "shortTitle": "臺南東和里：重計後仍差1票",
+      "title": "臺南南化東和里長驗票結果維持，鄂文斌以1票當選",
+      "eventOn": null,
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "臺南市南化區東和里長選舉中，現任里長林志明以1票落敗，聲請重新計票。12日公布的報導顯示，重計後鄂文斌仍獲200票、林志明199票，與原開票結果相同。"
+      ],
+      "qualification": "報導確認重計結果，未載法院完成清點的日期。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "自由時報",
+          "title": "台南里長差1票5連霸失利 驗票結果出爐",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5670802",
+          "publishedOn": "2026-12-12",
+          "reviewedAt": "2026-12-12T18:13:19+08:00"
         }
       ]
     }
