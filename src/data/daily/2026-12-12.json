@@ -2,25 +2,34 @@
   "number": 29,
   "date": "2026-12-12",
   "label": "早報",
-  "cutoffAt": "2026-12-12T06:58:07+08:00",
+  "cutoffAt": "2026-12-12T12:02:10+08:00",
   "publishedAt": "2026-12-12T06:58:07+08:00",
-  "updatedAt": "2026-12-12T06:58:07+08:00",
+  "updatedAt": "2026-12-12T12:02:10+08:00",
   "stories": [
     {
       "id": "yunlin-recount-74-remaining",
       "category": "election",
       "region": "雲林縣",
-      "shortTitle": "雲林縣長：剩74個票匭待驗",
-      "title": "雲林縣長驗票剩74個票匭，最後一袋用餘票已尋獲",
-      "eventOn": "2026-12-11",
+      "shortTitle": "雲林縣長：最快14日函送驗票結果",
+      "title": "雲林地院說明驗票後續：核對每日紀錄，最快14日函送中選會",
+      "eventOn": "2026-12-12",
       "reminder": false,
       "people": [],
       "positions": [],
       "summary": [
-        "截至11日，638個票匭中已有564個完成清點。先前找不到的最後一袋用餘票，在同一投開票所的有效票袋裡找到，封口完整。"
+        "截至11日晚間，638個票匭已清點564個；最後一袋先前未尋獲的用餘票也已找到。",
+        "據12日上午報導，雲林地院表示，清點結束後，法官還要逐日核對驗票紀錄。合議庭最快14日將結果函送中選會，再由中選會公布票數。"
       ],
-      "qualification": "張嘉郡與劉建國兩方陣營預估12日可完成清點。原開票結果相差173票，重計後的票差仍待確認。",
+      "qualification": "法院說明的是預計函送日期，中選會公告票數的時間尚未確定。原開票結果劉建國領先張嘉郡173票。",
       "sources": [
+        {
+          "kind": "news",
+          "publisher": "自由時報",
+          "title": "雲林縣長驗票Day6》今將落幕！173票差距能否翻盤 藍綠屏息以待",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5670545",
+          "publishedOn": "2026-12-12",
+          "reviewedAt": "2026-12-12T12:02:10+08:00"
+        },
         {
           "kind": "news",
           "publisher": "中央社（聯合新聞網刊載）",
@@ -78,6 +87,31 @@
           "url": "https://news.ltn.com.tw/news/politics/breakingnews/5670340",
           "publishedOn": "2026-12-11",
           "reviewedAt": "2026-12-12T06:58:07+08:00"
+        }
+      ]
+    },
+    {
+      "id": "taipei-new-taipei-speaker-local-talks",
+      "category": "election",
+      "region": "臺北市、新北市",
+      "shortTitle": "雙北議長選舉：民眾黨說明接觸對象",
+      "title": "雙北正副議長選舉，黃國昌證實民眾黨已與地方人士交換意見",
+      "eventOn": "2026-12-12",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "民眾黨主席黃國昌12日在新竹市受訪時表示，黨方已就臺北、新北兩市的議長選舉，與有意參選議長者、蔣萬安及李四川溝通。他說，雙方黨中央選後尚未就正副議長選舉展開協商。"
+      ],
+      "qualification": "黃國昌說明了地方接觸情形，這次談話未宣布民眾黨將支持哪一組人選。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "自由時報",
+          "title": "立委補選、議長選舉未與國民黨溝通 黃國昌：藍白窗口歇業",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5670622",
+          "publishedOn": "2026-12-12",
+          "reviewedAt": "2026-12-12T12:02:10+08:00"
         }
       ]
     }
