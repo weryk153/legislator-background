@@ -1,0 +1,43 @@
+{
+  "number": 30,
+  "date": "2026-12-13",
+  "label": "早報",
+  "cutoffAt": "2026-12-13T07:04:25+08:00",
+  "publishedAt": "2026-12-13T07:04:25+08:00",
+  "updatedAt": "2026-12-13T07:04:25+08:00",
+  "stories": [
+    {
+      "id": "taichung-speaker-dec16-caucus",
+      "category": "election",
+      "region": "臺中市",
+      "shortTitle": "臺中市議會：民進黨團16日討論正副議長人選",
+      "title": "臺中市議會正副議長選舉，民進黨團排定16日開會推舉人選",
+      "eventOn": "2026-12-16",
+      "reminder": true,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "臺中市議會民進黨團預定12月16日選出新任黨團總召，並討論正副議長人選。有黨團成員表示，可考慮保留副議長提名，爭取民眾黨或無黨籍議員支持。國民黨團已推舉現任議長張清照、副議長顏莉敏爭取連任。"
+      ],
+      "qualification": "16日是民進黨團內部會議。副議長是否保留提名仍待討論，新一屆議員將於12月25日投票選出正副議長。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "自由時報",
+          "title": "中市民進黨黨團16日召開黨團會議 為搶正副議長任何機會都不放棄",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5671238",
+          "publishedOn": "2026-12-13",
+          "reviewedAt": "2026-12-13T07:04:25+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "自由時報",
+          "title": "台中議長之爭藍白合卡關 李中問民眾黨：要當在野黨還是執政黨？",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5671232",
+          "publishedOn": "2026-12-13",
+          "reviewedAt": "2026-12-13T07:04:25+08:00"
+        }
+      ]
+    }
+  ]
+}
