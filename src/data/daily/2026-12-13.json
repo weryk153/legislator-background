@@ -2,9 +2,9 @@
   "number": 30,
   "date": "2026-12-13",
   "label": "早報",
-  "cutoffAt": "2026-12-13T07:04:25+08:00",
+  "cutoffAt": "2026-12-13T12:03:31+08:00",
   "publishedAt": "2026-12-13T07:04:25+08:00",
-  "updatedAt": "2026-12-13T07:04:25+08:00",
+  "updatedAt": "2026-12-13T12:03:31+08:00",
   "stories": [
     {
       "id": "taichung-speaker-dec16-caucus",
@@ -36,6 +36,31 @@
           "url": "https://news.ltn.com.tw/news/politics/breakingnews/5671232",
           "publishedOn": "2026-12-13",
           "reviewedAt": "2026-12-13T07:04:25+08:00"
+        }
+      ]
+    },
+    {
+      "id": "taichung-speaker-chen-confirms-talks",
+      "category": "election",
+      "region": "臺中市",
+      "shortTitle": "臺中議長選舉：陳清龍證實已與藍綠人士會談",
+      "title": "臺中議長選舉，民眾黨市黨部主委證實已分別接觸張清堂、何文海",
+      "eventOn": "2026-12-13",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "民眾黨臺中市黨部主委陳清龍13日表示，他已分別與國民黨籍前議長張清堂、有意參選議長的民進黨市議員何文海討論選情。新議會65席中，民進黨占29席、國民黨28席、無黨籍5席、民眾黨3席，藍綠各自都未過半。"
+      ],
+      "qualification": "陳清龍表示，民眾黨仍考慮自行推舉正副議長人選，或推副議長人選與其他黨合作。此次會談尚未敲定支持對象。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "自由時報",
+          "title": "中市正副議長選舉局勢混沌 白營：團進團出與藍綠採等距",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5671387",
+          "publishedOn": "2026-12-13",
+          "reviewedAt": "2026-12-13T12:03:31+08:00"
         }
       ]
     }
