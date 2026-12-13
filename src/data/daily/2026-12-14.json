@@ -1,0 +1,35 @@
+{
+  "number": 31,
+  "date": "2026-12-14",
+  "label": "早報",
+  "cutoffAt": "2026-12-14T07:01:27+08:00",
+  "publishedAt": "2026-12-14T07:01:27+08:00",
+  "updatedAt": "2026-12-14T07:01:27+08:00",
+  "stories": [
+    {
+      "id": "nantou-council-chen-tsai-ticket",
+      "category": "election",
+      "region": "南投縣",
+      "shortTitle": "南投縣議會：民進黨推陳玉鈴、蔡銘軒",
+      "title": "南投縣議會民進黨團推陳玉鈴選議長、蔡銘軒選副議長",
+      "eventOn": null,
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "民進黨在新一屆南投縣議會取得37席中的8席。黨團總召陳玉鈴表示，黨團決定自行推出人選，經內部投票，由她角逐議長、蔡銘軒角逐副議長。"
+      ],
+      "qualification": "本次投票決定黨團推舉的人選。正副議長仍由新一屆縣議員選出。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "自由時報",
+          "title": "南投議長選戰白熱化 民進黨自推正副議長人選",
+          "url": "https://news.ltn.com.tw/news/Nantou/breakingnews/5671715",
+          "publishedOn": "2026-12-13",
+          "reviewedAt": "2026-12-14T07:01:27+08:00"
+        }
+      ]
+    }
+  ]
+}
