@@ -2,9 +2,9 @@
   "number": 30,
   "date": "2026-12-13",
   "label": "早報",
-  "cutoffAt": "2026-12-13T12:03:31+08:00",
+  "cutoffAt": "2026-12-13T18:22:50+08:00",
   "publishedAt": "2026-12-13T07:04:25+08:00",
-  "updatedAt": "2026-12-13T12:03:31+08:00",
+  "updatedAt": "2026-12-13T18:22:50+08:00",
   "stories": [
     {
       "id": "taichung-speaker-dec16-caucus",
@@ -61,6 +61,31 @@
           "url": "https://news.ltn.com.tw/news/politics/breakingnews/5671387",
           "publishedOn": "2026-12-13",
           "reviewedAt": "2026-12-13T12:03:31+08:00"
+        }
+      ]
+    },
+    {
+      "id": "taichung-by-election-chiang-consultation",
+      "category": "election",
+      "region": "臺中市",
+      "shortTitle": "臺中立委補選：江和樹接受徵詢，提議以民調整合",
+      "title": "大里、太平立委補選，江和樹向民眾黨表達參選意願",
+      "eventOn": "2026-12-13",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "何欣純當選臺中市長後，原屬大里、太平的立委席位將辦補選。民眾黨秘書長周榆修13日在烏日徵詢市議員江和樹。江和樹表示願意參選，並主張民眾黨與國民黨以民調決定共同人選。"
+      ],
+      "qualification": "江和樹表示，如果民調落後，他願意支持國民黨人選。這是他提出的合作條件，兩黨尚未宣布共同人選。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "獨／周榆修南下台中徵詢 江和樹願戰立委補選：盼藍白整合比民調",
+          "url": "https://udn.com/news/story/125082/9937539",
+          "publishedOn": "2026-12-13",
+          "reviewedAt": "2026-12-13T18:22:50+08:00"
         }
       ]
     }
