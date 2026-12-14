@@ -2,9 +2,9 @@
   "number": 31,
   "date": "2026-12-14",
   "label": "早報",
-  "cutoffAt": "2026-12-14T12:04:56+08:00",
+  "cutoffAt": "2026-12-14T18:05:21+08:00",
   "publishedAt": "2026-12-14T07:01:27+08:00",
-  "updatedAt": "2026-12-14T12:04:56+08:00",
+  "updatedAt": "2026-12-14T18:05:21+08:00",
   "stories": [
     {
       "id": "nantou-council-chen-tsai-ticket",
@@ -78,6 +78,56 @@
           "url": "https://news.ltn.com.tw/news/politics/breakingnews/5672139",
           "publishedOn": "2026-12-14",
           "reviewedAt": "2026-12-14T12:04:56+08:00"
+        }
+      ]
+    },
+    {
+      "id": "hualien-court-recount-238",
+      "category": "election",
+      "region": "花蓮縣",
+      "shortTitle": "花蓮縣長驗票：游淑貞領先238票",
+      "title": "花蓮縣長重新計票結果公布，游淑貞與張峻的票差從357票縮至238票",
+      "eventOn": "2026-12-14",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "花蓮地院14日公布全縣344個投開票所的重新計票結果。游淑貞得62,786票，張峻得62,548票，兩人分別比原開票結果少227票及108票，得票排名維持原序。"
+      ],
+      "qualification": "地院表示將發文通知主管選舉委員會。後續重行審定與公告由選委會辦理。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "自由時報",
+          "title": "花蓮縣長驗票結果公告 張峻、游淑貞差距357票縮至238票",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5672551",
+          "publishedOn": "2026-12-14",
+          "reviewedAt": "2026-12-14T18:05:21+08:00"
+        }
+      ]
+    },
+    {
+      "id": "new-taipei-kmt-speaker-caucus-vote",
+      "category": "election",
+      "region": "新北市",
+      "shortTitle": "新北市議會：國民黨推蔣根煌、陳鴻源爭取連任",
+      "title": "新北國民黨團投票，推蔣根煌、陳鴻源爭取正副議長連任",
+      "eventOn": "2026-12-14",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "新北市議會國民黨團14日舉行黨內投票。議長人選由現任議長蔣根煌勝出，副議長人選由現任副議長陳鴻源勝出。"
+      ],
+      "qualification": "國民黨新北市黨部主委黃志雄表示，將拜會民眾黨及無黨籍議員爭取支持，對後續合作方式保持開放。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "新北藍營正副議長人選出爐 現任議長蔣根煌、副議長陳鴻源爭取連任",
+          "url": "https://udn.com/news/story/125082/9938813",
+          "publishedOn": "2026-12-14",
+          "reviewedAt": "2026-12-14T18:05:21+08:00"
         }
       ]
     }
