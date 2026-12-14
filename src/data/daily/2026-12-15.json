@@ -1,0 +1,36 @@
+{
+  "number": 32,
+  "date": "2026-12-15",
+  "label": "早報",
+  "cutoffAt": "2026-12-15T07:04:51+08:00",
+  "publishedAt": "2026-12-15T07:04:51+08:00",
+  "updatedAt": "2026-12-15T07:04:51+08:00",
+  "stories": [
+    {
+      "id": "tainan-council-kmt-dec23-meeting",
+      "category": "election",
+      "region": "臺南市",
+      "shortTitle": "臺南市議會：國民黨團23日討論是否推人選",
+      "title": "臺南市議會正副議長選舉，國民黨團擬23日開會決定是否推派人選",
+      "eventOn": "2026-12-23",
+      "reminder": true,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "據聯合報報導，臺南市議會國民黨團表示，正副議長選舉將採一致投票，預計12月23日開會決定是否推出人選。",
+        "民進黨團則預計15日先辦內部投票。現任議長邱莉莉與副議長林志展都登記角逐議長，余柷青與陳秋萍爭取副議長提名。"
+      ],
+      "qualification": "兩黨的會議與投票都屬黨內程序，正副議長仍由新一屆市議員選出。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "兩派角力…南市議長之爭 綠15日假投票",
+          "url": "https://udn.com/news/story/7326/9939991",
+          "publishedOn": "2026-12-15",
+          "reviewedAt": "2026-12-15T07:04:51+08:00"
+        }
+      ]
+    }
+  ]
+}
