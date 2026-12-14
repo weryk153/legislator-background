@@ -2,9 +2,9 @@
   "number": 31,
   "date": "2026-12-14",
   "label": "早報",
-  "cutoffAt": "2026-12-14T07:01:27+08:00",
+  "cutoffAt": "2026-12-14T12:04:56+08:00",
   "publishedAt": "2026-12-14T07:01:27+08:00",
-  "updatedAt": "2026-12-14T07:01:27+08:00",
+  "updatedAt": "2026-12-14T12:04:56+08:00",
   "stories": [
     {
       "id": "nantou-council-chen-tsai-ticket",
@@ -28,6 +28,56 @@
           "url": "https://news.ltn.com.tw/news/Nantou/breakingnews/5671715",
           "publishedOn": "2026-12-13",
           "reviewedAt": "2026-12-14T07:01:27+08:00"
+        }
+      ]
+    },
+    {
+      "id": "yilan-speaker-cross-party-support",
+      "category": "election",
+      "region": "宜蘭縣",
+      "shortTitle": "宜蘭縣議會：張勝德、張明華尋求跨黨支持",
+      "title": "宜蘭正副議長選舉，民進黨與張勝德協商互相支持",
+      "eventOn": null,
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "據自由時報14日報導，民進黨與國民黨籍現任議長張勝德談妥合作，由民進黨支持張勝德連任議長，張勝德則支持民進黨籍議員張明華競選副議長。"
+      ],
+      "qualification": "新一屆宜蘭縣議會共34席，民進黨14席、國民黨12席，兩黨各自均未過半。報導未載達成共識的確切日期，正副議長人選仍待議員投票。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "自由時報",
+          "title": "宜蘭下屆正副議長「藍綠配」成形 議長張勝德、副議長張明華",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5672015",
+          "publishedOn": "2026-12-14",
+          "reviewedAt": "2026-12-14T12:04:56+08:00"
+        }
+      ]
+    },
+    {
+      "id": "kaohsiung-caucus-dec23-notice",
+      "category": "election",
+      "region": "高雄市",
+      "shortTitle": "高雄市議會：民進黨已通知23日晚開會",
+      "title": "高雄民進黨通知議員23日晚開會，協調正副議長人選",
+      "eventOn": "2026-12-14",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "民進黨高雄市黨部證實，已通知下屆黨籍議員12月23日晚開會。部分議員出國或已有行程，原先在16日前敲定人選的時程可能延後。"
+      ],
+      "qualification": "督導小組成員許智傑14日表示，16日前仍會再聯繫。若無法提早討論，23日將先協商，只有未達共識才進行黨內投票。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "自由時報",
+          "title": "新科議員暫難齊聚 民進黨高雄市正、副議長人選預定12/23晚決定",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5672139",
+          "publishedOn": "2026-12-14",
+          "reviewedAt": "2026-12-14T12:04:56+08:00"
         }
       ]
     }
