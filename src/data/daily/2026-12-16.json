@@ -1,0 +1,44 @@
+{
+  "number": 33,
+  "date": "2026-12-16",
+  "label": "早報",
+  "cutoffAt": "2026-12-16T06:57:41+08:00",
+  "publishedAt": "2026-12-16T06:57:41+08:00",
+  "updatedAt": "2026-12-16T06:57:41+08:00",
+  "stories": [
+    {
+      "id": "keelung-renai-heming-reelection",
+      "category": "election",
+      "region": "基隆市",
+      "shortTitle": "基隆和明里將重選里長",
+      "title": "基隆市仁愛區和明里里長當選人病逝，市選委會說明重選期限",
+      "eventOn": "2026-12-15",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "和明里里長陳建平連任後，在新任期就職前病逝。基隆市選委會15日表示，收到仁愛區公所或市政府的正式通知後，將辦理里長重行選舉。",
+        "依《公職人員選舉罷免法》第71條，投票須在當選人死亡之日起3個月內完成。選委會收到公文的日期不影響期限起算。"
+      ],
+      "qualification": "12月15日是市選委會說明的日期。和明里的投票日期及投票所仍待公告。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "動完手術仍為里民奔波…基隆四連霸里長就職前病逝 親友不捨",
+          "url": "https://udn.com/news/story/7328/9942057",
+          "publishedOn": "2026-12-15",
+          "reviewedAt": "2026-12-16T06:57:41+08:00"
+        },
+        {
+          "kind": "official",
+          "publisher": "中央選舉委員會",
+          "title": "公職人員選舉罷免法第71條",
+          "url": "https://law.cec.gov.tw/LawContent.aspx?KeyWord=%E9%81%B8%E8%88%89%E7%BD%B7%E5%85%8D%E6%B3%95&id=GL000292",
+          "publishedOn": null,
+          "reviewedAt": "2026-12-16T06:57:41+08:00"
+        }
+      ]
+    }
+  ]
+}
