@@ -2,25 +2,26 @@
   "number": 33,
   "date": "2026-12-16",
   "label": "早報",
-  "cutoffAt": "2026-12-16T12:02:36+08:00",
+  "cutoffAt": "2026-12-16T18:00:45+08:00",
   "publishedAt": "2026-12-16T06:57:41+08:00",
-  "updatedAt": "2026-12-16T12:02:36+08:00",
+  "updatedAt": "2026-12-16T18:00:45+08:00",
   "stories": [
     {
       "id": "yunlin-douliu-mayor-recount-start",
       "category": "election",
       "region": "雲林縣",
-      "shortTitle": "斗六市長選舉開始驗票",
-      "title": "斗六市長選舉原開票相差27票，雲林地院啟動全市重新計票",
+      "shortTitle": "斗六市長驗票後黃尤美仍領先",
+      "title": "斗六市長驗票後差距縮至個位數，黃尤美仍領先、尹令瑛承認敗選",
       "eventOn": "2026-12-16",
       "reminder": false,
       "people": [],
       "positions": [],
       "summary": [
+        "斗六市長選舉16日下午完成現場驗票。黃尤美的律師連郁婷表示，兩人得票排名未變。尹令瑛的律師江銘栗說，票差已縮至個位數。尹令瑛隨後發文表示尊重驗票結果。",
         "雲林地院16日上午在斗六市公所展開驗票，由60人分成14組，逐一檢視全市84個投開票所的選票。",
         "原開票結果由國民黨黃尤美領先民進黨尹令瑛27票。尹令瑛表示，她認為投開票所與中選會的紀錄有差異，因此於11月29日聲請重新計票。黃尤美也表示，希望透過司法程序釐清結果。"
       ],
-      "qualification": "27票是驗票前的差距。雲林地院表示，重新計票結果將通知雲林縣選委會公告。",
+      "qualification": "《太報》報導驗票後相差8票。確切票數仍以雲林縣選委會公告為準。",
       "sources": [
         {
           "kind": "news",
@@ -37,6 +38,80 @@
           "url": "https://udn.com/news/story/6656/9942812",
           "publishedOn": "2026-12-16",
           "reviewedAt": "2026-12-16T12:02:36+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "雲林斗六市長選舉驗票結果出爐 藍綠從27票差距拉近只剩個位數",
+          "url": "https://udn.com/news/story/125082/9944059",
+          "publishedOn": "2026-12-16",
+          "reviewedAt": "2026-12-16T18:00:45+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "太報",
+          "title": "原差27票縮到8票！雲林斗六市長驗票未翻盤　尹令瑛承認敗選",
+          "url": "https://www.taisounds.com/news/content/71/315608",
+          "publishedOn": "2026-12-16",
+          "reviewedAt": "2026-12-16T18:00:45+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "eventOn": "2026-12-16",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "id": "kinmen-kmt-yang-by-election",
+      "region": "金門縣",
+      "shortTitle": "金門立委補選：國民黨徵召楊鎮浯",
+      "title": "國民黨中常會通過徵召楊鎮浯參加金門縣立委補選",
+      "summary": [
+        "國民黨主席鄭麗文16日表示，金門縣黨部徵詢參選意願後，只有縣黨部主委楊鎮浯表達有意參選。據聯合報報導，中常會當天完成提名程序。"
+      ],
+      "qualification": "這項決議確定國民黨的提名人選，正式候選人名單仍待選委會公告。",
+      "sources": [
+        {
+          "kind": "campaign",
+          "publisher": "中國國民黨",
+          "title": "鄭麗文主席：徵召楊鎮浯參選金門立委補選　肯定桃園隊勝選不自滿",
+          "url": "https://www.kmt.org.tw/2026/12/blog-post_554.html",
+          "publishedOn": "2026-12-16",
+          "reviewedAt": "2026-12-16T18:00:45+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "藍立委補選總算確定一席 國民黨中常會今通過徵召楊鎮浯再戰金門",
+          "url": "https://udn.com/news/story/6656/9943766",
+          "publishedOn": "2026-12-16",
+          "reviewedAt": "2026-12-16T18:00:45+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "eventOn": "2026-12-16",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "id": "taipei-council-kmt-chen-yeh",
+      "region": "臺北市",
+      "shortTitle": "臺北市議會：國民黨推薦陳炳甫、葉林傳",
+      "title": "國民黨臺北市議長、副議長人選各一人登記，陳炳甫、葉林傳獲推薦",
+      "summary": [
+        "國民黨臺北市黨部16日截止受理登記，只有市議員陳炳甫登記爭取議長、現任副議長葉林傳登記爭取連任。市黨部表示，將直接推薦兩人參選，取消原定18日舉行的黨內投票。"
+      ],
+      "qualification": "登記人數僅指國民黨內部登記。臺北市議會將於12月25日選出正副議長。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "北市正副議長選舉…國民黨今確定「陳葉配」 汪志冰羈押增投票變數",
+          "url": "https://udn.com/news/story/6656/9944171",
+          "publishedOn": "2026-12-16",
+          "reviewedAt": "2026-12-16T18:00:45+08:00"
         }
       ]
     },
