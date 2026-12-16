@@ -2,10 +2,44 @@
   "number": 33,
   "date": "2026-12-16",
   "label": "早報",
-  "cutoffAt": "2026-12-16T06:57:41+08:00",
+  "cutoffAt": "2026-12-16T12:02:36+08:00",
   "publishedAt": "2026-12-16T06:57:41+08:00",
-  "updatedAt": "2026-12-16T06:57:41+08:00",
+  "updatedAt": "2026-12-16T12:02:36+08:00",
   "stories": [
+    {
+      "id": "yunlin-douliu-mayor-recount-start",
+      "category": "election",
+      "region": "雲林縣",
+      "shortTitle": "斗六市長選舉開始驗票",
+      "title": "斗六市長選舉原開票相差27票，雲林地院啟動全市重新計票",
+      "eventOn": "2026-12-16",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "summary": [
+        "雲林地院16日上午在斗六市公所展開驗票，由60人分成14組，逐一檢視全市84個投開票所的選票。",
+        "原開票結果由國民黨黃尤美領先民進黨尹令瑛27票。尹令瑛表示，她認為投開票所與中選會的紀錄有差異，因此於11月29日聲請重新計票。黃尤美也表示，希望透過司法程序釐清結果。"
+      ],
+      "qualification": "27票是驗票前的差距。雲林地院表示，重新計票結果將通知雲林縣選委會公告。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "中央社",
+          "title": "雲林斗六市長選舉驗票　藍綠雙方盼公平公正公開",
+          "url": "https://www.cna.com.tw/news/aipl/202612160049.aspx",
+          "publishedOn": "2026-12-16",
+          "reviewedAt": "2026-12-16T12:02:36+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "雲林斗六市長選舉驗票今登場 藍綠27票之差是否翻盤下午揭曉",
+          "url": "https://udn.com/news/story/6656/9942812",
+          "publishedOn": "2026-12-16",
+          "reviewedAt": "2026-12-16T12:02:36+08:00"
+        }
+      ]
+    },
     {
       "id": "keelung-renai-heming-reelection",
       "category": "election",
