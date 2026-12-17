@@ -2,9 +2,9 @@
   "number": 34,
   "date": "2026-12-17",
   "label": "早報",
-  "cutoffAt": "2026-12-17T12:05:39+08:00",
+  "cutoffAt": "2026-12-17T17:58:21+08:00",
   "publishedAt": "2026-12-17T06:56:51+08:00",
-  "updatedAt": "2026-12-17T12:05:39+08:00",
+  "updatedAt": "2026-12-17T17:58:21+08:00",
   "stories": [
     {
       "category": "election",
@@ -80,6 +80,58 @@
           "url": "https://udn.com/news/story/7325/9944810",
           "publishedOn": "2026-12-17",
           "reviewedAt": "2026-12-17T06:56:51+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "eventOn": "2026-12-17",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "id": "new-taipei-dpp-speaker-chang",
+      "region": "新北市",
+      "shortTitle": "新北議長選舉：民進黨推張錦豪",
+      "title": "新北市議長選舉，民進黨推張錦豪、國民黨蔣根煌爭取連任",
+      "summary": [
+        "民進黨原有張錦豪、張維倩及李余典登記角逐新北市議長，17日經協調決定由張錦豪出線。黨團不另推副議長人選，授權張錦豪與其他黨派及無黨籍議員協商。",
+        "新一屆議會68席，民進黨31席、國民黨30席、無黨籍4席、民眾黨3席。國民黨由現任議長蔣根煌與副議長陳鴻源搭檔爭取連任。"
+      ],
+      "qualification": "正副議長預定12月25日由議員選出，民進黨尚未確定跨黨派合作對象。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "新北議長選舉…民進黨今協調由張錦豪征戰 副議長保留跨黨派合作空間",
+          "url": "https://udn.com/news/story/7323/9946350",
+          "publishedOn": "2026-12-17",
+          "reviewedAt": "2026-12-17T17:57:21+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "eventOn": "2026-12-17",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "id": "kaohsiung-jiaxian-shanlin-village-investigations",
+      "region": "高雄市",
+      "shortTitle": "甲仙、杉林里長選舉查賄進度",
+      "title": "橋頭地檢署公布甲仙、杉林里長選舉查賄進度，兩案共6人交保",
+      "summary": [
+        "橋頭地檢署17日表示，甲仙區一名里長候選人涉嫌透過兩名樁腳，以每票4,000元向4名選民買票。檢方12月9日至10日傳訊後，諭知候選人以8萬元、兩名樁腳各以5萬元交保。",
+        "杉林區另有3名樁腳涉嫌以每票2,000至3,000元向9名選民買票。檢方14日搜索6處，訊問後諭知3人分別以10萬、8萬及3萬元交保，其餘到案人員請回。"
+      ],
+      "qualification": "兩案均為檢方公布的偵查進度，交保不代表法院認定有罪。",
+      "sources": [
+        {
+          "kind": "official",
+          "publisher": "臺灣橋頭地方檢察署",
+          "title": "橋頭地檢署選後持續查賄 接連查獲甲仙區及杉林區里長選舉涉嫌現金賄選案",
+          "url": "https://www.qtc.moj.gov.tw/10181/10255/10257/1471515/post",
+          "publishedOn": "2026-12-17",
+          "reviewedAt": "2026-12-17T17:58:01+08:00"
         }
       ]
     }
