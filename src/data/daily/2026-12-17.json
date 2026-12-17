@@ -2,10 +2,61 @@
   "number": 34,
   "date": "2026-12-17",
   "label": "早報",
-  "cutoffAt": "2026-12-17T06:56:51+08:00",
+  "cutoffAt": "2026-12-17T12:05:39+08:00",
   "publishedAt": "2026-12-17T06:56:51+08:00",
-  "updatedAt": "2026-12-17T06:56:51+08:00",
+  "updatedAt": "2026-12-17T12:05:39+08:00",
   "stories": [
+    {
+      "category": "election",
+      "eventOn": "2026-12-17",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "id": "hualien-chang-election-lawsuits",
+      "region": "花蓮縣",
+      "shortTitle": "花蓮縣長選舉：張峻提起兩項訴訟",
+      "title": "花蓮縣長選舉驗票後相差238票，張峻提起選舉無效及當選無效之訴",
+      "summary": [
+        "無黨籍花蓮縣長候選人張峻17日上午在律師陪同下提告。委任律師房彥輝表示，團隊已提起選舉無效及當選無效兩項訴訟，請法院釐清選票封存及領票紀錄等爭議。",
+        "花蓮地院14日公布重新計票結果，國民黨游淑貞得62,786票，張峻得62,548票，票差由357票縮至238票。"
+      ],
+      "qualification": "選務程序有瑕疵是張峻陣營的主張。法院公布的是重新計票結果，兩項訴訟仍待審理。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "差238票落敗！不滿選務違失 張峻提當選無效之訴「給社會交代」",
+          "url": "https://udn.com/news/story/125082/9945410",
+          "publishedOn": "2026-12-17",
+          "reviewedAt": "2026-12-17T12:05:39+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "eventOn": "2026-12-17",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "id": "taipei-speaker-chen-party-outreach",
+      "region": "臺北市",
+      "shortTitle": "臺北市議長選舉：陳炳甫聯繫民眾黨",
+      "title": "陳炳甫爭取臺北市議長，已聯繫民眾黨並請葉林傳接洽新黨",
+      "summary": [
+        "國民黨臺北市議員陳炳甫17日上午受訪表示，16日下午黨內登記截止後，他已請民眾黨安排拜會市議會黨團、黨主席黃國昌及前主席柯文哲，另請搭檔競選副議長的葉林傳聯絡新黨。"
+      ],
+      "qualification": "陳炳甫表示，會面時間尚未敲定。雙方尚未公布合作協議，市議會預定12月25日改選正副議長。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "北市議長選舉藍營陳炳甫尋求在野支持 將拜會民眾黨、新黨主席",
+          "url": "https://udn.com/news/story/125082/9945695",
+          "publishedOn": "2026-12-17",
+          "reviewedAt": "2026-12-17T12:05:39+08:00"
+        }
+      ]
+    },
     {
       "id": "taichung-council-tpp-vote-timing",
       "category": "election",
