@@ -1,0 +1,62 @@
+{
+  "number": 35,
+  "date": "2026-12-18",
+  "label": "早報",
+  "cutoffAt": "2026-12-18T10:07:48+08:00",
+  "publishedAt": "2026-12-18T10:07:48+08:00",
+  "updatedAt": "2026-12-18T10:07:48+08:00",
+  "stories": [
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "id": "taitung-chiayi-council-speaker-lineups",
+      "region": "臺東縣、嘉義市",
+      "eventOn": null,
+      "shortTitle": "臺東與嘉市議會：正副議長人選",
+      "title": "臺東國民黨團推陳宏宗、饒慶鈺，嘉市民進黨團支持兩名無黨籍議員",
+      "summary": [
+        "臺東縣議會30席中，國民黨取得17席，黨團確定由陳宏宗角逐議長、饒慶鈺角逐副議長。民進黨團僅有3席，決議由議員各自投給自己。",
+        "嘉義市議會23席中，無黨籍9席、國民黨8席、民進黨6席。民進黨團決議支持現任議長陳姿妏連任，副議長支持洪斐昭。國民黨團不提名，開放議員自行投票。"
+      ],
+      "qualification": "報導未列各黨團決議日期。這些是投票前的提名與支持決定，正副議長仍須由議員投票選出。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "publishedOn": "2026-12-18",
+          "reviewedAt": "2026-12-18T10:07:29+08:00",
+          "title": "台東議會藍營「陳饒配」新局 嘉市綠黨團支持陳姿妏、洪斐昭",
+          "url": "https://udn.com/news/story/125082/9947272"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "id": "chiayi-election-prosecution-december-tally",
+      "region": "嘉義縣、嘉義市",
+      "eventOn": "2026-12-17",
+      "shortTitle": "嘉義縣市選舉查賄統計",
+      "title": "嘉義縣市選舉案件累計190件，檢方聲押58人、法院准押33人",
+      "summary": [
+        "嘉義地檢署17日在檢警聯席會議檢討地方選舉查賄情形。截至16日，檢方已起訴12人、緩起訴8人。與上屆地方選舉相比，聲請羈押人數從28人增至58人，法院裁准羈押人數從14人增至33人。",
+        "檢察長蔡宗熙表示，選後仍將追查議會正副議長及代表會主席選舉可能涉及的賄選情資。"
+      ],
+      "qualification": "本屆數字是截至12月16日的階段統計。聲押、准押與起訴分屬不同程序，人數不能相加，也不能據此認定有罪。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "publishedOn": "2026-12-18",
+          "reviewedAt": "2026-12-18T10:07:29+08:00",
+          "title": "嘉義選舉查賄聲押58人較上屆人數倍增 選後續查不鬆懈",
+          "url": "https://udn.com/news/story/7321/9947660"
+        }
+      ]
+    }
+  ]
+}
