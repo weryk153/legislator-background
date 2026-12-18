@@ -1,6 +1,6 @@
 {
   "electionYear": 2026,
-  "updatedOn": "2026-12-17",
+  "updatedOn": "2026-12-18",
   "rosterDate": "2026-10-16",
   "candidates": [
     {
@@ -1648,9 +1648,9 @@
       "slug": "mayor-keelung",
       "name": "謝國樑",
       "role": "基隆市長",
-      "reviewedOn": "2026-11-08",
+      "reviewedOn": "2026-12-18",
       "status": "collected",
-      "note": "本輪增補已閱讀來源中的部分政策主張；保留合作、權責與財源條件，並非重新查核全部既有來源或完整政見清單。",
+      "note": "核對公民團體12項訴求的回應分類，未取得逐項書面補充全文。",
       "queries": [
         "\"謝國樑\" 2026 政見 基隆市"
       ],
@@ -1666,6 +1666,14 @@
         {
           "title": "中央社：出席宋瑋莉後援會成立 謝國樑提中和路停車場完工",
           "url": "https://www.cna.com.tw/news/aloc/202611080106.aspx"
+        },
+        {
+          "title": "中華日報：民團12政策訴求 謝國樑積極回應",
+          "url": "https://www.cdns.com.tw/articles/1487363"
+        },
+        {
+          "title": "聯合報：基隆公民團體公布市長候選人政策承諾書回應",
+          "url": "https://udn.com/news/story/7328/9865646"
         }
       ]
     },
