@@ -2,9 +2,9 @@
   "number": 35,
   "date": "2026-12-18",
   "label": "早報",
-  "cutoffAt": "2026-12-18T10:07:48+08:00",
+  "cutoffAt": "2026-12-18T18:02:38+08:00",
   "publishedAt": "2026-12-18T10:07:48+08:00",
-  "updatedAt": "2026-12-18T10:07:48+08:00",
+  "updatedAt": "2026-12-18T18:02:38+08:00",
   "stories": [
     {
       "category": "election",
@@ -55,6 +55,83 @@
           "reviewedAt": "2026-12-18T10:07:29+08:00",
           "title": "嘉義選舉查賄聲押58人較上屆人數倍增 選後續查不鬆懈",
           "url": "https://udn.com/news/story/7321/9947660"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "eventOn": "2026-12-18",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "id": "legislative-by-elections-march-13",
+      "region": "全國",
+      "shortTitle": "8席立委補選：明年3月13日投票",
+      "title": "中選會敲定8席立委補選日期，2027年3月13日上午8時至下午4時投票",
+      "summary": [
+        "8名區域立委當選縣市長，涉及臺中市、臺南市、高雄市、彰化縣、雲林縣、嘉義縣、嘉義市及金門縣的立委補選。中選會18日開會決定，8席同日投票。",
+        "中選會預計12月29日發布選舉公告，12月31日公告候選人登記日期與應備文件，2027年1月4日至8日受理登記。"
+      ],
+      "qualification": "投票日期與時段已經委員會議通過。登記期程仍以中選會後續公告為準。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "8席立委補選日期出爐！明年3月13日投票 預計12月29日發布選舉公告",
+          "url": "https://udn.com/news/story/125082/9948767",
+          "publishedOn": "2026-12-18",
+          "reviewedAt": "2026-12-18T18:01:55+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "eventOn": "2026-12-16",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "id": "pingtung-tianyang-village-recount",
+      "region": "屏東縣",
+      "shortTitle": "田洋村長驗票同票，21日抽籤",
+      "title": "屏東新園鄉田洋村長驗票後兩人各733票，縣選委會訂21日抽籤",
+      "summary": [
+        "田洋村長選舉原由歐麗雪以734票領先蕭依伶的731票。蕭依伶聲請重新計票，屏東地院16日驗票後，歐麗雪減少1票，蕭依伶增加2票，兩人同票。"
+      ],
+      "qualification": "驗票結果為同票，屏東縣選委會排定12月21日抽籤決定當選人。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "屏東新園鄉田洋村長驗票逆轉！差3票變733票平手 21日抽籤定勝負",
+          "url": "https://udn.com/news/story/125082/9948621",
+          "publishedOn": "2026-12-18",
+          "reviewedAt": "2026-12-18T18:01:55+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "eventOn": "2026-12-18",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "id": "miaoli-council-candidate-detention",
+      "region": "苗栗縣",
+      "shortTitle": "苗栗縣議員選舉查賄進度",
+      "title": "苗栗縣議員候選人涉現金買票，地院裁准羈押禁見",
+      "summary": [
+        "苗栗地檢署18日表示，檢警調自11月27日起偵辦現金賄選案，先前已有4人遭羈押禁見。檢方追查後，指一名楊姓縣議員候選人涉嫌投票行賄。",
+        "檢方認為該候選人有逃亡及串證之虞，17日向法院聲請羈押禁見，苗栗地院18日下午開庭後裁准。"
+      ],
+      "qualification": "案件仍在偵查，羈押裁定不代表法院已認定被告有罪。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "苗栗又一名議員候選人涉嫌賄選 檢方聲請羈押禁見獲法院裁准",
+          "url": "https://udn.com/news/story/7321/9949006",
+          "publishedOn": "2026-12-18",
+          "reviewedAt": "2026-12-18T18:01:55+08:00"
         }
       ]
     }
