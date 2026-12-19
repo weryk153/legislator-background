@@ -1388,5 +1388,38 @@
     "sourceUrl": "https://siarc.mohw.gov.tw/service.php",
     "reviewedOn": "2026-12-15",
     "updatedAt": "2026-12-15T17:09:21+08:00"
+  },
+  {
+    "policyId": "2026-lienchiang-gazette-mayor-1",
+    "topic": "四鄉五島社會住宅",
+    "status": "東引40戶進入基本設計審查",
+    "summary": "10月10日馬祖日報報導，縣府已召開東引社宅基本設計審查會議，規劃興建5層、40戶，預計2029年9月竣工。這是選前既有工程，僅涵蓋東引。",
+    "next": "東引何時開工？其餘四島各有多少戶已決標或完工？",
+    "sourceTitle": "馬祖日報｜東引社宅基本設計審查",
+    "sourceUrl": "https://www.matsu-news.gov.tw/news/article/245119",
+    "reviewedOn": "2026-12-19",
+    "updatedAt": "2026-12-19T17:02:58+08:00"
+  },
+  {
+    "policyId": "2026-lienchiang-gazette-mayor-1",
+    "topic": "酒廠擴產與外銷",
+    "status": "南竿二廠已有擴廠財源規劃",
+    "summary": "縣府在第八屆議會第七次定期會報告，南竿二廠擴廠計畫經費約13億6,549萬元，財政部同意補助約5億8,549萬元，仍需自籌7億8,000萬元。這是前一任期的工程與設備預算。",
+    "next": "何時正式投產？實際產量與海外銷售量增加多少？",
+    "sourceTitle": "連江縣議會｜第八屆第七次定期會議事錄，第21頁",
+    "sourceUrl": "https://www.mtcc.gov.tw/upload/f-20261020120001.pdf#page=24",
+    "reviewedOn": "2026-12-19",
+    "updatedAt": "2026-12-19T17:02:58+08:00"
+  },
+  {
+    "policyId": "2026-lienchiang-gazette-mayor-1",
+    "topic": "馬祖高雄週三航班",
+    "status": "華信同意2027年旺季試辦第三班",
+    "summary": "連江縣政府12月15日說明，華信航空同意2027年4月至9月以加班機試辦每週第三班。受航權分配與調度限制，尚未確定全年固定增班。",
+    "next": "週三班次何時開放訂票？旺季試辦後能否延長？",
+    "sourceTitle": "連江縣政府｜馬祖日報刊載高雄與馬祖第三航班說明",
+    "sourceUrl": "https://www.matsu-news.gov.tw/news/article/246903",
+    "reviewedOn": "2026-12-19",
+    "updatedAt": "2026-12-19T17:02:58+08:00"
   }
 ]

@@ -1,6 +1,6 @@
 {
   "electionYear": 2026,
-  "updatedOn": "2026-12-18",
+  "updatedOn": "2026-12-19",
   "rosterDate": "2026-10-16",
   "candidates": [
     {
@@ -653,9 +653,9 @@
       "slug": "mayor-lienchiang",
       "name": "王忠銘",
       "role": "連江縣長",
-      "reviewedOn": "2026-11-04",
+      "reviewedOn": "2026-12-19",
       "status": "collected",
-      "note": "本輪核對並增補本屆新公開政策；保留原文條件及日期差異，未重新查核全部既有政見，非完整清單。",
+      "note": "依本屆正式選舉公報補錄部分主張，公報未標明個別發表日期。",
       "queries": [
         "\"王忠銘\" 2026 政見 連江縣"
       ],
@@ -671,6 +671,10 @@
         {
           "title": "中央社：馬祖寵物政見 王忠銘推流浪動物補助、曹爾元重在地醫療",
           "url": "https://www.cna.com.tw/news/aipl/202611030297.aspx"
+        },
+        {
+          "title": "連江縣選委會：第9屆縣長選舉公報，1號王忠銘",
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E9%80%A3%E6%B1%9F%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1"
         }
       ]
     },
@@ -678,9 +682,9 @@
       "slug": "cand-曹爾元-連江縣",
       "name": "曹爾元",
       "role": "連江縣長",
-      "reviewedOn": "2026-11-04",
+      "reviewedOn": "2026-12-19",
       "status": "collected",
-      "note": "本輪核對並增補本屆新公開政策；保留原文條件及日期差異，未重新查核全部既有政見，非完整清單。",
+      "note": "依本屆正式選舉公報補錄部分主張，公報未標明個別發表日期。",
       "queries": [
         "\"曹爾元\" 2026 政見 連江縣"
       ],
@@ -692,6 +696,10 @@
         {
           "title": "中央社：馬祖寵物政見 王忠銘推流浪動物補助、曹爾元重在地醫療",
           "url": "https://www.cna.com.tw/news/aipl/202611030297.aspx"
+        },
+        {
+          "title": "連江縣選委會：第9屆縣長選舉公報，2號曹爾元",
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E9%80%A3%E6%B1%9F%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1"
         }
       ]
     },
