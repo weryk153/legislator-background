@@ -1,0 +1,78 @@
+{
+  "number": 38,
+  "date": "2026-12-21",
+  "label": "早報",
+  "cutoffAt": "2026-12-21T07:01:10+08:00",
+  "publishedAt": "2026-12-21T07:01:10+08:00",
+  "updatedAt": "2026-12-21T07:01:10+08:00",
+  "stories": [
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "id": "taipei-speaker-chen-caucus-response",
+      "region": "臺北市",
+      "eventOn": "2026-12-20",
+      "shortTitle": "北市副議長人選待協調",
+      "title": "陳炳甫回應民眾黨提案：國民黨團已推葉林傳，換搭檔須再議",
+      "summary": [
+        "國民黨臺北市議長候選人陳炳甫20日拜會民眾黨後表示，黨團先前已決定由他與葉林傳分別角逐正、副議長。對於民眾黨希望由張志豪參選副議長，他說自己無權代替黨團決定，將先向市黨部報告。",
+        "新一屆臺北市議會共61席，國民黨28席、民進黨23席、民眾黨6席，其餘4席由無黨籍、新黨及社民黨取得，沒有單一政黨過半。"
+      ],
+      "qualification": "民眾黨提出的搭檔方案尚未獲國民黨團同意。席次分布不代表實際投票結果。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "北市議長選舉 白推張志豪搭陳炳甫",
+          "url": "https://udn.com/news/story/125082/9952159",
+          "publishedOn": "2026-12-21",
+          "reviewedAt": "2026-12-21T07:00:28+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "自由時報",
+          "title": "民眾黨表態搶副議長 陳炳甫：須由黨團討論決議",
+          "url": "https://news.ltn.com.tw/news/politics/paper/1783075",
+          "publishedOn": "2026-12-21",
+          "reviewedAt": "2026-12-21T07:00:28+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "id": "hualien-fuli-wujiang-recount",
+      "region": "花蓮縣",
+      "eventOn": null,
+      "shortTitle": "吳江村長驗票聲請遭駁回",
+      "title": "花蓮吳江村長選舉只差2票，為何仍超過重新計票門檻？",
+      "summary": [
+        "中選會公布的富里鄉吳江村長選舉結果顯示，葉見喨拿下131票，徐添龍獲129票。徐添龍聲請重新計票，據自由時報21日報導，花蓮地方法院已駁回聲請。",
+        "法院比的是票差占有效票的比例。全村有效票共260票，2票之差換算約為千分之7.69，超過法院在本案採用的千分之3門檻。"
+      ],
+      "qualification": "報導未列裁定日期。中選會頁面列的是原開票結果，法院並未重新計票。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "自由時報",
+          "title": "富里吳江村長選舉差2票 逾門檻不得驗票",
+          "url": "https://news.ltn.com.tw/news/politics/paper/1783127",
+          "publishedOn": "2026-12-21",
+          "reviewedAt": "2026-12-21T07:00:28+08:00"
+        },
+        {
+          "kind": "official",
+          "publisher": "中央選舉委員會",
+          "title": "花蓮縣富里鄉吳江村村長選舉候選人得票數",
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TV/10015001000010000.html",
+          "publishedOn": null,
+          "reviewedAt": "2026-12-21T07:00:47+08:00"
+        }
+      ]
+    }
+  ]
+}
