@@ -2,10 +2,61 @@
   "number": 37,
   "date": "2026-12-20",
   "label": "早報",
-  "cutoffAt": "2026-12-20T07:04:35+08:00",
+  "cutoffAt": "2026-12-20T18:02:33+08:00",
   "publishedAt": "2026-12-20T07:04:35+08:00",
-  "updatedAt": "2026-12-20T07:04:35+08:00",
+  "updatedAt": "2026-12-20T18:02:33+08:00",
   "stories": [
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "id": "tpp-council-speaker-proposal",
+      "region": "臺北市、臺中市、新竹縣、彰化縣",
+      "eventOn": "2026-12-20",
+      "shortTitle": "臺北正副議長：民眾黨提出搭檔方案",
+      "title": "民眾黨提陳炳甫、張志豪搭檔選臺北正副議長，待國民黨協調",
+      "summary": [
+        "民眾黨20日表示，已向國民黨議員陳炳甫提議，由陳炳甫競選臺北市議長、民眾黨議員張志豪競選副議長。若兩黨談不攏，民眾黨將自行推派正副議長人選。",
+        "臺中方面，民眾黨表示，市長盧秀燕預定22日陪同議長張清照、副議長顏莉敏，與該黨3名市議員當選人會談，會後再公布投票決定。新竹縣、彰化縣的民眾黨議員當選人則決議，正副議長選舉每輪都投給自己。"
+      ],
+      "qualification": "各地議會將於12月25日選出正副議長。臺北的搭檔方案仍待協商，臺中的會談也尚未舉行。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "中央社",
+          "title": "白提北市正副議長陳炳甫搭張志豪　若無共識將自推人選",
+          "url": "https://www.cna.com.tw/news/aipl/202612200107.aspx",
+          "publishedOn": "2026-12-20",
+          "reviewedAt": "2026-12-20T18:02:01+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "id": "tainan-kmt-speaker-vote",
+      "region": "臺南市",
+      "eventOn": "2026-12-20",
+      "shortTitle": "臺南議長選舉：國民黨人選未定",
+      "title": "臺南國民黨團決議統一投票，保留跨黨合作空間",
+      "summary": [
+        "臺南市議會國民黨團書記長盧崑福20日表示，國民黨在新營召開選後檢討會，決定議長選舉時黨團成員採取一致投票行動，違反決議者將受黨紀處分。"
+      ],
+      "qualification": "盧崑福表示，黨團願與各黨團洽談，尚未決定支持誰，仍需另行開會。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "自由時報",
+          "title": "台南議長選戰 國民黨：團進團出、不排除與任何黨團結盟",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5678611",
+          "publishedOn": "2026-12-20",
+          "reviewedAt": "2026-12-20T18:02:14+08:00"
+        }
+      ]
+    },
     {
       "category": "election",
       "reminder": false,
