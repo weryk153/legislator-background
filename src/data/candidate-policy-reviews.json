@@ -1,6 +1,6 @@
 {
   "electionYear": 2026,
-  "updatedOn": "2026-12-19",
+  "updatedOn": "2026-12-20",
   "rosterDate": "2026-10-16",
   "candidates": [
     {
@@ -653,9 +653,9 @@
       "slug": "mayor-lienchiang",
       "name": "王忠銘",
       "role": "連江縣長",
-      "reviewedOn": "2026-12-19",
+      "reviewedOn": "2026-12-20",
       "status": "collected",
-      "note": "依本屆正式選舉公報補錄部分主張，公報未標明個別發表日期。",
+      "note": "依本屆公報第1頁續錄肺癌篩檢與離島浮動平台主張，公報未載個別發表日。",
       "queries": [
         "\"王忠銘\" 2026 政見 連江縣"
       ],
@@ -682,9 +682,9 @@
       "slug": "cand-曹爾元-連江縣",
       "name": "曹爾元",
       "role": "連江縣長",
-      "reviewedOn": "2026-12-19",
+      "reviewedOn": "2026-12-20",
       "status": "collected",
-      "note": "依本屆正式選舉公報補錄部分主張，公報未標明個別發表日期。",
+      "note": "依本屆公報第1頁續錄敬老卡與就學補助主張，公報未載個別發表日。",
       "queries": [
         "\"曹爾元\" 2026 政見 連江縣"
       ],

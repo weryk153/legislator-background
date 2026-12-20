@@ -1421,5 +1421,37 @@
     "sourceUrl": "https://www.matsu-news.gov.tw/news/article/246903",
     "reviewedOn": "2026-12-19",
     "updatedAt": "2026-12-19T17:02:58+08:00"
+  },
+  {
+    "policyId": "2026-lienchiang-gazette-mayor-1",
+    "topic": "免費肺癌篩檢",
+    "status": "衛生局規劃2027年擴大補助",
+    "summary": "2026年10月22日，衛生局長在縣議會答詢時表示，預計次年擴大低劑量電腦斷層篩檢補助，涵蓋中央補助資格以外的需求。答詢未確認全額給付或開辦日期。",
+    "next": "哪些人可以申請？縣府編列多少經費，受檢者還需自付多少？",
+    "sourceTitle": "馬祖日報｜10月22日縣政總質詢衛生局答覆（10月23日刊）",
+    "sourceUrl": "https://www.matsu-news.gov.tw/news/article/245528",
+    "reviewedOn": "2026-12-20",
+    "updatedAt": "2026-12-20T17:00:22+08:00",
+    "additionalSources": [
+      {
+        "title": "連江縣議會｜陳書建第8屆第8次定期大會縣政總質詢影音",
+        "url": "https://www.mtcc.gov.tw/ch/Detail/7176?mcid=114003&webaid="
+      },
+      {
+        "title": "馬祖日報｜7月28日縣府主管週報研議中高風險者篩檢補助",
+        "url": "https://www.matsu-news.gov.tw/news/article/243095"
+      }
+    ]
+  },
+  {
+    "policyId": "2026-lienchiang-gazette-mayor-1",
+    "topic": "離島浮動平台",
+    "status": "猛澳已有客運工程，貨運用途待查",
+    "summary": "縣議會議事錄記載，猛澳客運浮動碼頭與青帆南防波堤延長工程合併決標，金額共15億5,400萬元。2025年7月3日開工，2026年3月整體進度7.07%。這是選前既有工程，紀錄僅列客運用途。",
+    "next": "哪些島嶼另有客貨運平台計畫？貨運設施的預算與工期何時公布？",
+    "sourceTitle": "連江縣議會｜第8屆第7次定期會縣長施政報告，港灣整治（PDF第15頁）",
+    "sourceUrl": "https://www.mtcc.gov.tw/upload/f-20261020120001.pdf#page=15",
+    "reviewedOn": "2026-12-20",
+    "updatedAt": "2026-12-20T17:00:22+08:00"
   }
 ]

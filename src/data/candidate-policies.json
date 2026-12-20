@@ -1,6 +1,6 @@
 {
   "electionYear": 2026,
-  "updatedOn": "2026-12-19",
+  "updatedOn": "2026-12-20",
   "candidates": [
     {
       "slug": "cand-李四川-新北市",
@@ -2851,7 +2851,7 @@
           "id": "2026-lienchiang-gazette-mayor-1",
           "title": "第9屆連江縣縣長選舉公報政見選錄",
           "announcedOn": null,
-          "reviewedOn": "2026-12-19",
+          "reviewedOn": "2026-12-20",
           "source": {
             "type": "gazette",
             "title": "連江縣選委會：第9屆縣長選舉公報，1號王忠銘",
@@ -2870,6 +2870,14 @@
             {
               "topic": "馬祖高雄週三航班",
               "summary": "主張持續爭取華信航空在馬祖與高雄間增開週三航班。"
+            },
+            {
+              "topic": "免費肺癌篩檢",
+              "summary": "主張推動免費肺癌篩檢，公報未列適用資格。"
+            },
+            {
+              "topic": "離島浮動平台",
+              "summary": "主張興建離島浮動平台，改善旅客與貨物運輸。"
             }
           ]
         }
@@ -5199,7 +5207,7 @@
           "id": "2026-lienchiang-gazette-mayor-2",
           "title": "第9屆連江縣縣長選舉公報政見選錄",
           "announcedOn": null,
-          "reviewedOn": "2026-12-19",
+          "reviewedOn": "2026-12-20",
           "source": {
             "type": "gazette",
             "title": "連江縣選委會：第9屆縣長選舉公報，2號曹爾元",
@@ -5222,6 +5230,14 @@
             {
               "topic": "就學貸款與留學獎學金",
               "summary": "主張補助大學就學貸款利息的50%，最長10年，並提供獎學金給出國取得碩士或博士學位者。"
+            },
+            {
+              "topic": "敬老卡",
+              "summary": "主張敬老卡每月提供1,000點（元）的福利額度。"
+            },
+            {
+              "topic": "就學補助",
+              "summary": "主張設籍馬祖的臺灣原住民及低收入戶子女，就讀高中（含）以下學校期間每月補助1,000元。"
             }
           ]
         }
@@ -9741,6 +9757,237 @@
             {
               "topic": "老宅更新",
               "summary": "主張推動老舊住宅都市更新。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "陳玉發",
+      "slug": "c-陳玉發-國民黨-連江縣第02選舉區",
+      "role": "連江縣第2選舉區議員",
+      "records": [
+        {
+          "id": "2026-lienchiang-gazette-district-2-1",
+          "title": "第9屆連江縣議員選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-20",
+          "source": {
+            "type": "gazette",
+            "title": "連江縣選委會：第9屆縣議員第2選舉區選舉公報，1號陳玉發",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/22%E9%80%A3%E6%B1%9F%E7%B8%A3/115%E5%B9%B4%E9%80%A3%E6%B1%9F%E7%B8%A3-%E7%AC%AC%E4%BA%8C%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "跨海交通",
+              "summary": "主張推動跨海大橋，串聯南竿與北竿的生活圈。"
+            },
+            {
+              "topic": "長者照顧",
+              "summary": "爭取在北竿設立老人安養中心，比照南竿大同之家。"
+            },
+            {
+              "topic": "工程監督",
+              "summary": "要求重大工程加強監督，配套到位後再動工。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "周瑞國",
+      "slug": "c-周瑞國-國民黨-連江縣第02選舉區",
+      "role": "連江縣第2選舉區議員",
+      "records": [
+        {
+          "id": "2026-lienchiang-gazette-district-2-2",
+          "title": "第9屆連江縣議員選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-20",
+          "source": {
+            "type": "gazette",
+            "title": "連江縣選委會：第9屆縣議員第2選舉區選舉公報，2號周瑞國",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/22%E9%80%A3%E6%B1%9F%E7%B8%A3/115%E5%B9%B4%E9%80%A3%E6%B1%9F%E7%B8%A3-%E7%AC%AC%E4%BA%8C%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "住宅",
+              "summary": "推動北竿鄉合宜住宅興建計畫。"
+            },
+            {
+              "topic": "停車空間",
+              "summary": "主張興建北竿馬鼻灣停車場。"
+            },
+            {
+              "topic": "衛生所",
+              "summary": "爭取增加北竿衛生所醫師及物理治療等醫事人員。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "謝秉軒",
+      "slug": "cand-謝秉軒-連江縣第2選舉區",
+      "role": "連江縣第2選舉區議員",
+      "records": [
+        {
+          "id": "2026-lienchiang-gazette-district-2-3",
+          "title": "第9屆連江縣議員選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-20",
+          "source": {
+            "type": "gazette",
+            "title": "連江縣選委會：第9屆縣議員第2選舉區選舉公報，3號謝秉軒",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/22%E9%80%A3%E6%B1%9F%E7%B8%A3/115%E5%B9%B4%E9%80%A3%E6%B1%9F%E7%B8%A3-%E7%AC%AC%E4%BA%8C%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "青年住宅",
+              "summary": "推動可購買的公共住宅，讓青年有租屋與購屋選擇。"
+            },
+            {
+              "topic": "工程資訊",
+              "summary": "主張每季公開重大工程進度。"
+            },
+            {
+              "topic": "北竿醫療",
+              "summary": "主張補足醫療人力，加強急重症與專科醫療。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "陳貽斌",
+      "slug": "c-陳貽斌-國民黨-連江縣第03選舉區",
+      "role": "連江縣第3選舉區議員",
+      "records": [
+        {
+          "id": "2026-lienchiang-gazette-district-3-1",
+          "title": "第9屆連江縣議員選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-20",
+          "source": {
+            "type": "gazette",
+            "title": "連江縣選委會：第9屆縣議員第3選舉區選舉公報，1號陳貽斌",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/22%E9%80%A3%E6%B1%9F%E7%B8%A3/115%E5%B9%B4%E9%80%A3%E6%B1%9F%E7%B8%A3-%E7%AC%AC%E4%B8%89%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "莒光港口",
+              "summary": "主張加快設置浮動碼頭與旅運大樓。"
+            },
+            {
+              "topic": "島際運輸",
+              "summary": "爭取增加幸福巴士與旅遊中巴，並打造離島專用船舶運送車輛和物資。"
+            },
+            {
+              "topic": "運動空間",
+              "summary": "爭取東莒與西莒各設室內球館。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "王孝榛",
+      "slug": "cand-王孝榛-連江縣第3選舉區",
+      "role": "連江縣第3選舉區議員",
+      "records": [
+        {
+          "id": "2026-lienchiang-gazette-district-3-2",
+          "title": "第9屆連江縣議員選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-20",
+          "source": {
+            "type": "gazette",
+            "title": "連江縣選委會：第9屆縣議員第3選舉區選舉公報，2號王孝榛",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/22%E9%80%A3%E6%B1%9F%E7%B8%A3/115%E5%B9%B4%E9%80%A3%E6%B1%9F%E7%B8%A3-%E7%AC%AC%E4%B8%89%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "東西莒建設",
+              "summary": "主張平衡東莒與西莒的建設投入。"
+            },
+            {
+              "topic": "民生設施",
+              "summary": "主張穩定供水、供電與網路服務。"
+            },
+            {
+              "topic": "文化保存",
+              "summary": "主張保存老屋，延續莒光文化。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "馮印才",
+      "slug": "cand-馮印才-連江縣第4選舉區",
+      "role": "連江縣第4選舉區議員",
+      "records": [
+        {
+          "id": "2026-lienchiang-gazette-district-4-1",
+          "title": "第9屆連江縣議員選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-20",
+          "source": {
+            "type": "gazette",
+            "title": "連江縣選委會：第9屆縣議員第4選舉區選舉公報，1號馮印才",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/22%E9%80%A3%E6%B1%9F%E7%B8%A3/115%E5%B9%B4%E9%80%A3%E6%B1%9F%E7%B8%A3-%E7%AC%AC%E5%9B%9B%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "東引酒廠",
+              "summary": "主張改善老舊廠房與設備，建立科學化、標準化的品管制度。"
+            },
+            {
+              "topic": "交通安全",
+              "summary": "主張依居民需求安排船班，重視東引空運安全評估。"
+            },
+            {
+              "topic": "旅遊消費",
+              "summary": "主張改善住宿、餐飲及服務品質，讓觀光消費留在東引。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "林德建",
+      "slug": "cand-林德建-連江縣第4選舉區",
+      "role": "連江縣第4選舉區議員",
+      "records": [
+        {
+          "id": "2026-lienchiang-gazette-district-4-2",
+          "title": "第9屆連江縣議員選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-20",
+          "source": {
+            "type": "gazette",
+            "title": "連江縣選委會：第9屆縣議員第4選舉區選舉公報，2號林德建",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/22%E9%80%A3%E6%B1%9F%E7%B8%A3/115%E5%B9%B4%E9%80%A3%E6%B1%9F%E7%B8%A3-%E7%AC%AC%E5%9B%9B%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "東引醫療",
+              "summary": "主張爭取專科醫療資源，改善遠距醫療及後送機制。"
+            },
+            {
+              "topic": "居住支持",
+              "summary": "主張提供青年及在地工作者合宜住宅與租屋補貼。"
+            },
+            {
+              "topic": "環境維護",
+              "summary": "主張改善垃圾清運與資源回收，兼顧旅遊與生態。"
             }
           ]
         }
