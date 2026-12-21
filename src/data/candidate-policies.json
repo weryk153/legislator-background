@@ -1,6 +1,6 @@
 {
   "electionYear": 2026,
-  "updatedOn": "2026-12-20",
+  "updatedOn": "2026-12-21",
   "candidates": [
     {
       "slug": "cand-李四川-新北市",
@@ -4583,6 +4583,24 @@
             }
           ],
           "verificationNote": "只收錄本人在本屆競選活動重申的未來主張；中和路停車場已完成及既有停車格累計數屬施政回顧，未當作新增政見，也未將謝國樑發言轉作宋瑋莉的主張。"
+        },
+        {
+          "id": "2026-keelung-gazette-mayor-3",
+          "title": "第20屆基隆市長選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-21",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第20屆基隆市長選舉公報，3號謝國樑",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E5%9F%BA%E9%9A%86%E5%B8%82%E5%B8%82%E9%95%B7.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "基隆捷運與智慧科技園區",
+              "summary": "主張推動基隆捷運計畫及基隆智慧科技園區。"
+            }
+          ]
         }
       ]
     },
@@ -6326,6 +6344,28 @@
             {
               "topic": "服務案件追蹤",
               "summary": "建立服務案件追蹤與定期回報機制，公開通報、承辦及處理進度。"
+            }
+          ]
+        },
+        {
+          "id": "2026-keelung-gazette-district-1-2",
+          "title": "第21屆基隆市議員第1選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-21",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第1選舉區選舉公報，2號林廷翰",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/01%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%B8%80%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "中正區停車",
+              "summary": "爭取在新豐街增設停車空間，改善祥豐與中正一帶交通。"
+            },
+            {
+              "topic": "都市更新",
+              "summary": "主張推動中正區更新，爭取青年社會住宅。"
             }
           ]
         }
@@ -9988,6 +10028,209 @@
             {
               "topic": "環境維護",
               "summary": "主張改善垃圾清運與資源回收，兼顧旅遊與生態。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "黃紀仁",
+      "slug": "cand-黃紀仁-基隆市第1選舉區",
+      "role": "基隆市第1選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-1-1",
+          "title": "第21屆基隆市議員第1選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-21",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第1選舉區選舉公報，1號黃紀仁",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/01%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%B8%80%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "公車服務",
+              "summary": "主張改善公車駕駛薪資與留才獎勵，檢討排班休息制度，減少脫班與久候。"
+            },
+            {
+              "topic": "新豐綜合中心",
+              "summary": "主張在新豐生活圈整合公托、臨托、兒童遊戲及長者共融空間。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "江清容",
+      "slug": "cand-江清容-基隆市第1選舉區",
+      "role": "基隆市第1選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-1-3",
+          "title": "第21屆基隆市議員第1選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-21",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第1選舉區選舉公報，3號江清容",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/01%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%B8%80%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "公共運輸",
+              "summary": "主張汰換老舊公車，改善轉乘及到站資訊。"
+            },
+            {
+              "topic": "社區長照",
+              "summary": "主張活用閒置國有土地設置日照與長照據點，並支持照顧人員留任。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "呂美玲",
+      "slug": "c-呂美玲-國民黨-基隆市第01選舉區",
+      "role": "基隆市第1選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-1-4",
+          "title": "第21屆基隆市議員第1選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-21",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第1選舉區選舉公報，4號呂美玲",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/01%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%B8%80%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "學校午餐",
+              "summary": "主張支持中小學免費營養午餐，並加強食材安全管理。"
+            },
+            {
+              "topic": "通勤客運",
+              "summary": "主張市府補助補足駕駛人力缺口，穩定增班並改善2088、1579等通勤路線。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "林孟泓",
+      "slug": "cand-林孟泓-基隆市第1選舉區",
+      "role": "基隆市第1選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-1-5",
+          "title": "第21屆基隆市議員第1選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-21",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第1選舉區選舉公報，5號林孟泓",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/01%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%B8%80%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "漁業補助",
+              "summary": "主張簡化漁船補助申請及保險作業，協助漁民申請設備補助。"
+            },
+            {
+              "topic": "銀髮健康",
+              "summary": "主張利用中正區閒置空間，提供長者休閒與肌力訓練課程。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "王珍玨",
+      "slug": "cand-王珍玨-基隆市第1選舉區",
+      "role": "基隆市第1選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-1-6",
+          "title": "第21屆基隆市議員第1選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-21",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第1選舉區選舉公報，6號王珍玨",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/01%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%B8%80%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "夜間安全",
+              "summary": "主張盤點巷弄、站點與停車場的夜間安全問題，監督照明與通行改善。"
+            },
+            {
+              "topic": "公共空間",
+              "summary": "爭取改善公園設施，兼顧維護、使用需求及安全。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "藍敏煌",
+      "slug": "c-藍敏煌-國民黨-基隆市第01選舉區",
+      "role": "基隆市第1選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-1-7",
+          "title": "第21屆基隆市議員第1選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-21",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第1選舉區選舉公報，7號藍敏煌",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/01%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%B8%80%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "新豐街聯外道路",
+              "summary": "爭取興建新豐街聯外道路，改善尖峰壅塞。"
+            },
+            {
+              "topic": "捷運延伸",
+              "summary": "爭取基隆捷運從八堵延伸到基隆市區。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "張文彬",
+      "slug": "cand-張文彬-基隆市第1選舉區",
+      "role": "基隆市第1選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-1-8",
+          "title": "第21屆基隆市議員第1選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-21",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第1選舉區選舉公報，8號張文彬",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/01%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%B8%80%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "長照據點",
+              "summary": "主張每里設置一處日照或托老中心。"
+            },
+            {
+              "topic": "道路銜接",
+              "summary": "爭取台62線與新豐街162巷聯外道路解決交通瓶頸。"
             }
           ]
         }

@@ -1,6 +1,6 @@
 {
   "electionYear": 2026,
-  "updatedOn": "2026-12-20",
+  "updatedOn": "2026-12-21",
   "rosterDate": "2026-10-16",
   "candidates": [
     {
@@ -1656,9 +1656,9 @@
       "slug": "mayor-keelung",
       "name": "謝國樑",
       "role": "基隆市長",
-      "reviewedOn": "2026-12-18",
+      "reviewedOn": "2026-12-21",
       "status": "collected",
-      "note": "核對公民團體12項訴求的回應分類，未取得逐項書面補充全文。",
+      "note": "核對公民團體12項訴求的回應分類，未取得逐項書面補充全文。依本屆市長選舉公報補錄捷運工程與智慧科技園區主張。",
       "queries": [
         "\"謝國樑\" 2026 政見 基隆市"
       ],
@@ -1682,6 +1682,10 @@
         {
           "title": "聯合報：基隆公民團體公布市長候選人政策承諾書回應",
           "url": "https://udn.com/news/story/7328/9865646"
+        },
+        {
+          "title": "基隆市選委會：第20屆基隆市長選舉公報，3號謝國樑",
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E5%9F%BA%E9%9A%86%E5%B8%82%E5%B8%82%E9%95%B7.pdf#page=1"
         }
       ]
     },
