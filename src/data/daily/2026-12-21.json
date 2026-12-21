@@ -2,10 +2,69 @@
   "number": 38,
   "date": "2026-12-21",
   "label": "早報",
-  "cutoffAt": "2026-12-21T07:01:10+08:00",
+  "cutoffAt": "2026-12-21T11:58:12+08:00",
   "publishedAt": "2026-12-21T07:01:10+08:00",
-  "updatedAt": "2026-12-21T07:01:10+08:00",
+  "updatedAt": "2026-12-21T11:58:12+08:00",
   "stories": [
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-21",
+      "id": "keelung-speaker-caucus-changes",
+      "region": "基隆市",
+      "shortTitle": "基隆兩議員宣布退黨",
+      "title": "基隆正副議長選前，藍敏煌、蔡旺璉宣布退出國民黨",
+      "summary": [
+        "基隆市議員當選人藍敏煌、蔡旺璉21日分別宣布退黨。國民黨在新一屆市議會原取得13席，扣除兩人後剩下11席，與民進黨相同。",
+        "國民黨團先前推派連恩典、呂美玲搭檔角逐正副議長。藍敏煌在聲明中質疑黨的路線與領導方向，蔡旺璉則表示將以無黨籍身分問政。"
+      ],
+      "qualification": "市長謝國樑認為退黨與25日的正副議長選舉有關。這是他的解讀，兩人的退黨聲明未指明將投給誰。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "基隆藍議員蔡旺璉、藍敏煌同時宣布退黨 藍綠席次打平衝擊議長之戰",
+          "url": "https://udn.com/news/story/125082/9952810",
+          "publishedOn": "2026-12-21",
+          "reviewedAt": "2026-12-21T11:57:42+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "國民黨兩基隆議員退黨 謝國樑：跟正副議長選舉有關、無關黨中央路線",
+          "url": "https://udn.com/news/story/6656/9952820",
+          "publishedOn": "2026-12-21",
+          "reviewedAt": "2026-12-21T11:57:42+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-21",
+      "id": "kaohsiung-d8-cheng-nomination-bid",
+      "region": "高雄市",
+      "shortTitle": "鄭光峰爭取立委補選提名",
+      "title": "高雄第8選區立委補選，市議員鄭光峰表態爭取民進黨徵召",
+      "summary": [
+        "高雄市議員鄭光峰21日在慈明宮舉行記者會，表示願意代表民進黨投入第8選區立委補選。他呼籲黨中央評選時考量人選能否立即投入選戰，以及對地方事務的熟悉程度。"
+      ],
+      "qualification": "民進黨徵召提名協調小組預定23日開會。鄭光峰表達參選意願，尚未獲得提名。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "自由時報",
+          "title": "高雄立委補選白熱化 民進黨資深議員鄭光峰哽咽籲黨中央公正徵召",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5679111",
+          "publishedOn": "2026-12-21",
+          "reviewedAt": "2026-12-21T11:57:42+08:00"
+        }
+      ]
+    },
     {
       "category": "election",
       "reminder": false,
