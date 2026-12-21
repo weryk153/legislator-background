@@ -1,0 +1,88 @@
+{
+  "number": 39,
+  "date": "2026-12-22",
+  "label": "早報",
+  "publishedAt": "2026-12-22T07:04:52+08:00",
+  "updatedAt": "2026-12-22T07:04:52+08:00",
+  "cutoffAt": "2026-12-22T07:04:52+08:00",
+  "stories": [
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-21",
+      "id": "pingtung-tianyang-draw-result",
+      "region": "屏東縣",
+      "shortTitle": "田洋村長抽籤結果",
+      "title": "屏東田洋村驗票後各得733票，蕭依伶抽中當選籤",
+      "summary": [
+        "屏東縣選委會21日上午在新園鄉公所公開抽籤，決定田洋村長選舉結果。原本落後3票的蕭依伶抽中當選籤。",
+        "原開票結果為歐麗雪734票、蕭依伶731票。屏東地院16日重新計票後，歐麗雪減少1票、蕭依伶增加2票，兩人同票，才進入抽籤程序。"
+      ],
+      "qualification": null,
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "從輸3票、驗票平手到抽籤逆轉 蕭依伶當選村長：像洗三溫暖",
+          "url": "https://udn.com/news/story/7327/9954230",
+          "publishedOn": "2026-12-22",
+          "reviewedAt": "2026-12-22T07:04:06+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-21",
+      "id": "hsinchu-city-speaker-cooperation",
+      "region": "新竹市",
+      "shortTitle": "竹市議長選舉合作進度",
+      "title": "新竹市正副議長選舉，李國璋稱藍白已有合作共識",
+      "summary": [
+        "民眾黨新竹市議員李國璋21日會後表示，兩黨同意延續合作，議員之間仍有細節要談。國民黨市議會黨團總召陳慶齡也表示，希望獲得民眾黨支持。",
+        "國民黨推許修睿競選連任議長，搭配陳慶齡參選副議長。另一組是民進黨議員陳建名與無黨籍議員吳國寶。"
+      ],
+      "qualification": "正副議長將於25日選出。兩黨議員表達合作意向，實際票數仍待投票。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "中央社",
+          "title": "竹市議會議長、副議長選舉　民眾黨：藍白合作有共識",
+          "url": "https://www.cna.com.tw/news/aloc/202612210240.aspx",
+          "publishedOn": "2026-12-21",
+          "reviewedAt": "2026-12-22T07:04:22+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-21",
+      "id": "keelung-dpp-speaker-nomination-plan",
+      "region": "基隆市",
+      "shortTitle": "基隆民進黨團決定推派人選",
+      "title": "基隆市議會民進黨團決定參選正副議長，仍尋求跨黨合作",
+      "summary": [
+        "民進黨基隆市議會黨團總召張之豪21日傍晚會後表示，黨團將推派黨籍議員角逐議長及副議長，預計一至兩天內確定人選，也願意和其他黨派談合作。",
+        "國民黨先前已推出連恩典與呂美玲。同日兩名議員當選人宣布退出國民黨後，國民黨與民進黨各有11席，在32席的議會中都未過半。"
+      ],
+      "qualification": "張之豪未公布搭檔名單，也未確認合作對象。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "基隆生變…國民黨2資深議員退黨 衝擊議長選舉",
+          "url": "https://udn.com/news/story/125082/9954209",
+          "publishedOn": "2026-12-22",
+          "reviewedAt": "2026-12-22T07:04:06+08:00"
+        }
+      ]
+    }
+  ]
+}
