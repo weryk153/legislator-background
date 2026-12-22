@@ -1,0 +1,70 @@
+{
+  "number": 40,
+  "date": "2026-12-23",
+  "label": "早報",
+  "publishedAt": "2026-12-23T07:05:00+08:00",
+  "updatedAt": "2026-12-23T07:05:00+08:00",
+  "cutoffAt": "2026-12-23T07:05:00+08:00",
+  "stories": [
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-22",
+      "id": "changhua-speaker-talks-dec24",
+      "region": "彰化縣",
+      "shortTitle": "彰化國民黨團24日再協商",
+      "title": "彰化正副議長人選未定，國民黨團24日再談",
+      "summary": [
+        "國民黨彰化縣黨部22日邀集新一屆縣議員協商，現任副議長許原龍在會中表態爭取議長。與會者未能就正副議長搭檔達成共識，也沒有舉行內部投票。",
+        "縣黨部主委蕭景田表示，仍有多名議員未出席，將在25日改選前一天再開會。許原龍反對以黨內投票決定人選，也否認會與民進黨合作。"
+      ],
+      "qualification": "24日是預定的黨內協商日期，正副議長將由縣議員在25日選出。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "中央社",
+          "title": "彰化縣正副議長選舉藍營未定　許原龍表態爭取議長",
+          "url": "https://www.cna.com.tw/news/aloc/202612220289.aspx",
+          "publishedOn": "2026-12-22",
+          "reviewedAt": "2026-12-23T07:04:34+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "彰化正副議長選舉…藍協商無果 陳素月拋藍綠合作",
+          "url": "https://udn.com/news/story/7325/9956598",
+          "publishedOn": "2026-12-23",
+          "reviewedAt": "2026-12-23T07:04:34+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-22",
+      "id": "taipei-speaker-independent-visits",
+      "region": "臺北市",
+      "shortTitle": "北市正副議長人選拜會無黨籍議員",
+      "title": "陳炳甫、葉林傳拜會陳怡潔與徐立信，兩人尚未表態支持誰",
+      "summary": [
+        "國民黨副主席李乾龍22日陪同爭取臺北市議長的陳炳甫及副議長人選葉林傳，拜訪無黨籍市議員當選人陳怡潔、徐立信。陳怡潔說，投票會考量市民利益，以及候選人如何對待小黨和無黨籍議員。徐立信表示仍在考慮。",
+        "民眾黨先前提出由張志豪競選副議長的方案。陳炳甫表示，已將訊息轉交即將接任國民黨臺北市黨部主委的陳永德，仍在爭取合作。"
+      ],
+      "qualification": "拜會未取得公開的投票承諾，藍白雙方也尚未宣布共同人選。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "自由時報",
+          "title": "台北市議會》是否藍白合 陳炳甫：還在努力",
+          "url": "https://news.ltn.com.tw/news/politics/paper/1783271",
+          "publishedOn": "2026-12-23",
+          "reviewedAt": "2026-12-23T07:04:34+08:00"
+        }
+      ]
+    }
+  ]
+}
