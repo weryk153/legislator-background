@@ -3,9 +3,67 @@
   "date": "2026-12-22",
   "label": "早報",
   "publishedAt": "2026-12-22T07:04:52+08:00",
-  "updatedAt": "2026-12-22T12:02:16+08:00",
-  "cutoffAt": "2026-12-22T12:02:16+08:00",
+  "updatedAt": "2026-12-22T18:05:38+08:00",
+  "cutoffAt": "2026-12-22T18:05:38+08:00",
   "stories": [
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-22",
+      "id": "meinong-longshan-village-reelection",
+      "region": "高雄市",
+      "shortTitle": "美濃龍山里將重選里長",
+      "title": "美濃龍山里長當選人就職前辭世，區公所將配合辦理重選",
+      "summary": [
+        "高雄市美濃區龍山里長當選人温源興22日辭世。美濃區公所表示，將通報主管機關並配合高雄市選委會辦理重行選舉，新任里長就職前由公所派員代理。"
+      ],
+      "qualification": "區公所說明，須自當選人死亡之日起3個月內完成重選投票。確切投票日期以選委會公告為準。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "高雄美濃龍山里長當選人過世 公所將依法辦重選",
+          "url": "https://udn.com/news/story/7327/9955912",
+          "publishedOn": "2026-12-22",
+          "reviewedAt": "2026-12-22T18:05:09+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-22",
+      "id": "taichung-speaker-tpp-support",
+      "region": "臺中市",
+      "shortTitle": "臺中正副議長選舉民眾黨表態",
+      "title": "黃國昌宣布支持張清照、顏莉敏連任臺中市正副議長",
+      "summary": [
+        "臺中市長盧秀燕22日陪同議長張清照、副議長顏莉敏拜會民眾黨。黨主席黃國昌會後表示，張、顏兩人承諾讓民眾黨團在議會有發揮空間，民眾黨團將一致支持兩人連任。"
+      ],
+      "qualification": "這是民眾黨的投票立場，正副議長將於25日由市議員選出。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "自由時報",
+          "title": "盧秀燕拜會民眾黨　黃國昌：支持現任台中正副議長連任",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5680638",
+          "publishedOn": "2026-12-22",
+          "reviewedAt": "2026-12-22T18:04:49+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "台中正副議長選舉盧秀燕3度造訪 黃國昌：白營團進團出挺藍人選連任",
+          "url": "https://udn.com/news/story/125082/9955841",
+          "publishedOn": "2026-12-22",
+          "reviewedAt": "2026-12-22T18:04:49+08:00"
+        }
+      ]
+    },
     {
       "category": "election",
       "reminder": false,
@@ -15,9 +73,9 @@
       "id": "kaohsiung-dpp-speaker-coordination",
       "region": "高雄市",
       "shortTitle": "高雄民進黨團23日晚協調",
-      "title": "高雄民進黨團尚未敲定正副議長人選，23日晚協調不成可能投票",
+      "title": "高雄湧言會改挺康裕成連任議長，推李雨庭競選副議長",
       "summary": [
-        "民進黨在高雄市議會65席中取得33席，剛好過半。現任議長康裕成已表態爭取連任，搭檔仍未確定。黨內湧言會則推派李雨庭與黨團總召江瑞鴻搭檔。",
+        "民進黨在高雄市議會65席中以政黨推薦取得33席。黨內湧言會原推李雨庭與江瑞鴻角逐正副議長，22日下午改為支持康裕成連任議長、李雨庭參選副議長。簡煥宗隨後表示不再爭取副議長。",
         "民進黨高雄市黨部已通知議員23日晚間開會。市長陳其邁22日表示，將以督導身分出席，對協商或投票決定人選都能接受。"
       ],
       "qualification": "若協調未果，黨團可能先進行內部投票，正式正副議長仍由市議會選出。",
@@ -29,6 +87,14 @@
           "url": "https://news.ltn.com.tw/news/politics/breakingnews/5680069",
           "publishedOn": "2026-12-22",
           "reviewedAt": "2026-12-22T12:01:51+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "選前震撼彈！湧言會讓步不再爭高市議長 康裕成幾乎篤定連任",
+          "url": "https://udn.com/news/story/125082/9955959",
+          "publishedOn": "2026-12-22",
+          "reviewedAt": "2026-12-22T18:04:55+08:00"
         }
       ]
     },
@@ -115,16 +181,16 @@
       "reminder": false,
       "people": [],
       "positions": [],
-      "eventOn": "2026-12-21",
+      "eventOn": "2026-12-22",
       "id": "keelung-dpp-speaker-nomination-plan",
       "region": "基隆市",
-      "shortTitle": "基隆民進黨團決定推派人選",
-      "title": "基隆市議會民進黨團決定參選正副議長，仍尋求跨黨合作",
+      "shortTitle": "基隆民進黨團公布搭檔",
+      "title": "基隆民進黨團推鄭文婷選議長、施偉政選副議長",
       "summary": [
-        "民進黨基隆市議會黨團總召張之豪21日傍晚會後表示，黨團將推派黨籍議員角逐議長及副議長，預計一至兩天內確定人選，也願意和其他黨派談合作。",
-        "國民黨先前已推出連恩典與呂美玲。同日兩名議員當選人宣布退出國民黨後，國民黨與民進黨各有11席，在32席的議會中都未過半。"
+        "基隆市議會民進黨團總召張之豪22日下午公布正副議長人選，表示將爭取跨黨派支持。國民黨此前已推出連恩典、呂美玲搭檔。",
+        "藍敏煌與蔡旺璉21日宣布退出國民黨後，國民黨與民進黨各有11席，在32席的議會中都未過半。"
       ],
-      "qualification": "張之豪未公布搭檔名單，也未確認合作對象。",
+      "qualification": "張之豪表示，黨團目前以爭取首輪票數為主，尚未決定若進入第二輪將如何投票。",
       "sources": [
         {
           "kind": "news",
@@ -133,6 +199,14 @@
           "url": "https://udn.com/news/story/125082/9954209",
           "publishedOn": "2026-12-22",
           "reviewedAt": "2026-12-22T07:04:06+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "基隆正副議長藍營分裂 綠推鄭文婷、施偉政參選",
+          "url": "https://udn.com/news/story/125082/9955530",
+          "publishedOn": "2026-12-22",
+          "reviewedAt": "2026-12-22T18:04:49+08:00"
         }
       ]
     }
