@@ -1,6 +1,6 @@
 {
   "electionYear": 2026,
-  "updatedOn": "2026-12-21",
+  "updatedOn": "2026-12-22",
   "candidates": [
     {
       "slug": "cand-李四川-新北市",
@@ -2851,7 +2851,7 @@
           "id": "2026-lienchiang-gazette-mayor-1",
           "title": "第9屆連江縣縣長選舉公報政見選錄",
           "announcedOn": null,
-          "reviewedOn": "2026-12-20",
+          "reviewedOn": "2026-12-22",
           "source": {
             "type": "gazette",
             "title": "連江縣選委會：第9屆縣長選舉公報，1號王忠銘",
@@ -2878,6 +2878,10 @@
             {
               "topic": "離島浮動平台",
               "summary": "主張興建離島浮動平台，改善旅客與貨物運輸。"
+            },
+            {
+              "topic": "人工生育補助",
+              "summary": "主張修改生育補助辦法，提高人工生育補助金額。"
             }
           ]
         }
@@ -6056,6 +6060,28 @@
               "summary": "爭取街廓中的公園綠地與休憩設施，兼顧長者和兒童使用。"
             }
           ]
+        },
+        {
+          "id": "2026-keelung-gazette-district-2-9",
+          "title": "第21屆基隆市議員第2選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-22",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第2選舉區選舉公報，9號鄭素禎",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/02%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%BA%8C%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "垃圾處理",
+              "summary": "反對天外天垃圾焚化廠增爐，要求防止垃圾場污水流入深澳坑溪污染基隆河水源。"
+            },
+            {
+              "topic": "信義市場",
+              "summary": "主張先找到中繼場地並安置攤商，再拆除重建市場。"
+            }
+          ]
         }
       ]
     },
@@ -7289,6 +7315,28 @@
             {
               "topic": "申訴與心理支持",
               "summary": "監督市府落實性騷擾防治，針對職場、校園及公共場所建立一站式申訴與心理諮商協助機制。"
+            }
+          ]
+        },
+        {
+          "id": "2026-keelung-gazette-district-2-3",
+          "title": "第21屆基隆市議員第2選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-22",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第2選舉區選舉公報，3號陳宜",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/02%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%BA%8C%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "運動設施",
+              "summary": "爭取改善基層運動設施，增加市民運動機會。"
+            },
+            {
+              "topic": "校園空間開放",
+              "summary": "主張在安全管理前提下，分階段擴大開放校園場域和公共設施供社區使用。"
             }
           ]
         }
@@ -10231,6 +10279,209 @@
             {
               "topic": "道路銜接",
               "summary": "爭取台62線與新豐街162巷聯外道路解決交通瓶頸。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "韓世昱",
+      "slug": "c-韓世昱-國民黨-基隆市第02選舉區",
+      "role": "基隆市第2選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-2-1",
+          "title": "第21屆基隆市議員第2選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-22",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第2選舉區選舉公報，1號韓世昱",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/02%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%BA%8C%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "停車空間",
+              "summary": "主張盤點可用空間，增設停車位。"
+            },
+            {
+              "topic": "校園安全",
+              "summary": "主張各校恢復以禮義廉恥為共同校訓，並增設教室監視系統。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "李程祥",
+      "slug": "cand-李程祥-基隆市第2選舉區",
+      "role": "基隆市第2選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-2-2",
+          "title": "第21屆基隆市議員第2選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-22",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第2選舉區選舉公報，2號李程祥",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/02%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%BA%8C%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "工程監督",
+              "summary": "提出運用土木專業檢視路面品質、邊坡滑動及擋土牆安全。"
+            },
+            {
+              "topic": "基礎建設",
+              "summary": "主張監督市府強化基礎設施，保障居民生命與財產安全。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "陳軍佐",
+      "slug": "c-陳軍佐-民進黨-基隆市第02選舉區",
+      "role": "基隆市第2選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-2-4",
+          "title": "第21屆基隆市議員第2選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-22",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第2選舉區選舉公報，4號陳軍佐",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/02%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%BA%8C%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "寵物友善空間",
+              "summary": "爭取設置親子寵物公園，規劃活動區、便袋及休憩環境。"
+            },
+            {
+              "topic": "基隆社福卡",
+              "summary": "主張擴大社福卡使用範圍及服務項目，方便長者、身障者及弱勢家庭使用。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "何淑萍",
+      "slug": "c-何淑萍-國民黨-基隆市第02選舉區",
+      "role": "基隆市第2選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-2-5",
+          "title": "第21屆基隆市議員第2選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-22",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第2選舉區選舉公報，5號何淑萍",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/02%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%BA%8C%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "交通安全",
+              "summary": "爭取改善信義區道路、排水與邊坡，推動深澳坑及深溪路等路段整體規劃。"
+            },
+            {
+              "topic": "校園環境",
+              "summary": "爭取改善信義區學校的校園安全、風雨操場和運動設施。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "林廷奕",
+      "slug": "cand-林廷奕-基隆市第2選舉區",
+      "role": "基隆市第2選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-2-6",
+          "title": "第21屆基隆市議員第2選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-22",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第2選舉區選舉公報，6號林廷奕",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/02%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%BA%8C%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "校園設備",
+              "summary": "爭取改善教室冷氣、廁所及活動空間，支持課後照顧。"
+            },
+            {
+              "topic": "行人通行",
+              "summary": "主張改善路口、通學步道與人行空間。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "黃申棟",
+      "slug": "cand-黃申棟-基隆市第2選舉區",
+      "role": "基隆市第2選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-2-7",
+          "title": "第21屆基隆市議員第2選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-22",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第2選舉區選舉公報，7號黃申棟",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/02%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%BA%8C%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "社福空間",
+              "summary": "主張活化閒置公共空間與建物，提供多功能福利服務。"
+            },
+            {
+              "topic": "居住安全",
+              "summary": "主張為老屋推動安全檢修及結構補強補助。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "李嘉濠",
+      "slug": "cand-李嘉濠-基隆市第2選舉區",
+      "role": "基隆市第2選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-2-8",
+          "title": "第21屆基隆市議員第2選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-22",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第2選舉區選舉公報，8號李嘉濠",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/02%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%BA%8C%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "數據治理",
+              "summary": "主張建立市政數據儀表板，公開各局處績效指標。"
+            },
+            {
+              "topic": "托育服務",
+              "summary": "主張全面檢視公托及親子設施，開辦特殊時段托兒服務。"
             }
           ]
         }
