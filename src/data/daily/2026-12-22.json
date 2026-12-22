@@ -3,9 +3,61 @@
   "date": "2026-12-22",
   "label": "早報",
   "publishedAt": "2026-12-22T07:04:52+08:00",
-  "updatedAt": "2026-12-22T07:04:52+08:00",
-  "cutoffAt": "2026-12-22T07:04:52+08:00",
+  "updatedAt": "2026-12-22T12:02:16+08:00",
+  "cutoffAt": "2026-12-22T12:02:16+08:00",
   "stories": [
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-22",
+      "id": "kaohsiung-dpp-speaker-coordination",
+      "region": "高雄市",
+      "shortTitle": "高雄民進黨團23日晚協調",
+      "title": "高雄民進黨團尚未敲定正副議長人選，23日晚協調不成可能投票",
+      "summary": [
+        "民進黨在高雄市議會65席中取得33席，剛好過半。現任議長康裕成已表態爭取連任，搭檔仍未確定。黨內湧言會則推派李雨庭與黨團總召江瑞鴻搭檔。",
+        "民進黨高雄市黨部已通知議員23日晚間開會。市長陳其邁22日表示，將以督導身分出席，對協商或投票決定人選都能接受。"
+      ],
+      "qualification": "若協調未果，黨團可能先進行內部投票，正式正副議長仍由市議會選出。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "自由時報",
+          "title": "綠營高雄正副議長難產 明晚協調會陳其邁將督導坐鎮",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5680069",
+          "publishedOn": "2026-12-22",
+          "reviewedAt": "2026-12-22T12:01:51+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-22",
+      "id": "changhua-speaker-cross-party-response",
+      "region": "彰化縣",
+      "shortTitle": "彰化正副議長跨黨合作提議",
+      "title": "彰化縣長當選人陳素月不排除藍綠合作，蕭景田稱由黨團決定",
+      "summary": [
+        "彰化縣議會25日改選正副議長。民進黨籍縣長當選人陳素月22日上午表示，若能促進縣府與議會合作，她樂見兩黨協商，具體方案仍待民進黨團討論。",
+        "新一屆縣議會55席中，國民黨26席、民進黨16席、無黨籍10席、民眾黨3席。國民黨縣黨部主委蕭景田回應，是否跨黨合作由黨團決定。"
+      ],
+      "qualification": "截至中午，雙方尚未公布合作方案。國民黨團預定22日下午4時協調人選。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "陳素月拋「藍綠合作」衝擊彰化議長選情 蕭景田：尊重黨團決定",
+          "url": "https://udn.com/news/story/125082/9954876",
+          "publishedOn": "2026-12-22",
+          "reviewedAt": "2026-12-22T12:01:57+08:00"
+        }
+      ]
+    },
     {
       "category": "election",
       "reminder": false,
