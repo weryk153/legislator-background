@@ -1,6 +1,6 @@
 {
   "electionYear": 2026,
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-23",
   "candidates": [
     {
       "slug": "cand-李四川-新北市",
@@ -4592,7 +4592,7 @@
           "id": "2026-keelung-gazette-mayor-3",
           "title": "第20屆基隆市長選舉公報政見選錄",
           "announcedOn": null,
-          "reviewedOn": "2026-12-21",
+          "reviewedOn": "2026-12-23",
           "source": {
             "type": "gazette",
             "title": "基隆市選委會：第20屆基隆市長選舉公報，3號謝國樑",
@@ -4603,6 +4603,18 @@
             {
               "topic": "基隆捷運與智慧科技園區",
               "summary": "主張推動基隆捷運計畫及基隆智慧科技園區。"
+            },
+            {
+              "topic": "老花眼鏡補助",
+              "summary": "主張提供長者老花眼鏡補助。"
+            },
+            {
+              "topic": "獨居長者關懷",
+              "summary": "主張加強對獨居長者的關懷。"
+            },
+            {
+              "topic": "神隊友召喚卡",
+              "summary": "主張持續發放神隊友召喚卡，並在各區提供臨時托育。"
             }
           ]
         }
@@ -10482,6 +10494,122 @@
             {
               "topic": "托育服務",
               "summary": "主張全面檢視公托及親子設施，開辦特殊時段托兒服務。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "林杏潔",
+      "slug": "cand-林杏潔-基隆市第3選舉區",
+      "role": "基隆市第3選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-3-1",
+          "title": "第21屆基隆市議員第3選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-23",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第3選舉區選舉公報，1號林杏潔",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/03%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%B8%89%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "夜間照明",
+              "summary": "盤點危險路口、通學路線及夜間照明，依風險和急迫性排定改善順序。"
+            },
+            {
+              "topic": "登山安全",
+              "summary": "改善步道安全、環境維護與巡查，改善步道設施及相關資訊。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "莊傑宇",
+      "slug": "cand-莊傑宇-基隆市第3選舉區",
+      "role": "基隆市第3選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-3-2",
+          "title": "第21屆基隆市議員第3選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-23",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第3選舉區選舉公報，2號莊傑宇",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/03%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%B8%89%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "商圈行銷",
+              "summary": "主張協助在地商家以數位行銷振興商圈。"
+            },
+            {
+              "topic": "寵物福利",
+              "summary": "爭取設置寵物友善活動空間，並提供寵物就醫補助。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "曾維祥",
+      "slug": "cand-曾維祥-基隆市第3選舉區",
+      "role": "基隆市第3選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-3-3",
+          "title": "第21屆基隆市議員第3選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-23",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第3選舉區選舉公報，3號曾維祥",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/03%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%B8%89%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "公有停車場",
+              "summary": "協調中央將位於基隆的閒置空間規劃為公有停車場，爭取合理收費並改善消防通道。"
+            },
+            {
+              "topic": "公托與幼兒園",
+              "summary": "推動增設公共托嬰中心及托育幼兒園，爭取提高非營利幼兒園與托嬰補助。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "鄭文婷",
+      "slug": "c-鄭文婷-民進黨-基隆市第03選舉區",
+      "role": "基隆市第3選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-3-4",
+          "title": "第21屆基隆市議員第3選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-23",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第3選舉區選舉公報，4號鄭文婷",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/03%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%B8%89%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "高地供水",
+              "summary": "督促市府和自來水公司合作，加速汰換老舊管線，改善高地水壓不足。"
+            },
+            {
+              "topic": "法律諮詢",
+              "summary": "擴大基層法律諮詢據點，為弱勢及勞工提供免費法律協助。"
             }
           ]
         }
