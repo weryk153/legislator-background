@@ -1,0 +1,103 @@
+{
+  "number": 42,
+  "date": "2026-12-25",
+  "label": "早報",
+  "publishedAt": "2026-12-25T07:01:19+08:00",
+  "updatedAt": "2026-12-25T07:01:19+08:00",
+  "cutoffAt": "2026-12-25T07:01:19+08:00",
+  "stories": [
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-24",
+      "id": "hualien-speaker-lin-hsu-dec24",
+      "region": "花蓮縣",
+      "shortTitle": "花蓮國民黨推林宗昆、徐子芳",
+      "title": "花蓮國民黨整合三名議長人選，推林宗昆、徐子芳搭檔",
+      "summary": [
+        "花蓮縣議員當選人林宗昆、韓林梅與吳建志原本都有意競選議長。國民黨花蓮縣黨部主委盧新榮24日表示，協調後由林宗昆參選議長、徐子芳參選副議長，黨中央已在23日通過提名。",
+        "林宗昆表示，若當選將透過協商加快重大政策與預算審議，同時維持議會獨立監督縣府的角色。民進黨團則表示，6名議員將採取一致的投票立場。"
+      ],
+      "qualification": "花蓮縣議會共33席，國民黨占14席，沒有政黨單獨過半。正副議長由議員在25日就職後選出。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "中央社",
+          "title": "花蓮國民黨整合成功　林宗昆、徐子芳角逐正副議長",
+          "url": "https://www.cna.com.tw/news/aloc/202612240294.aspx",
+          "publishedOn": "2026-12-24",
+          "reviewedAt": "2026-12-25T07:01:19+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "花蓮正副議長人選 藍整合成功…林宗昆、徐子芳搭檔",
+          "url": "https://udn.com/news/story/7328/9961219",
+          "publishedOn": "2026-12-25",
+          "reviewedAt": "2026-12-25T07:01:19+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-24",
+      "id": "changhua-deputy-speaker-li-dec24",
+      "region": "彰化縣",
+      "shortTitle": "彰化民進黨推李俊諭角逐副議長",
+      "title": "彰化副議長人選確定，民進黨推李俊諭對上國民黨張愉婕",
+      "summary": [
+        "彰化縣議會民進黨團24日下午開會，決定由縣議員李俊諭爭取副議長。黨團總召周君綾表示，議長選舉將支持國民黨籍的現任副議長許原龍，黨團成員將一致投票。",
+        "國民黨團則經內部投票，提名曾温泉與張愉婕分別競選議長、副議長。"
+      ],
+      "qualification": "民進黨團支持的議長人選與國民黨團提名人選不同，兩項選舉的結果仍待25日投票確認。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "彰化議會龍頭之爭…民進黨團支持藍營許原龍 推資深議員李俊諭搶副議長",
+          "url": "https://udn.com/news/story/7325/9960935",
+          "publishedOn": "2026-12-24",
+          "reviewedAt": "2026-12-25T07:01:19+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "藍軍鬩牆…彰化議長 綠16席撐許原龍",
+          "url": "https://udn.com/news/story/125082/9961445",
+          "publishedOn": "2026-12-25",
+          "reviewedAt": "2026-12-25T07:01:19+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "reminder": true,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-25",
+      "id": "taipei-council-vote-schedule-dec25",
+      "region": "臺北市",
+      "shortTitle": "臺北市議會上午分兩場投票",
+      "title": "臺北市議會預計上午10時45分選議長、11時25分選副議長",
+      "summary": [
+        "據聯合報報導，臺北市議會25日上午將先後舉行議長與副議長選舉。國民黨與民眾黨都支持陳炳甫競選議長，副議長則分別支持葉林傳及張志豪。"
+      ],
+      "qualification": "以上是預定投票時間，實際進度以議會當天議程為準。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "雙北攻防…藍白共挺議長 副手各推人馬",
+          "url": "https://udn.com/news/story/125082/9961433",
+          "publishedOn": "2026-12-25",
+          "reviewedAt": "2026-12-25T07:01:19+08:00"
+        }
+      ]
+    }
+  ]
+}
