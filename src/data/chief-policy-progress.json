@@ -988,19 +988,23 @@
   {
     "policyId": "mayor-lienchiang-2026-08-31-1-news",
     "topic": "人才培育與智慧服務",
-    "status": "馬祖已有公車動態查詢服務",
-    "summary": "連江縣公車處曾說明已委託建置南、北竿智慧站牌及即時到站資訊。目前可由馬祖公車動態系統查詢路線。這項選前服務可作為追蹤智慧島嶼政見的起點。",
-    "next": "新任期將新增哪些服務？人才培育計畫、經費與服務使用量何時公布？",
-    "sourceTitle": "連江縣公車處｜網站及公車站牌更新說明",
-    "sourceUrl": "https://www.matsu-news.gov.tw/news/article/225081",
+    "status": "議會通過智慧樞紐規劃費500萬元墊付案",
+    "summary": "縣議會通過縣府交通旅遊局第62案，規劃費由中央補助450萬元、縣配合50萬元，提案列明將納入2026年度追加減預算。依經濟部產業發展署2025年12月2日函辦理，範圍包括交通與觀光智慧桿示範區構想及招商模式。這筆選前規劃費不代表設施已建成。馬祖另已有公車動態查詢服務。",
+    "next": "示範區選址、招商及後續建設預算是否公布？人才培育另有哪些經費及成果？",
+    "sourceTitle": "連江縣議會｜第8屆第7次定期會第62案智慧樞紐規劃經費（PDF第355頁）",
+    "sourceUrl": "https://www.mtcc.gov.tw/upload/f-20261020120001.pdf#page=355",
     "additionalSources": [
+      {
+        "title": "連江縣公車處｜網站及公車站牌更新說明",
+        "url": "https://www.matsu-news.gov.tw/news/article/225081"
+      },
       {
         "title": "馬祖公車｜公車動態資訊系統",
         "url": "https://www.matsuebus.tw/index.html"
       }
     ],
-    "reviewedOn": "2026-12-08",
-    "updatedAt": "2026-12-08T17:13:51+08:00"
+    "reviewedOn": "2026-12-24",
+    "updatedAt": "2026-12-24T16:57:38+08:00"
   },
   {
     "policyId": "2026-ho-hsinchun-forum-1117",
@@ -1526,5 +1530,16 @@
     "sourceUrl": "https://www.klcg.gov.tw/tw/klcg1/3168-311699.html",
     "reviewedOn": "2026-12-23",
     "updatedAt": "2026-12-23T16:58:36+08:00"
+  },
+  {
+    "policyId": "2026-lienchiang-gazette-mayor-1",
+    "topic": "行政組織精簡",
+    "status": "縣長答詢同意啟動檢討，調整方案待查",
+    "summary": "2026年6月11日，曹以標議員質詢縣府人力配置。王忠銘答覆願在當年啟動全縣組織檢討，涉及員額和職等配置，估計從討論到中央核定至少需半年。這是選前答詢，尚無法據此確認送審或核定日期。",
+    "next": "哪些單位將整併？員額、職等和服務窗口如何調整？縣府是否已送審？",
+    "sourceTitle": "連江縣議會｜第8屆第7次定期會曹以標質詢與王忠銘答覆（PDF第219至220頁）",
+    "sourceUrl": "https://www.mtcc.gov.tw/upload/f-20261020120001.pdf#page=219",
+    "reviewedOn": "2026-12-24",
+    "updatedAt": "2026-12-24T16:57:38+08:00"
   }
 ]

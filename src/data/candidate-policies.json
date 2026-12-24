@@ -1,6 +1,6 @@
 {
   "electionYear": 2026,
-  "updatedOn": "2026-12-23",
+  "updatedOn": "2026-12-24",
   "candidates": [
     {
       "slug": "cand-李四川-新北市",
@@ -2851,7 +2851,7 @@
           "id": "2026-lienchiang-gazette-mayor-1",
           "title": "第9屆連江縣縣長選舉公報政見選錄",
           "announcedOn": null,
-          "reviewedOn": "2026-12-22",
+          "reviewedOn": "2026-12-24",
           "source": {
             "type": "gazette",
             "title": "連江縣選委會：第9屆縣長選舉公報，1號王忠銘",
@@ -2882,6 +2882,10 @@
             {
               "topic": "人工生育補助",
               "summary": "主張修改生育補助辦法，提高人工生育補助金額。"
+            },
+            {
+              "topic": "行政組織精簡",
+              "summary": "主張精簡行政組織，提升公務服務與行政效率。"
             }
           ]
         }
@@ -6441,6 +6445,28 @@
             {
               "topic": "觀光與會展",
               "summary": "提出山海一線的基隆大縱走、24小時郵輪經濟圈，以及地標建築與會展經濟。"
+            }
+          ]
+        },
+        {
+          "id": "2026-keelung-gazette-district-4-9",
+          "title": "第21屆基隆市議員第4選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-24",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第4選舉區選舉公報，9號呂承祐",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/04%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E5%9B%9B%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "無障礙環境",
+              "summary": "主張將無障礙空間覆蓋率提高到50%，改善人行道與騎樓通行。"
+            },
+            {
+              "topic": "山城通行",
+              "summary": "主張在太平國小設置戶外有蓋電扶梯，並增設步道照明、改善坡地安全。"
             }
           ]
         }
@@ -10610,6 +10636,238 @@
             {
               "topic": "法律諮詢",
               "summary": "擴大基層法律諮詢據點，為弱勢及勞工提供免費法律協助。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "莊敬聖",
+      "slug": "cand-莊敬聖-基隆市第4選舉區",
+      "role": "基隆市第4選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-4-1",
+          "title": "第21屆基隆市議員第4選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-24",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第4選舉區選舉公報，1號莊敬聖",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/04%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E5%9B%9B%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "西岸纜車",
+              "summary": "主張推動西岸纜車計畫，串聯山海景點。"
+            },
+            {
+              "topic": "港區分流",
+              "summary": "主張仙洞三里港區的貨車與一般車輛分道行駛。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "宋瑋莉",
+      "slug": "c-宋瑋莉-國民黨-基隆市第04選舉區",
+      "role": "基隆市第4選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-4-2",
+          "title": "第21屆基隆市議員第4選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-24",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第4選舉區選舉公報，2號宋瑋莉",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/04%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E5%9B%9B%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "公共停車場",
+              "summary": "爭取在大慶大城社區設公共停車場。"
+            },
+            {
+              "topic": "邊坡安全",
+              "summary": "主張加強山坡地水土保持與邊坡監測，降低土石滑落風險。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "郭美秀",
+      "slug": "c-郭美秀-親民黨-基隆市第04選舉區",
+      "role": "基隆市第4選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-4-3",
+          "title": "第21屆基隆市議員第4選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-24",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第4選舉區選舉公報，3號郭美秀",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/04%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E5%9B%9B%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "免費營養午餐",
+              "summary": "主張設置中央廚房，爭取讓十二年國教學生和65歲以上長者享有免費營養午餐。"
+            },
+            {
+              "topic": "公園設施",
+              "summary": "主張在中山區興建運動公園。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "吳巧瀅",
+      "slug": "cand-吳巧瀅-基隆市第4選舉區",
+      "role": "基隆市第4選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-4-4",
+          "title": "第21屆基隆市議員第4選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-24",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第4選舉區選舉公報，4號吳巧瀅",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/04%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E5%9B%9B%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "尖峰通勤",
+              "summary": "優先爭取1813D尖峰加班，縮短大竿林、德育護專等站的候車時間。"
+            },
+            {
+              "topic": "寵物友善",
+              "summary": "推動寵物散步空間、寵物公園及健檢。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "林祐德",
+      "slug": "cand-林祐德-基隆市第4選舉區",
+      "role": "基隆市第4選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-4-5",
+          "title": "第21屆基隆市議員第4選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-24",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第4選舉區選舉公報，5號林祐德",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/04%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E5%9B%9B%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "公車人力",
+              "summary": "主張提高公車駕駛薪資與福利。"
+            },
+            {
+              "topic": "社區照顧",
+              "summary": "爭取增加關懷據點經費，擴充復康巴士服務。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "李昀靜",
+      "slug": "cand-李昀靜-基隆市第4選舉區",
+      "role": "基隆市第4選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-4-6",
+          "title": "第21屆基隆市議員第4選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-24",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第4選舉區選舉公報，6號李昀靜",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/04%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E5%9B%9B%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "孕婦疫苗",
+              "summary": "爭取補助孕婦接種RSV及百日咳疫苗。"
+            },
+            {
+              "topic": "假日托育",
+              "summary": "爭取擴增假日夜間托育服務。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "許孟修",
+      "slug": "cand-許孟修-基隆市第4選舉區",
+      "role": "基隆市第4選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-4-7",
+          "title": "第21屆基隆市議員第4選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-24",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第4選舉區選舉公報，7號許孟修",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/04%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E5%9B%9B%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "弱勢服務",
+              "summary": "主張建立弱勢、獨居及急難家庭的服務轉介機制。"
+            },
+            {
+              "topic": "建設追蹤",
+              "summary": "主張建立中山建設問題清單，持續追蹤居民反映的事項。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "施偉政",
+      "slug": "c-施偉政-民進黨-基隆市第04選舉區",
+      "role": "基隆市第4選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-4-8",
+          "title": "第21屆基隆市議員第4選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-24",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第4選舉區選舉公報，8號施偉政",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/04%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E5%9B%9B%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "立體停車場",
+              "summary": "主張中山消防分隊新建時合併興建立體停車場。"
+            },
+            {
+              "topic": "公園廁所",
+              "summary": "主張市府先在所轄公園布建水電管線，再爭取興建公廁。"
             }
           ]
         }
