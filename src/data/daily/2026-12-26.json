@@ -1,0 +1,78 @@
+{
+  "number": 43,
+  "date": "2026-12-26",
+  "label": "早報",
+  "publishedAt": "2026-12-26T07:02:15+08:00",
+  "updatedAt": "2026-12-26T07:02:15+08:00",
+  "cutoffAt": "2026-12-26T07:02:15+08:00",
+  "stories": [
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-25",
+      "id": "council-speakers-four-split-pairs-dec25",
+      "region": "全國",
+      "shortTitle": "四縣市正副議長黨籍不同",
+      "title": "22縣市正副議長選舉，彰化、宜蘭、新竹市與澎湖出現跨黨籍組合",
+      "summary": [
+        "聯合報26日彙整前一天的議會改選結果。22席議長中，國民黨取得14席、民進黨3席、無黨籍5席。副議長則是國民黨12席、民進黨5席、無黨籍5席。",
+        "逐一比對當選名單，彰化縣與宜蘭縣都由國民黨籍議長搭配民進黨籍副議長。新竹市選出國民黨籍議長許修睿和無黨籍副議長吳國寶，澎湖縣則選出無黨籍議長藍凱元和國民黨籍副議長許國政。"
+      ],
+      "qualification": "依投票當日的黨籍分組。議長、副議長分開投票，兩人黨籍不同也可能是各自競選的結果。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "議會龍頭之爭…綠乘隙而入 藍僅獲14席議長",
+          "url": "https://udn.com/news/story/125082/9962902",
+          "publishedOn": "2026-12-26",
+          "reviewedAt": "2026-12-26T07:02:15+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "中央社",
+          "title": "議長副議長選舉　全台縣市當選名單一次看",
+          "url": "https://www.cna.com.tw/news/aipl/202612255002.aspx",
+          "publishedOn": "2026-12-25",
+          "reviewedAt": "2026-12-26T07:02:15+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-25",
+      "id": "first-term-deputy-speakers-dec25",
+      "region": "雲林縣、嘉義市、屏東縣",
+      "shortTitle": "三地新科議員當選副議長",
+      "title": "雲林、嘉義市、屏東選出新科議員當副議長，雲林沈昱霆年僅30歲",
+      "summary": [
+        "聯合報26日報導，雲林縣無黨籍議員沈昱霆在25日的副議長選舉拿到30票，民進黨江文登拿到14票。沈昱霆成為雲林縣議會歷來最年輕的副議長。",
+        "同樣首次當選議員就獲選副議長的，還有嘉義市無黨籍的洪斐昭和屏東縣國民黨籍的周芸均。嘉義市議會共23席，洪斐昭獲跨黨派支持，以20票當選。"
+      ],
+      "qualification": "上述票數來自縣市議員互選副議長的投票。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "新科副議長亮點！雲林30歲沈昱霆歷屆最年輕 屏東周典論女兒守戰就選上",
+          "url": "https://udn.com/news/story/6656/9962878",
+          "publishedOn": "2026-12-26",
+          "reviewedAt": "2026-12-26T07:02:15+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "中央社",
+          "title": "議長副議長選舉　全台縣市當選名單一次看",
+          "url": "https://www.cna.com.tw/news/aipl/202612255002.aspx",
+          "publishedOn": "2026-12-25",
+          "reviewedAt": "2026-12-26T07:02:15+08:00"
+        }
+      ]
+    }
+  ]
+}
