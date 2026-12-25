@@ -3,24 +3,24 @@
   "date": "2026-12-25",
   "label": "早報",
   "publishedAt": "2026-12-25T07:01:19+08:00",
-  "updatedAt": "2026-12-25T07:01:19+08:00",
-  "cutoffAt": "2026-12-25T07:01:19+08:00",
+  "updatedAt": "2026-12-25T12:01:35+08:00",
+  "cutoffAt": "2026-12-25T12:01:35+08:00",
   "stories": [
     {
       "category": "election",
       "reminder": false,
       "people": [],
       "positions": [],
-      "eventOn": "2026-12-24",
+      "eventOn": "2026-12-25",
       "id": "hualien-speaker-lin-hsu-dec24",
       "region": "花蓮縣",
-      "shortTitle": "花蓮國民黨推林宗昆、徐子芳",
-      "title": "花蓮國民黨整合三名議長人選，推林宗昆、徐子芳搭檔",
+      "shortTitle": "花蓮林宗昆、徐子芳各獲24票",
+      "title": "花蓮縣議會選出林宗昆、徐子芳，兩人各以24票當選正副議長",
       "summary": [
-        "花蓮縣議員當選人林宗昆、韓林梅與吳建志原本都有意競選議長。國民黨花蓮縣黨部主委盧新榮24日表示，協調後由林宗昆參選議長、徐子芳參選副議長，黨中央已在23日通過提名。",
-        "林宗昆表示，若當選將透過協商加快重大政策與預算審議，同時維持議會獨立監督縣府的角色。民進黨團則表示，6名議員將採取一致的投票立場。"
+        "花蓮縣議會25日上午改選，國民黨提名的林宗昆當選議長、徐子芳當選副議長。兩人除了獲得黨內14席支持，也獲多名無黨籍議員投票支持。",
+        "花蓮縣議員當選人林宗昆、韓林梅與吳建志原本都有意競選議長。國民黨花蓮縣黨部主委盧新榮24日表示，協調後由林宗昆參選議長、徐子芳參選副議長，黨中央已在23日通過提名。"
       ],
-      "qualification": "花蓮縣議會共33席，國民黨占14席，沒有政黨單獨過半。正副議長由議員在25日就職後選出。",
+      "qualification": "兩人各自取得24票，分別在議長與副議長選舉過半。",
       "sources": [
         {
           "kind": "news",
@@ -37,6 +37,14 @@
           "url": "https://udn.com/news/story/7328/9961219",
           "publishedOn": "2026-12-25",
           "reviewedAt": "2026-12-25T07:01:19+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "無懸念！花蓮正副議長選舉 國民黨林宗昆、徐子芳當選",
+          "url": "https://udn.com/news/story/125082/9961915",
+          "publishedOn": "2026-12-25",
+          "reviewedAt": "2026-12-25T12:01:35+08:00"
         }
       ]
     },
@@ -45,16 +53,16 @@
       "reminder": false,
       "people": [],
       "positions": [],
-      "eventOn": "2026-12-24",
+      "eventOn": "2026-12-25",
       "id": "changhua-deputy-speaker-li-dec24",
       "region": "彰化縣",
-      "shortTitle": "彰化民進黨推李俊諭角逐副議長",
-      "title": "彰化副議長人選確定，民進黨推李俊諭對上國民黨張愉婕",
+      "shortTitle": "許原龍31票當選彰化縣議長",
+      "title": "彰化縣議長選舉，許原龍以31票勝過曾温泉的19票",
       "summary": [
-        "彰化縣議會民進黨團24日下午開會，決定由縣議員李俊諭爭取副議長。黨團總召周君綾表示，議長選舉將支持國民黨籍的現任副議長許原龍，黨團成員將一致投票。",
-        "國民黨團則經內部投票，提名曾温泉與張愉婕分別競選議長、副議長。"
+        "彰化縣議會25日有53名議員出席。獲民進黨團支持的國民黨籍原副議長許原龍首輪過半，當選議長。國民黨團提名的曾温泉獲19票，吳韋達與蘇智弦各1票，另有1張無效票。",
+        "副議長選舉方面，民進黨團24日推派李俊諭，國民黨團提名張愉婕。"
       ],
-      "qualification": "民進黨團支持的議長人選與國民黨團提名人選不同，兩項選舉的結果仍待25日投票確認。",
+      "qualification": "31票是議長選舉的得票數，副議長另行投票。",
       "sources": [
         {
           "kind": "news",
@@ -71,23 +79,39 @@
           "url": "https://udn.com/news/story/125082/9961445",
           "publishedOn": "2026-12-25",
           "reviewedAt": "2026-12-25T07:01:19+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "影／許原龍拿31票過半勝出拿下彰化議長 謝家失議會龍頭",
+          "url": "https://udn.com/news/story/125082/9961883",
+          "publishedOn": "2026-12-25",
+          "reviewedAt": "2026-12-25T12:01:35+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "自由時報",
+          "title": "民進黨助攻！國民黨許原龍31票奪得彰化縣議長、擊敗藍營提名的曾温泉",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5683499",
+          "publishedOn": "2026-12-25",
+          "reviewedAt": "2026-12-25T12:01:35+08:00"
         }
       ]
     },
     {
       "category": "election",
-      "reminder": true,
+      "reminder": false,
       "people": [],
       "positions": [],
       "eventOn": "2026-12-25",
       "id": "taipei-council-vote-schedule-dec25",
       "region": "臺北市",
-      "shortTitle": "臺北市議會上午分兩場投票",
-      "title": "臺北市議會預計上午10時45分選議長、11時25分選副議長",
+      "shortTitle": "陳炳甫36票當選臺北市議長",
+      "title": "臺北市議長選舉，陳炳甫首輪獲36票、劉耀仁24票",
       "summary": [
-        "據聯合報報導，臺北市議會25日上午將先後舉行議長與副議長選舉。國民黨與民眾黨都支持陳炳甫競選議長，副議長則分別支持葉林傳及張志豪。"
+        "臺北市議會25日上午舉行記名投票，60張議長選票全數有效。國民黨陳炳甫獲國民黨27票、民眾黨6票、新黨1票及無黨籍2票，首輪當選。民進黨劉耀仁獲24票。"
       ],
-      "qualification": "以上是預定投票時間，實際進度以議會當天議程為準。",
+      "qualification": "副議長選舉由國民黨、民進黨、民眾黨分別推派葉林傳、洪健益與張志豪，議長選舉的支持組合不一定延續。",
       "sources": [
         {
           "kind": "news",
@@ -96,8 +120,133 @@
           "url": "https://udn.com/news/story/125082/9961433",
           "publishedOn": "2026-12-25",
           "reviewedAt": "2026-12-25T07:01:19+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "北市議長選舉「藍白合」國民黨陳炳甫36票「首輪即過半」當選議長",
+          "url": "https://udn.com/news/story/125082/9961907",
+          "publishedOn": "2026-12-25",
+          "reviewedAt": "2026-12-25T12:01:35+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "自由時報",
+          "title": "台北市議長選舉 國民黨陳炳甫36票當選",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5683490",
+          "publishedOn": "2026-12-25",
+          "reviewedAt": "2026-12-25T12:01:35+08:00"
         }
       ]
+    },
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-25",
+      "id": "hsinchu-city-speaker-dec25",
+      "region": "新竹市",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "竹市議會藍白合破局？許修睿連任議長 吳國寶1票險勝陳慶齡",
+          "url": "https://udn.com/news/story/125082/9961965",
+          "publishedOn": "2026-12-25",
+          "reviewedAt": "2026-12-25T12:01:35+08:00"
+        }
+      ],
+      "shortTitle": "吳國寶一票之差當選副議長",
+      "title": "新竹市許修睿連任議長，吳國寶一票勝出後承諾推動預算協商直播",
+      "summary": [
+        "新竹市議會25日改選，國民黨許修睿以21票連任議長，陳建名獲11票、林彥甫3票。副議長由無黨籍吳國寶以18票當選，僅比國民黨陳慶齡多1票。",
+        "吳國寶表示，將推動直播黨團預算協商，也支持林彥甫提出的改革，把議員提案所需的連署人數降到2人。"
+      ],
+      "qualification": "兩項改革是吳國寶當選後提出的承諾，實施方式及時間仍待確認。"
+    },
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-25",
+      "id": "kaohsiung-speaker-result-dec25",
+      "region": "高雄市",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "自由時報",
+          "title": "民進黨奪高雄正副議長　康裕成張勝富首輪投票皆過半",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5683520",
+          "publishedOn": "2026-12-25",
+          "reviewedAt": "2026-12-25T12:01:35+08:00"
+        }
+      ],
+      "shortTitle": "康裕成連任，張勝富當選副議長",
+      "title": "高雄市正副議長首輪出爐，康裕成、張勝富各拿39票",
+      "summary": [
+        "高雄市議會25日兩場選舉都以39票對26票分出勝負。民進黨康裕成擊敗國民黨陳麗娜，連任議長。副議長則由民進黨張勝富勝過國民黨蔡金晏。"
+      ],
+      "qualification": "兩場選舉均有65票，當選人都在首輪取得過半支持。"
+    },
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-25",
+      "id": "pingtung-speaker-result-dec25",
+      "region": "屏東縣",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "自由時報",
+          "title": "屏縣正副議長選舉國民黨勝出 盧文瑞、周芸均當選",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5683475",
+          "publishedOn": "2026-12-25",
+          "reviewedAt": "2026-12-25T12:01:35+08:00"
+        }
+      ],
+      "shortTitle": "盧文瑞、周芸均當選正副議長",
+      "title": "屏東縣前副議長盧文瑞獲31票當選議長，周芸均32票當選副議長",
+      "summary": [
+        "屏東縣議會25日改選，國民黨提名的盧文瑞、周芸均分別拿下正副議長。民進黨提名的議長人選李世斌、副議長人選羅平道各獲16票。"
+      ],
+      "qualification": "全縣55席議員中，54人出席並參與投票。"
+    },
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-25",
+      "id": "kinmen-speaker-result-dec25",
+      "region": "金門縣",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "自由時報",
+          "title": "金門議長首輪揭曉！洪若珊12票當選 前議長洪允典未投票",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5683471",
+          "publishedOn": "2026-12-25",
+          "reviewedAt": "2026-12-25T12:01:35+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "金門議長選舉大爆冷！洪若珊橫掃12票出線 洪允典未投票、3議員缺席",
+          "url": "https://udn.com/news/story/125082/9961913",
+          "publishedOn": "2026-12-25",
+          "reviewedAt": "2026-12-25T12:01:35+08:00"
+        }
+      ],
+      "shortTitle": "洪若珊首輪當選金門縣議長",
+      "title": "金門縣議長選舉，前烈嶼鄉長洪若珊獲12票當選",
+      "summary": [
+        "金門縣議會25日選出第9屆議長。首次當選縣議員的洪若珊首輪取得12票，其餘3票由蔡其雍、董森堡與陳麒翔各得1票。"
+      ],
+      "qualification": "19席議員中有16人出席，前議長洪允典未領票，實際投票15人。"
     }
   ]
 }
