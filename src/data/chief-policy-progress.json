@@ -1541,5 +1541,50 @@
     "sourceUrl": "https://www.mtcc.gov.tw/upload/f-20261020120001.pdf#page=219",
     "reviewedOn": "2026-12-24",
     "updatedAt": "2026-12-24T16:57:38+08:00"
+  },
+  {
+    "policyId": "2026-keelung-gazette-mayor-3",
+    "topic": "免費營養午餐",
+    "status": "公立國中小已實施，次年補助編列4.23億元",
+    "summary": "基隆市教育處長12月16日表示，公立國中小自115學年度起已實施免費營養午餐。市府8月27日公布的2027年度預算說明，列出各項免費午餐補助合計4.23億元。這是新任期前的編列數，實際支出仍待核對。",
+    "next": "議會審定金額、每餐補助及受益學生人數各是多少？",
+    "sourceTitle": "基隆市政府｜115學年度家長會長授證典禮教育處說明",
+    "sourceUrl": "https://www.klcg.gov.tw/tw/development/2631-325711.html",
+    "additionalSources": [
+      {
+        "title": "基隆市政府｜116年度主要預算編列說明",
+        "url": "https://www.klcg.gov.tw/tw/development/2631-321556.html"
+      }
+    ],
+    "reviewedOn": "2026-12-25",
+    "updatedAt": "2026-12-25T17:01:33+08:00"
+  },
+  {
+    "policyId": "2026-keelung-gazette-mayor-3",
+    "topic": "幼兒延長照顧",
+    "status": "市立幼兒園自2024年起全面開辦",
+    "summary": "市府2026年5月6日向議會報告，市立幼兒園自2024年起均開辦延長照顧，每小時35元，寒暑假加托每月2,000元或每日120元。這是新任期前的收費標準。",
+    "next": "新任期各園服務時段、收費和加置人力有何變化？",
+    "sourceTitle": "基隆市政府｜市長施政總報告（PDF第78頁）",
+    "sourceUrl": "https://www.klcg.gov.tw/wSite/public/Attachment/01704/f1777860999910.pdf#page=78",
+    "reviewedOn": "2026-12-25",
+    "updatedAt": "2026-12-25T17:01:33+08:00"
+  },
+  {
+    "policyId": "2026-keelung-gazette-mayor-3",
+    "topic": "電動公車汰換",
+    "status": "選前已簽約採購30輛電動公車",
+    "summary": "市府2026年5月6日向議會報告，前一年12月底簽約採購30輛低地板電動大客車，八斗子、暖暖及太白莊三處場站整建和充電工程於4月2日決標。市府8月27日另公布2027年度汰換及場站整備編列1.75億元，仍須核對審定與執行數。",
+    "next": "已驗收並實際營運幾輛？三處場站何時啟用？還有多少老舊車輛待換？",
+    "sourceTitle": "基隆市政府｜市長施政總報告（PDF第54頁）",
+    "sourceUrl": "https://www.klcg.gov.tw/wSite/public/Attachment/01704/f1777860999910.pdf#page=54",
+    "additionalSources": [
+      {
+        "title": "基隆市政府｜116年度主要預算編列說明",
+        "url": "https://www.klcg.gov.tw/tw/development/2631-321556.html"
+      }
+    ],
+    "reviewedOn": "2026-12-25",
+    "updatedAt": "2026-12-25T17:01:33+08:00"
   }
 ]

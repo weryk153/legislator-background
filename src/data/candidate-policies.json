@@ -1,6 +1,6 @@
 {
   "electionYear": 2026,
-  "updatedOn": "2026-12-24",
+  "updatedOn": "2026-12-25",
   "candidates": [
     {
       "slug": "cand-李四川-新北市",
@@ -4596,7 +4596,7 @@
           "id": "2026-keelung-gazette-mayor-3",
           "title": "第20屆基隆市長選舉公報政見選錄",
           "announcedOn": null,
-          "reviewedOn": "2026-12-23",
+          "reviewedOn": "2026-12-25",
           "source": {
             "type": "gazette",
             "title": "基隆市選委會：第20屆基隆市長選舉公報，3號謝國樑",
@@ -4619,6 +4619,18 @@
             {
               "topic": "神隊友召喚卡",
               "summary": "主張持續發放神隊友召喚卡，並在各區提供臨時托育。"
+            },
+            {
+              "topic": "免費營養午餐",
+              "summary": "主張持續提供免費營養午餐。"
+            },
+            {
+              "topic": "幼兒延長照顧",
+              "summary": "主張持續推動幼兒延長照顧服務。"
+            },
+            {
+              "topic": "電動公車汰換",
+              "summary": "主張將老舊公車全面汰換為電動公車。"
             }
           ]
         }
@@ -5858,6 +5870,28 @@
               "summary": "提出移除人行道障礙、改善通學減速設施及防滑水溝蓋，調整公車扶手高度，並活化閒置空間增加停車位。"
             }
           ]
+        },
+        {
+          "id": "2026-keelung-gazette-district-5-2",
+          "title": "第21屆基隆市議員第5選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-25",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第5選舉區選舉公報，2號黃舒琳",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/05%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%BA%94%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "菸害防制",
+              "summary": "主張在吸菸熱點設置菸蒂盒。"
+            },
+            {
+              "topic": "敬老卡健檢",
+              "summary": "主張長者定期接受肌少症、失智及吞嚥篩檢可累積敬老卡點數。"
+            }
+          ]
         }
       ]
     },
@@ -6500,6 +6534,28 @@
             {
               "topic": "招商與就業",
               "summary": "要求市府提出招商獎勵及補助機制，引進低耗能、可長期發展的產業進駐安樂區，增加在地就業。"
+            }
+          ]
+        },
+        {
+          "id": "2026-keelung-gazette-district-5-7",
+          "title": "第21屆基隆市議員第5選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-25",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第5選舉區選舉公報，7號李文耀",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/05%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%BA%94%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "尖峰調撥車道",
+              "summary": "研議拆除基金一路至基金三路中央分隔島，推動尖峰時段調撥車道。"
+            },
+            {
+              "topic": "長者生活專線",
+              "summary": "主張設立生活服務專線並串聯社區接駁，協助長者處理日常需求。"
             }
           ]
         }
@@ -10868,6 +10924,296 @@
             {
               "topic": "公園廁所",
               "summary": "主張市府先在所轄公園布建水電管線，再爭取興建公廁。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "黃忠賢",
+      "slug": "cand-黃忠賢-基隆市第5選舉區",
+      "role": "基隆市第5選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-5-1",
+          "title": "第21屆基隆市議員第5選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-25",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第5選舉區選舉公報，1號黃忠賢",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/05%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%BA%94%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "教育資源",
+              "summary": "爭取教育資源並改善校園環境。"
+            },
+            {
+              "topic": "社區治安",
+              "summary": "爭取基層警消資源，強化社區治安及緊急救護。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "吳程澤",
+      "slug": "cand-吳程澤-基隆市第5選舉區",
+      "role": "基隆市第5選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-5-3",
+          "title": "第21屆基隆市議員第5選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-25",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第5選舉區選舉公報，3號吳程澤",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/05%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%BA%94%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "通勤監測",
+              "summary": "主張建立公車及國道客運準點率監控機制。"
+            },
+            {
+              "topic": "防洪預警",
+              "summary": "盤點易淹水地點，推動分散式滯洪及智慧水情預警。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "秦鉦",
+      "slug": "c-秦鉦-國民黨-基隆市第05選舉區",
+      "role": "基隆市第5選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-5-4",
+          "title": "第21屆基隆市議員第5選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-25",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第5選舉區選舉公報，4號秦鉦",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/05%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%BA%94%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "休閒空間",
+              "summary": "主張興建多元福利休閒園區。"
+            },
+            {
+              "topic": "轉運站",
+              "summary": "主張規劃大八堵綜合轉運站。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "劉韋巡",
+      "slug": "cand-劉韋巡-基隆市第5選舉區",
+      "role": "基隆市第5選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-5-5",
+          "title": "第21屆基隆市議員第5選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-25",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第5選舉區選舉公報，5號劉韋巡",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/05%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%BA%94%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "社區接駁",
+              "summary": "主張以小型公車及社區接駁服務交通不便地區。"
+            },
+            {
+              "topic": "供水改善",
+              "summary": "推動老舊社區改善及老舊自來水管線汰換。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "張之豪",
+      "slug": "c-張之豪-民進黨-基隆市第05選舉區",
+      "role": "基隆市第5選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-5-6",
+          "title": "第21屆基隆市議員第5選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-25",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第5選舉區選舉公報，6號張之豪",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/05%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%BA%94%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "公園設施",
+              "summary": "主張監督公園建設，爭取結合親子、長照與里民活動的公共空間。"
+            },
+            {
+              "topic": "大眾運輸",
+              "summary": "主張推動公車路線與捷運接軌。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "張家馨",
+      "slug": "cand-張家馨-基隆市第5選舉區",
+      "role": "基隆市第5選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-5-8",
+          "title": "第21屆基隆市議員第5選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-25",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第5選舉區選舉公報，8號張家馨",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/05%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%BA%94%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "臨時托育",
+              "summary": "主張盤點閒置空間提供親子及臨時托育服務。"
+            },
+            {
+              "topic": "通勤客運",
+              "summary": "爭取客運尖峰增班及國家新城路廊改善。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "吳驊珈",
+      "slug": "c-吳驊珈-民進黨-基隆市第05選舉區",
+      "role": "基隆市第5選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-5-9",
+          "title": "第21屆基隆市議員第5選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-25",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第5選舉區選舉公報，9號吳驊珈",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/05%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%BA%94%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "情人湖周邊再生",
+              "summary": "主張推動情人湖周邊再生計畫。"
+            },
+            {
+              "topic": "寵物空間",
+              "summary": "主張設置寵物友善公園。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "黃永翔",
+      "slug": "cand-黃永翔-基隆市第5選舉區",
+      "role": "基隆市第5選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-5-10",
+          "title": "第21屆基隆市議員第5選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-25",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第5選舉區選舉公報，10號黃永翔",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/05%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%BA%94%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "防洪治水",
+              "summary": "追蹤大武崙棒球場滯洪工程，推動休憩、停車與滯洪複合使用。"
+            },
+            {
+              "topic": "職能治療",
+              "summary": "爭取增加國中階段職能治療時數和資源。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "俞叁發",
+      "slug": "c-俞叁發-國民黨-基隆市第05選舉區",
+      "role": "基隆市第5選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-5-11",
+          "title": "第21屆基隆市議員第5選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-25",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第5選舉區選舉公報，11號俞叁發",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/05%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%BA%94%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "安樂國小",
+              "summary": "主張監督安樂國小校園改建及大型停車場進度。"
+            },
+            {
+              "topic": "大武崙棒球場",
+              "summary": "持續監督大武崙棒球場滯洪池及停車場建設。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "鄭愷玲",
+      "slug": "c-鄭愷玲-國民黨-基隆市第05選舉區",
+      "role": "基隆市第5選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-5-12",
+          "title": "第21屆基隆市議員第5選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-25",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第5選舉區選舉公報，12號鄭愷玲",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/05%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%BA%94%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "捷運安樂",
+              "summary": "反對廢鐵路換捷運，主張捷運延伸至安樂。"
+            },
+            {
+              "topic": "停車空間",
+              "summary": "主張活化閒置空間增設停車場。"
             }
           ]
         }
