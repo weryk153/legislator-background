@@ -3,8 +3,8 @@
   "date": "2026-12-26",
   "label": "早報",
   "publishedAt": "2026-12-26T07:02:15+08:00",
-  "updatedAt": "2026-12-26T07:02:15+08:00",
-  "cutoffAt": "2026-12-26T07:02:15+08:00",
+  "updatedAt": "2026-12-26T11:58:28+08:00",
+  "cutoffAt": "2026-12-26T11:58:28+08:00",
   "stories": [
     {
       "category": "election",
@@ -71,6 +71,40 @@
           "url": "https://www.cna.com.tw/news/aipl/202612255002.aspx",
           "publishedOn": "2026-12-25",
           "reviewedAt": "2026-12-26T07:02:15+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-26",
+      "id": "keelung-speaker-caucus-vote-dec26",
+      "region": "基隆市",
+      "shortTitle": "基隆議長改選，鄭文婷說明轉向",
+      "title": "基隆議長改選前黨團改支持藍敏煌，鄭文婷說投票當天早上才接獲通知",
+      "summary": [
+        "民進黨基隆市議會黨團原推鄭文婷、施偉政競選正副議長。鄭文婷26日表示，她在25日上午才得知黨團決定支持無黨籍的藍敏煌、蔡旺璉，理解並同意這項決定。兩人隨後分別當選議長、副議長。",
+        "市議員陳宜在議長選舉投給國民黨提名的連恩典，副議長投給自己，並於25日宣布退出民進黨。她表示，黨團支持的人選未獲她認同。鄭文婷26日也要求市黨部檢討議員選舉期間的輔選安排。"
+      ],
+      "qualification": "民進黨基隆市黨部主委林明智表示，黨部將在下週召開臨時執委會及評委會處理陳宜的投票爭議。是否開除黨籍仍待會議決議。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "自由時報",
+          "title": "基隆議長選舉綠營餘波蕩漾 鄭文婷：不該把黨籍議員當成衛生紙用過就丟",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5684247",
+          "publishedOn": "2026-12-26",
+          "reviewedAt": "2026-12-26T11:58:28+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "基隆議長綠陳宜跑票退黨 鄭文婷嗆：黨不應把議員當成衛生紙用過就丟",
+          "url": "https://udn.com/news/story/125082/9963129",
+          "publishedOn": "2026-12-26",
+          "reviewedAt": "2026-12-26T11:58:28+08:00"
         }
       ]
     }
