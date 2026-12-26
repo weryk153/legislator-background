@@ -121,7 +121,7 @@ const jsonLd = [
 ---
 
 <Base title="2026 九合一開票、候選人查詢與政見比較｜政治人物背景資料庫"
-      description="查看 2026 縣市長與議員開票進度、各候選人得票及中選會計票時間。勾選同縣市兩位首長候選人比較已收錄政見，附原始來源，並提供選區地圖與 2022 年選舉結果對照。"
+      description="查看 2026 縣市長與議員開票結果、各候選人得票及中選會計票時間。勾選同縣市兩位首長候選人比較已收錄政見，附原始來源，並提供選區地圖與 2022 年選舉結果對照。"
       ogImage={ogImage}
       ogImageAlt="2026 九合一選舉候選人">
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
@@ -133,12 +133,12 @@ const jsonLd = [
     </div>
   </header>
   <ShareActions client:load title="2026 九合一選舉開票｜政治人物背景資料庫" url={pageUrl ?? Astro.url.href} imageUrl="/og/elections-2026.png" imageName="2026-九合一選舉候選人.png" currentState />
-  <nav class="section-nav" aria-label="選舉查詢"><a href="#counts">縣市長開票</a><a href="/elections/compare/">2022／2026 對比</a><a href="#other-counts">其他選舉與公投</a><a href="#finder-title">找候選人</a><a href="#election-map">地圖查詢</a><a href="#timeline-title">選務時程</a><a href="#stats-title">參選概況</a><a href="#full-roster">完整名冊</a></nav>
+  <nav class="section-nav" aria-label="選舉查詢"><a href="#counts">縣市長選舉結果</a><a href="/elections/compare/">2022／2026 對比</a><a href="#other-counts">其他選舉與公投</a><a href="#finder-title">找候選人</a><a href="#election-map">地圖查詢</a><a href="#timeline-title">選務時程</a><a href="#stats-title">參選概況</a><a href="#full-roster">完整名冊</a></nav>
   <section id="counts" aria-labelledby="atlas-title">
-    <h2 id="atlas-title">縣市長開票</h2>
-    <p>點選縣市或姓名，查看完整得票與議員選區。頁面開啟時每分鐘查詢一次。票數僅計入已回報投票所，當選名單以選委會公告為準。</p>
+    <h2 id="atlas-title">縣市長選舉結果</h2>
+    <p>點選縣市或姓名，查看完整得票與議員選區。票數與當選註記依中選會計票表整理，當選名單以選委會公告為準。</p>
 
-    <details class="all-tallies" open><summary>各縣市前兩名票數與開票進度</summary>
+    <details class="all-tallies" open><summary>各縣市當選人與第二名得票</summary>
       <div class="count-grid">{COUNTY_KEYS.map(c => <CountyCount code={c.code} heading={c.name} href={countyPagePath(c.key) + '#counts'} />)}</div>
     </details>
     <nav id="other-counts" class="other-counts" aria-label="其他選舉與公投開票">

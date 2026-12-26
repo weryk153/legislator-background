@@ -8,6 +8,6 @@ export function getStaticPaths() {
 }
 const { county } = Astro.props;
 ---
-<ElectionSpecial heading={county.name+'開票結果'} countyKey={county.key} title={county.name+'縣市長得票對照｜選舉特輯'} description={county.name+'的 2022 縣市長當選人與 2026 領先者、兩屆得票率及票數。'} skipHref="#county-comparison">
+<ElectionSpecial heading={county.name+'開票結果'} countyKey={county.key} title={county.name+'縣市長得票對照｜選舉特輯'} description={county.name+'的 2022 縣市長當選人與 2026 當選人、兩屆得票率及票數。'} skipHref="#county-comparison">
   <CountyResultsMap feature focusCode={county.code} />
 </ElectionSpecial>

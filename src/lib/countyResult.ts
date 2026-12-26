@@ -19,7 +19,7 @@ export function summarizeCount(table: ResultTable): CountyResult {
     name: high ? leaders.map(row => row.name).join('、') : '尚無票數',
     party: !high ? '待回報' : leaders.length > 1 ? '並列' : normalizeParty(first.party),
     share: high ? first.share : null, votes: high ? high : null,
-    note: (high && leaders.length > 1 ? '同票・' : '') + '已回報 ' + table.reported + ' / ' + table.total + ' 所',
+    note: (high && leaders.length > 1 ? '同票・' : '') + '投票所共 ' + table.total.toLocaleString('zh-TW') + ' 所',
     time: table.time
   };
 }

@@ -1,16 +1,13 @@
 <script lang="ts">
   import { hexFillHeight } from '../lib/hexVoteFill';
   import { squashStyle } from '../lib/squash';
-  import { onMount } from 'svelte';
-  import { partyColor, summarizeCount, type CountyResult } from '../lib/countyResult';
+  import { partyColor, type CountyResult } from '../lib/countyResult';
   interface County {
     portraits:Record<string,{src:string; credit?:{author:string;license:string;commonsUrl:string}}>;
     code:string; county:string; race:string; inset:number; bounds:string; path:string; href:string; generalHref:string; historyHref:string; previous:CountyResult; result:CountyResult;
   }
   let {feature, compare, counties, focusCode, tableOnly}: {feature:boolean; tableOnly:boolean; compare:boolean; counties:County[]; focusCode:string} = $props();
-  let updates = $state<Record<string, CountyResult>>({});
-  let failed = $state<Record<string, boolean>>({});
-  const areas = $derived(counties.map(c => ({...c, result:updates[c.race] ?? c.result})));
+  const areas = $derived(counties);
   const selected = $derived(areas.find(c => c.code === focusCode));
   const parties = $derived([...new Set(areas.flatMap(c => [c.previous.party, c.result.party]))]);
   const years = [2022, 2026] as const;
@@ -39,30 +36,7 @@
     const minimum = Math.min(...races.map(r=>r.margin));
     return races.filter(r=>r.margin === minimum);
   });
-  const fullyReported = $derived(areas.filter(c => c.result.total && c.result.reported===c.result.total).length);
   const fmt = new Intl.NumberFormat('zh-TW');
-  onMount(() => {
-    const controller = new AbortController();
-    let busy = false;
-    async function refresh() {
-      if (busy || document.hidden) return;
-      busy = true;
-      await Promise.all(counties.filter(c => !focusCode || c.code === focusCode).map(async c => {
-        try {
-          const response = await fetch('/api/election-count?race=' + c.race, {signal:controller.signal});
-          if (!response.ok) throw new Error();
-          const next = summarizeCount(await response.json());
-          if (next.time >= (updates[c.race] ?? c.result).time) updates[c.race] = next;
-          failed[c.race] = false;
-        } catch { if (!controller.signal.aborted) failed[c.race] = true; }
-      }));
-      busy = false;
-    }
-    void refresh();
-    const timer = setInterval(refresh, 60000);
-    document.addEventListener('visibilitychange',refresh);
-    return () => { controller.abort(); clearInterval(timer); document.removeEventListener('visibilitychange',refresh); };
-  });
 </script>
 {#snippet cartogram(year:number)}
   <svg class="tile-map" viewBox="-43 -42 452 545" aria-label={year+' 縣市長等面積示意圖'}>
@@ -104,12 +78,12 @@
       {#if leader.votes !== null && challengers.length}
         {@const second = challengers[0]}
         <section class="race-duel" aria-label="2026 縣市長前兩名對決">
-          <div class="race-caption"><b>2026 縣市長對決</b><span class="status-lamp">{leader.reported===leader.total ? '全數回報' : '計票中'}</span></div>
-          <div class="margin-readout"><span>領先票差</span><strong>{fmt.format(leader.votes-second.votes)}</strong><small>票</small></div>
+          <div class="race-caption"><b>2026 縣市長對決</b><span class="status-lamp">開票結果</span></div>
+          <div class="margin-readout"><span>勝選票差</span><strong>{fmt.format(leader.votes-second.votes)}</strong><small>票</small></div>
           <div class="arena">
             {#each [leader, second] as candidate, i}
               <article style:--team={partyColor(i===1 && challengers.length>1 ? '並列' : candidate.party)}>
-                <small>{i===0 ? '領先' : challengers.length>1 ? '並列第二' : '第二名'}</small>
+                <small>{i===0 ? '當選' : challengers.length>1 ? '並列第二' : '第二名'}</small>
                 <h3>{i===1 ? challengers.map(r=>r.name).join('、') : candidate.name}</h3>
                 <p>{i===1 ? [...new Set(challengers.map(r=>r.party))].join('、') : candidate.party}</p>
                 <b class="match-share">{candidate.share?.toFixed(2)}<small>%</small></b>
@@ -119,8 +93,8 @@
             {/each}
             <span class="versus" aria-hidden="true">VS</span>
           </div>
-          <div class="telemetry"><div><small>已回報投票所</small><b>{fmt.format(leader.reported ?? 0)} ／ {fmt.format(leader.total ?? 0)}</b></div><div><small>回報進度</small><b>{leader.total ? ((leader.reported ?? 0)/leader.total*100).toFixed(1)+'%' : '—'}</b></div><div><small>中選會資料時間</small><b>{leader.time}</b></div></div>
-          {#if failed[selected.race]}<p class="meta">暫顯上次資料</p>{/if}
+          <div class="telemetry"><div><small>投票所總數</small><b>{fmt.format(leader.total ?? 0)} 所</b></div><div><small>得票率差距</small><b>{((leader.share ?? 0)-second.share).toFixed(2)} 個百分點</b></div><div><small>中選會資料時間</small><b>{leader.time}</b></div></div>
+
         </section>
       {:else if leader.party === '並列'}
         <p class="tie">2026 並列領先 · {leader.name} · 票差 0 票</p>
@@ -131,7 +105,7 @@
     {#each years as year}
       {@const r = values(selected,year)}
       <article style:--party={partyColor(r.party)}>
-        <b>{year} {year===2022 ? '當選' : '領先'}</b>
+        <b>{year} 當選</b>
         <h3>{#if feature}{r.name}{:else}<a href={year===2022 ? selected.historyHref : '#counts'}>{r.name}</a>{/if}</h3>
         <p>{r.party}</p><div class="track"><i style:width={(r.share ?? 0)+'%'}></i></div>
         <strong class="score">{r.share?.toFixed(2) ?? '—'}%</strong>
@@ -139,7 +113,7 @@
       </article>
     {/each}
     </div>
-    <p class="meta">2026 · {selected.result.note} · {selected.result.time}{failed[selected.race] ? ' · 暫顯上次資料' : ''}</p>
+    <p class="meta">2026 · {selected.result.note} · {selected.result.time}</p>
     <nav>{#if feature}<a href={'/elections/2026/special/analysis/#'+selected.href.split('/').filter(Boolean).at(-1)}>查看逐區得票與議員結果 →</a>{:else}<a href={selected.generalHref+'#counts'}>完整開票 {feature ? '↗' : '↓'}</a><a href={selected.generalHref+'#council-title'}>議員選區 ↓</a>{/if}
       <label>其他縣市 <select onchange={e=>{if(e.currentTarget.value)location.assign(e.currentTarget.value)}}><option value="">選擇縣市</option>{#each areas.filter(c=>c.code !== focusCode) as c}<option value={c.href}>{c.county}</option>{/each}</select></label>
     </nav>
@@ -147,24 +121,24 @@
 </section>
 {:else if !tableOnly}
 <section class="national eva" aria-labelledby="atlas-title">
-  <div class="heading"><h2 class="tcard" id="atlas-title">{#if !feature}<span class="tcard-v">選舉特輯</span>{/if}<span class="sq" style={squashStyle('兩屆縣市長選舉對照',.54)}>兩屆縣市長選舉對照</span></h2><p>色塊面積代表格內候選人得票率；點選縣市查看票數。</p><div class="report-status"><small>投票所全數回報</small><b>{fullyReported}<span> ／ {areas.length} 縣市</span></b></div></div>
+  <div class="heading"><h2 class="tcard" id="atlas-title">{#if !feature}<span class="tcard-v">選舉特輯</span>{/if}<span class="sq" style={squashStyle('兩屆縣市長選舉對照',.54)}>兩屆縣市長選舉對照</span></h2><p>色塊面積代表格內候選人得票率；點選縣市查看票數。</p><div class="report-status"><small>縣市長選舉結果</small><b>{areas.length}<span> 縣市</span></b></div></div>
   {#if closest.length}
     <div class="close-races">
       <strong>2026 最小票差</strong>
       {#each closest as race}
         <a href={race.county.href}><b>{race.county.county}</b><span>{race.names}</span><em>{fmt.format(race.margin)} 票 ↗</em></a>
       {/each}
-      <small>依各縣市已回報票數比較</small>
+      <small>依各縣市得票數比較</small>
     </div>
   {/if}
   <fieldset class="year-picker"><legend class="sr-only">選擇地圖年份</legend>
     <label><input type="radio" name="atlas-year" value="2022" />2022 當選</label>
-    <label><input type="radio" name="atlas-year" value="2026" checked />2026 領先</label>
+    <label><input type="radio" name="atlas-year" value="2026" checked />2026 當選</label>
   </fieldset>
   <div class="maps">
     {#each years as year}
       <figure>
-        <figcaption><strong class="sq" style={squashStyle(String(year),.72)}>{year}</strong><b>{year===2022 ? '當選政黨' : '領先政黨'}</b></figcaption>
+        <figcaption><strong class="sq" style={squashStyle(String(year),.72)}>{year}</strong><b>當選政黨</b></figcaption>
         {@render cartogram(year)}
       </figure>
     {/each}
@@ -172,22 +146,22 @@
   <div class="keys">{#each parties as party}<span><i style:background={partyColor(party)}></i>{party}</span>{/each}</div>
   <div class="map-end"><label>依縣市查詢 <select onchange={e=>{if(e.currentTarget.value)location.assign(e.currentTarget.value)}}><option value="">選擇縣市</option>{#each areas as c}<option value={c.href}>{c.county}</option>{/each}</select></label>
     <a href={compare ? '#comparison-table' : '/elections/compare/#comparison-table'}>22 縣市得票對照 →</a></div>
-  <p class="meta">中選會計票表 · 各縣市回報時間見縣市頁。2026 當選名單以選委會公告為準。{Object.values(failed).some(Boolean) ? '部分縣市暫顯上次資料。' : ''}</p>
+  <p class="meta">中選會計票表 · 各縣市資料時間見縣市頁。2026 當選名單以選委會公告為準。</p>
 </section>
 {/if}
 {#if compare}
 <section class="compare-results" id="comparison-table">
   <h2>22 縣市逐一對照</h2>
   <nav class="changed" aria-label="兩屆政黨不同的縣市">
-    <strong>上屆當選與本屆領先黨籍不同 · {changed.length} 縣市</strong>
+    <strong>上屆當選與本屆當選人黨籍不同 · {changed.length} 縣市</strong>
     {#each changed as c}<a href={'#compare-'+c.race}>{c.county}</a>{/each}
   </nav>
-  <table><thead><tr><th scope="col">縣市</th><th scope="col">2022 當選</th><th scope="col">2026 領先</th></tr></thead>
+  <table><thead><tr><th scope="col">縣市</th><th scope="col">2022 當選</th><th scope="col">2026 當選</th></tr></thead>
     <tbody>{#each areas as c}<tr id={'compare-'+c.race}>
       <th scope="row">{c.county}</th>
       {#each [c.previous,c.result] as r,i}
         {@const portrait = c.portraits[r.name]}
-        <td><div class="result-person">{#if portrait}<img src={portrait.src} width="56" height="70" alt="" loading="lazy" />{/if}<div><a href={!feature && i === 0 ? c.historyHref : c.href}><strong>{r.name}</strong></a><small><i style:background={partyColor(r.party)}></i>{r.party}</small>{r.share?.toFixed(2) ?? '—'}%<small>{r.votes === null ? '—' : fmt.format(r.votes)} 票</small>{#if i===1}<small>{r.note}<br/>{r.time}{failed[c.race] ? ' · 暫顯上次資料' : ''}</small>{/if}</div></div></td>{/each}
+        <td><div class="result-person">{#if portrait}<img src={portrait.src} width="56" height="70" alt="" loading="lazy" />{/if}<div><a href={!feature && i === 0 ? c.historyHref : c.href}><strong>{r.name}</strong></a><small><i style:background={partyColor(r.party)}></i>{r.party}</small>{r.share?.toFixed(2) ?? '—'}%<small>{r.votes === null ? '—' : fmt.format(r.votes)} 票</small>{#if i===1}<small>{r.note}<br/>{r.time}</small>{/if}</div></div></td>{/each}
     </tr>{/each}</tbody>
   </table>
   {#if areas.some(c => [c.previous,c.result].some(r => c.portraits[r.name]?.credit))}

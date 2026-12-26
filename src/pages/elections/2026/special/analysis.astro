@@ -99,7 +99,7 @@ const markNames:Record<string,string>={'◎':'當選','●':'婦女保障當選'
   <h4>議員當選席次</h4><div class="seat-strip">{[...c.tally].map(([name,n])=><i style={'flex:'+n+';background:'+partyColor(name)} title={name+' '+n+'席'}></i>)}</div>
   <div class="seat-legend">{[...c.tally].map(([name,n])=><span><i style={'background:'+partyColor(name)}></i>{name} <b>{n}</b> 席</span>)}</div>
 {[c.chief,...c.districts].map(r=><details><summary>{r.title.replace(c.name,'').replace('候選人得票數','').trim()} · {r.rows.length} 人</summary>
-<p>投票所 {r.reported}／{r.total} 已回報 · 資料時間 {r.time} · <a href={r.url}>中選會原表 ↗</a></p>
+<p>投票所共 {r.total} 所 · 資料時間 {r.time} · <a href={r.url}>中選會原表 ↗</a></p>
 <div class="scroll"><table><thead><tr>{['號次','姓名','推薦政黨','票數','得票率','計票註記'].map(t=><th>{t}</th>)}</tr></thead><tbody>{r.rows.map(row=><tr><td>{row.number}</td><th>{row.name}</th><td>{normalizeParty(row.party)}</td><td>{format(row.votes)}</td><td>{row.share.toFixed(2)}%</td><td>{markNames[row.mark] ?? (row.mark || '—')}</td></tr>)}</tbody></table></div></details>)}</section>})}
 </article></ElectionSpecial>
 <script>
