@@ -41,7 +41,7 @@ const peopleList = [...graph.nodes]
   <div class="graph-stats" aria-label="收錄關係摘要"><div><span>收錄人物</span><strong class="num">{graph.nodes.length}</strong><small>位</small></div><div><span>家族關係</span><strong class="num">{familyCount}</strong><small>條</small></div><div><span>政治關係</span><strong class="num">{graph.edges.length - familyCount}</strong><small>條</small></div></div>
   <a class="connection-entry" href="/graph/connect/"><span><strong>這兩個人，有什麼關係？</strong><small>選兩位人物，查看最短路徑與逐段出處。</small></span><b aria-hidden="true">→</b></a>
   <GraphExplorer client:load data={graph} {positions} />
-  <p class="data-note">關係資料整理自司法判決、媒體報導與公開資料，僅呈現已查證者，每條皆附出處。圖上位置僅供閱讀，不代表親疏或影響力；收錄關係不代表對當事人的評價。</p>
+  <p class="data-note">地方公職優先顯示 2026 當選職位，其餘保留建檔時身分。關係資料整理自司法判決、媒體報導與公開資料，僅呈現已查證者，每條皆附出處。圖上位置僅供閱讀，不代表親疏或影響力；收錄關係不代表對當事人的評價。</p>
 
   <section class="sec people" id="graph-people">
     <SectionHead text="圖中人物清單" />

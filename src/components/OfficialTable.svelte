@@ -7,6 +7,7 @@
   import { onMount, tick } from 'svelte';
 
   export let rows: OfficialListRow[] = [];
+  export let localOnly = false;
   export let dataUrl = '';
   export let initialCount = rows.length;
   export let initialRegions: string[] = [];
@@ -83,7 +84,7 @@
   </select>
   <select class="form-control" aria-label="篩選職位" bind:value={officeType}>
     <option value="">全部職位</option>
-    <option value="legislator">立委</option>
+    {#if !localOnly}<option value="legislator">立委</option>{/if}
     <option value="mayor_magistrate">縣市首長</option>
     <option value="councilor">議員</option>
   </select>

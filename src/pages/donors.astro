@@ -44,8 +44,8 @@ const fmt = (n: number) => new Intl.NumberFormat("zh-Hant").format(n);
   <aside class="data-notes" id="data-notes" aria-label="資料範圍與來源">
     <div class="notes-title"><h2>資料範圍與來源</h2>{donorsFile && <span>資料匯出 {donorsFile.generatedAt}</span>}</div>
     <p>政治獻金為依《政治獻金法》申報之合法公開紀錄。</p>
-    <p>資料彙總自<a href="https://ardata.cy.gov.tw/data/downloads/election" target="_blank" rel="noopener">監察院政治獻金公開查閱平臺 ↗</a>整批電子檔（113年立法委員選舉、111年地方公職選舉及現任屆議員補選之首次申報），企業清單僅含營利事業捐贈；同統一編號之名稱變體已合併。個人捐贈不在企業流向查詢範圍。金額為程式彙總，請以平臺原始明細為準。</p>
-    <p>上方摘要為本頁全部收錄資料，不隨篩選變動；企業清單的捐贈金額與現任受贈人數會依篩選重新計算。</p>
+    <p>資料彙總自<a href="https://ardata.cy.gov.tw/data/downloads/election" target="_blank" rel="noopener">監察院政治獻金公開查閱平臺 ↗</a>整批電子檔（113年立法委員選舉、111年地方公職選舉及該屆議員補選之首次申報），企業清單僅含營利事業捐贈；同統一編號之名稱變體已合併。個人捐贈不在企業流向查詢範圍。金額為程式彙總，請以平臺原始明細為準。</p>
+    <p>上方摘要為本頁全部收錄資料，不隨篩選變動；企業清單的捐贈金額與已建檔受贈人數會依篩選重新計算。</p>
   </aside>
   <style>
     .head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 36px; align-items: center; margin: 14px 0 28px; }

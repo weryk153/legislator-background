@@ -110,12 +110,12 @@ export function careerText(organization: string, title: string): string {
 
 // 經歷的起訖期間文字。刻意不把「沒有結束日期」等同於「現任」——立法院「經歷」欄位的
 // 自由文字列（如「臺中市沙鹿中正獅子會16-17會長」）連開始日期都沒有，一律印成「–現任」
-// 等於對早已卸任的職務做出不實陳述。只有「有起始日、無結束日」才是現任。
+// 等於對早已卸任的職務做出不實陳述。只有起始日也無法證明目前在職。
 export function careerPeriod(startDate: string, endDate: string | null): string {
   const s = (startDate ?? '').trim();
   const e = (endDate ?? '').trim();
   if (s && e) return `${s}–${e}`;
-  if (s) return `${s}–現任`;
+  if (s) return `${s} 起（未載迄日）`;
   if (e) return `至 ${e}`;
   return '';
 }

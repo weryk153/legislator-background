@@ -1,3 +1,4 @@
+import { elected2026 } from './elected2026';
 import type { CandidateEntry } from './candidateTypes';
 import type { CandidateEducation } from './candidateEducation';
 import { educationForDisplay } from './candidateEducation';
@@ -20,6 +21,7 @@ export function comparisonCandidate(candidate: CandidateEntry, official?: Offici
   }
   return {
     id: candidate.slug ?? `unlinked:${candidate.name}`, slug: candidate.slug,
+    elected: !!candidate.slug && elected2026.has(candidate.slug),
     name: candidate.name, party: partyLabel(candidate), number: candidate.number,
     photoUrl: official?.photoUrl ?? null,
     photoCredit: candidate.slug ? candidatePhotoCredits().get(candidate.slug) : undefined,

@@ -41,18 +41,6 @@
   const current = $derived(years.find((y) => y.year === selectedYear) ?? years[0]);
   const upcoming = $derived(current.status === 'upcoming');
 
-  // 「投票日與倒數」永遠指向最近一筆尚未舉行的選舉（目前只有 2026 這筆），跟目前
-  // 選了哪個版次無關——不論看 2022 版還是 2026 版，這行 dateline 講的都是「下一屆
-  // 選舉快到了」，不是在講目前選取的那個版次本身。日後若同時存在多筆 upcoming
-  // （例如排了兩屆以後的選舉），這裡要改成依 current 或依時間排序取用；今天只有
-  // 一筆，先用「找到的第一筆 upcoming」。
-  const nextElection = $derived(years.find((y) => y.status === 'upcoming') ?? null);
-  const daysToNext = $derived.by(() => {
-    const v = nextElection?.voteDate;
-    if (!v) return null;
-    return Math.ceil((new Date(`${v}T00:00:00+08:00`).getTime() - Date.now()) / 86400000);
-  });
-
   let yearBtns: HTMLButtonElement[] = [];
 
   function selectYear(y: number) {
@@ -113,7 +101,13 @@
   });
 
   import { selectCandidates, focusCountyCode } from '../lib/candidateView';
-  import { type CountyCandidates, type NationalCandidates } from '../lib/candidateTypes';
+  import marks from '../data/election-result-marks-2026.json';
+  function markCandidates(code: string, no: number, list: CandidateEntry[]) {
+    const key = (code.replaceAll('-', '').slice(0, 5) + '-' + no) as keyof typeof marks;
+    const flags: Record<string, string> = marks[key] ?? {};
+    for (const c of list) c.elected = c.number !== null && ['◎','●'].includes(flags[c.number]);
+  }
+  import { type CandidateEntry, type CountyCandidates, type NationalCandidates } from '../lib/candidateTypes';
 
   // 2026 候選人：只在 upcoming 時載入。全國檔一次；縣市檔依目前聚焦的縣市按需載入並快取。
   // 載入失敗時顯示獨立錯誤與重試，不將網路失敗誤當成尚無選舉結果。
@@ -132,6 +126,7 @@
     nationalError = false;
     try {
       candNational = await fetchElectionJson<NationalCandidates>('/data/candidates/2026/national.json');
+      for (const race of candNational?.races ?? []) markCandidates(race.countyCode, 0, race.candidates);
     } catch { nationalError = true; }
     finally { nationalLoading = false; }
   }
@@ -156,6 +151,7 @@
     fetchElectionJson<CountyCandidates>(`/data/candidates/2026/county/${code}.json`)
       .then((j: CountyCandidates | null) => {
         if (!j) { fail(); return; }
+        for (const district of j.districts) markCandidates(j.countyCode, district.no, district.candidates);
         candCounties.set(code, j);
         // 回來時使用者可能已經換到別的縣市，只在仍聚焦同一縣市時才套用
         if (layer && focusCountyCode(layer.level, area, layer) === code) candCounty = j;
@@ -258,7 +254,7 @@
     </div>
     <p class="edition-sub">{current.status === 'done' ? current.electionName : '115 年地方公職人員選舉'}</p>
     <p class="dateline">
-      投票日 2026 年 11 月 28 日{#if daysToNext !== null && daysToNext > 0}，尚餘 {daysToNext} 天{/if}
+      {current.year === 2026 ? '投票日 2026 年 11 月 28 日' : '2022 年地方選舉回顧'}
     </p>
     <hr class="rule-hair" />
 
@@ -287,13 +283,13 @@
            ——取代原本「投票日與倒數」放大處理的做法，因為那個資訊現在已經在上面
            的 dateline 出現過一次，不必在這裡重複放大。 -->
       <p class="lede">
-        點選地圖查看各縣市候選人，或前往<a href="/elections/#counts">全國開票總覽</a>查看得票與回報進度。
+        點選地圖查看各縣市候選人，或前往<a href="/elections/#counts">全國選舉結果</a>查看得票與當選人。
       </p>
     {:else}
-      <!-- 導言／年度標示：文字已改為明示「非 2026 年選情」並導向 2026 名單。 -->
+      <!-- 導言／年度標示：文字已改為明示「非 2026 年結果」並導向 2026 名單。 -->
       <p class="notice">
-        以下為<strong>西元 {current.year} 年（{current.electionName}）</strong>的結果與其後補選之現況，
-        <strong>非 2026 年選情</strong>。2026 年候選人名單請切換至 2026 年份查看。
+        以下為<strong>西元 {current.year} 年（{current.electionName}）</strong>的結果與已收錄的後續補選紀錄，
+        <strong>非 2026 年結果</strong>。2026 年候選人名單請切換至 2026 年份查看。
       </p>
 
       {#if legend.length}

@@ -15,7 +15,7 @@ export function localRaces(county: CountyKey) {
   const nameKey = (name: string) => normalizeNameChars(name).replace(/\s/g,'').replace(/’/g,'ʼ').replace(/黄/g,'黃');
   const chief = national.races.find(r => r.countyCode === county.code)!;
   const prefix = county.code.replaceAll('-','').slice(0,5);
-  function result(no: number, label: string, candidates: CandidateEntry[], scope?: string) {
+  function result(no: number, label: string, candidates: Pick<CandidateEntry, 'name' | 'number' | 'slug'>[], scope?: string) {
     const key = (prefix+'-'+no) as keyof typeof snapshot;
     const race = snapshot[key];
     const flags: Record<string,string> = marks[key];

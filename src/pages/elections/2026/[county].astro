@@ -10,6 +10,7 @@ import CountyCount from "../../../components/CountyCount.astro";
 // 中立原則同 /elections：候選人同版型、依名冊順序，筆數只列數字，內容請見個人頁。
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+import { elected2026 } from '../../../lib/elected2026';
 import FirstRunBadge from '../../../components/FirstRunBadge.svelte';
 import ShareActions from '../../../components/ShareActions.svelte';
 import ChiefPolicyComparison from '../../../components/ChiefPolicyComparison.svelte';
@@ -102,7 +103,7 @@ const runsAgain = race.candidates.some((c) => isChiefReelect(c, race));
 const termText = !incSame ? ""
   : inc!.termLimitStatus === "limited" ? "依法不得連任"
   : inc!.termLimitStatus === "unknown" ? "連任狀態待查"
-  : runsAgain ? "本屆爭取連任" : "未登記參選本屆";
+  : runsAgain ? "2026 年參選連任" : "未登記參選本屆";
 
 const pageUrl = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined;
 const homeUrl = Astro.site ? Astro.site.href : undefined;
@@ -160,12 +161,12 @@ const jsonLd = [
   <header class="head">
     <TitleCard vertical="二〇二六" lines={[name, `${name.endsWith("市") ? "市" : "縣"}長・議員選舉`]} heading={countyPageHeading(name)} />
     <p class="status">
-      本站名單目前為：<a href={dataSource.url} rel="noopener">{candidateSourceLabel(dataSource)}</a>（更新 {dataSource.tableDate}）。{dataSource.note}<br />「首次參選」指首次參選公職，僅標示有公開來源確認者；點標記可查看來源。未標示不代表曾參選。
+      候選人名冊來源：<a href={dataSource.url} rel="noopener">{candidateSourceLabel(dataSource)}</a>（更新 {dataSource.tableDate}）。<br />「首次參選」指首次參選公職，僅標示有公開來源確認者；點標記可查看來源。未標示不代表曾參選。
     </p>
   </header>
 
-  <div id="counts"><CountyCount code={county.code} heading={chief + '開票'} /></div>
-  <p><a href="#council-title">查看議員選區與票數 ↓</a> · <a href="/elections/#counts">全國開票總覽</a></p>
+  <div id="counts"><CountyCount code={county.code} heading={chief + '選舉結果'} /></div>
+  <p><a href="#council-title">查看議員選區與票數 ↓</a> · <a href="/elections/#counts">全國選舉結果</a></p>
   <ShareActions client:load title={countyPageHeading(name)} url={pageUrl ?? Astro.url.href} imageUrl={`/og/elections-2026-${county.key}.png`} imageName={`2026-${name}-候選人.png`} currentState />
 
   <section class="sec" aria-labelledby="chief-title">
@@ -187,7 +188,7 @@ const jsonLd = [
     <section class="sec" aria-labelledby="council-title">
       <SectionHead id="council-title" text={`${name}議員候選人`} />
       <p class="note">
-        {districts.length} 個選區、{fmtInt(councilCount)} 位候選人。<strong>粗體</strong>為爭取連任的現任議員；有連結者為本站已收錄檔案之人物。選區編號以中選會 2026 名冊為準。
+        {districts.length} 個選區、{fmtInt(councilCount)} 位候選人。<strong>粗體</strong>為參選連任的上屆議員；有連結者為本站已收錄檔案之人物。選區編號以中選會 2026 名冊為準。
       </p>
       {!mappingKnown && council.mappingNote && <p class="note mapping">{council.mappingNote}</p>}
       {council.districtSource && <p class="note">選區範圍已依 <a href={`${council.districtSource.pdfUrl}#page=${council.districtSource.pages[0]}`} target="_blank" rel="noopener noreferrer">中選會 2026 正式公告</a>核對（{council.districtSource.publishedOn}）。</p>}
@@ -217,7 +218,7 @@ const jsonLd = [
                 <ul class="clist">
                   {d.candidates.map((c) => (
                     <li class={isCouncilReelect(c) ? "reelect" : undefined}>
-                      <span class="nm">{c.slug ? <a href={`/officials/${c.slug}/`}>{c.name}</a> : c.name}<FirstRunBadge evidence={c.firstRun} name={c.name} /></span>
+                      <span class="nm">{c.slug ? <a href={`/officials/${c.slug}/`}>{c.name}</a> : c.name}{c.slug && elected2026.has(c.slug) && <small class="winner26">當選</small>}<FirstRunBadge evidence={c.firstRun} name={c.name} /></span>
                       <span class="pt">{partyLabel(c)}</span>
                     </li>
                   ))}

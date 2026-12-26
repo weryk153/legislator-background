@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { electionMargin, selectMarginRace, type MarginCounty } from '../src/lib/electionMargin';
-import { loadMarginData } from '../src/lib/electionMarginData';
+import { currentMargins, loadMarginData } from '../src/lib/electionMarginData';
 import type { RaceResult } from '../src/lib/mapTypes';
 
 const race = (votes: number[]): RaceResult => ({
@@ -48,4 +48,17 @@ describe('historical chief-election margin', () => {
     const hsinchu = data.counties.find(c => c.name === '新竹市')!;
     expect(electionMargin(hsinchu.race)).toMatchObject({ kind: 'contested', votes: 20357 });
   });
+});
+
+it('uses confirmed county races for 2026 without carrying over 2022 town elections', () => {
+  const current = currentMargins(loadMarginData());
+  expect(current.year).toBe(2026);
+  expect(current.counties).toHaveLength(22);
+  for (const county of current.counties) {
+    expect(county.towns).toEqual([]);
+    expect(county.race?.candidates.filter(c => c.elected)).toHaveLength(1);
+    expect(electionMargin(county.race).kind).not.toBe('missing');
+    expect(county.sourceUrl).toMatch(/^https:\/\/vote\.cec\.gov\.tw\//);
+  }
+  expect(electionMargin(current.counties.find(c => c.name === '臺北市')?.race)).toMatchObject({ votes: 117079 });
 });

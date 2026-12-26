@@ -1,5 +1,6 @@
 ---
 import CountyCount from "../components/CountyCount.astro";
+import { elected2026 } from '../lib/elected2026';
 import FirstRunBadge from '../components/FirstRunBadge.svelte';
 import Base from "../layouts/Base.astro";
 import TitleCard from "../components/TitleCard.astro";
@@ -52,7 +53,7 @@ const countyCounts = Object.fromEntries(COUNTY_KEYS.map(c => [c.code, {
   council: finderDataset?.data.candidates.filter(r => r.countyCode === c.code && r.office === 'council').length ?? 0,
 }]));
 const councilTotal = councils2026.reduce((n, c) => n + c.districts.reduce((m, d) => m + d.candidates.length, 0), 0);
-// 現任議員爭取連任：與「參選概況」數字磚共用同一條規則（src/lib/candidateStats.ts），
+// 上屆議員爭取連任：與「參選概況」數字磚共用同一條規則（src/lib/candidateStats.ts），
 // 粗體人數與數字磚的人數才不會兜不攏。
 const councilReelect = isCouncilReelect;
 
@@ -91,7 +92,7 @@ const jsonLd = [
     "@context": "https://schema.org",
     "@type": "Dataset",
     name: "2026 年九合一選舉縣市長候選人",
-    description: `2026 年九合一選舉縣市長候選人名單，資料來源為中央選舉委員會公布之名冊（${candidateSourceLabel(candidates2026.source)}，製表 ${candidates2026.source.tableDate}），名單會隨選務進度更新。`,
+    description: `2026 年九合一選舉縣市長候選人名單，資料來源為中央選舉委員會公布之名冊（${candidateSourceLabel(candidates2026.source)}，製表 ${candidates2026.source.tableDate}），附各縣市開票結果。`,
     url: pageUrl,
     inLanguage: "zh-Hant",
     temporalCoverage: "2026",
@@ -120,19 +121,19 @@ const jsonLd = [
 ];
 ---
 
-<Base title="2026 九合一開票、候選人查詢與政見比較｜政治人物背景資料庫"
+<Base title="2026 九合一選舉結果、候選人查詢與政見比較｜政治人物背景資料庫"
       description="查看 2026 縣市長與議員開票結果、各候選人得票及中選會計票時間。勾選同縣市兩位首長候選人比較已收錄政見，附原始來源，並提供選區地圖與 2022 年選舉結果對照。"
       ogImage={ogImage}
-      ogImageAlt="2026 九合一選舉候選人">
+      ogImageAlt="2026 九合一選舉結果與候選人查詢">
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   <header class="election-hero">
-    <div class="hero-title"><TitleCard vertical="選舉特輯" lines={["九合一選舉", "地方選舉開票"]} heading="2026 九合一選舉候選人" variant="feature" fitContainer /></div>
+    <div class="hero-title"><TitleCard vertical="選舉特輯" lines={["九合一選舉", "地方選舉結果"]} heading="2026 九合一選舉結果與候選人查詢" variant="feature" fitContainer /></div>
     <div class="hero-meta"><p class="year">2026</p><p class="vote-date">投票日 11 月 28 日</p>
-      {candidates2026 && <p class="data-stage"><a href={candidates2026.source.url}>{candidateSourceLabel(candidates2026.source)}</a><br />製表 {candidates2026.source.tableDate}・{candidates2026.source.note}</p>}
+      <p class="data-stage"><a href="#counts">22 縣市長選舉結果 ↓</a><br /><a href="#finder-title">查議員與選區 ↓</a></p>
       <nav aria-label="選舉年份"><span aria-current="page">2026 選舉</span><a href="/elections/2022/">2022 選舉結果 →</a></nav>
     </div>
   </header>
-  <ShareActions client:load title="2026 九合一選舉開票｜政治人物背景資料庫" url={pageUrl ?? Astro.url.href} imageUrl="/og/elections-2026.png" imageName="2026-九合一選舉候選人.png" currentState />
+  <ShareActions client:load title="2026 九合一選舉結果｜政治人物背景資料庫" url={pageUrl ?? Astro.url.href} imageUrl="/og/elections-2026.png" imageName="2026-九合一選舉候選人.png" currentState />
   <nav class="section-nav" aria-label="選舉查詢"><a href="#counts">縣市長選舉結果</a><a href="/elections/compare/">2022／2026 對比</a><a href="#other-counts">其他選舉與公投</a><a href="#finder-title">找候選人</a><a href="#election-map">地圖查詢</a><a href="#timeline-title">選務時程</a><a href="#stats-title">參選概況</a><a href="#full-roster">完整名冊</a></nav>
   <section id="counts" aria-labelledby="atlas-title">
     <h2 id="atlas-title">縣市長選舉結果</h2>
@@ -168,11 +169,11 @@ const jsonLd = [
        在線上另畫一個「今天」標記。窄螢幕改直排。 -->
   <section class="overview" aria-labelledby="timeline-title">
     <SectionHead id="timeline-title" text="選務時程" />
-    <p><a href="/elections/voting/">投票前查詢：投票所、公報與政見發表會 →</a></p>
+    <p><a href="/elections/voting/">選後查詢：計票表、公報與政見紀錄 →</a></p>
     <ElectionTimeline />
     {candidates2026 && (
       <p class="overview-note">
-        本站名單目前為：{candidateSourceLabel(candidates2026.source)}（製表 {candidates2026.source.tableDate}）。{candidates2026.source.note}
+        候選人名冊來源：{candidateSourceLabel(candidates2026.source)}（製表 {candidates2026.source.tableDate}）。
       </p>
     )}
   </section>
@@ -185,12 +186,12 @@ const jsonLd = [
         {councils2026.length > 0 && (
           <div class="tile"><dt>縣市議員候選人</dt><dd class="tile-num">{fmtInt(overview.councilCount)}</dd></div>
         )}
-        <div class="tile"><dt>現任縣市長爭取連任</dt><dd class="tile-num">{fmtInt(overview.chiefReelect)}</dd></div>
+        <div class="tile"><dt>上屆縣市長爭取連任</dt><dd class="tile-num">{fmtInt(overview.chiefReelect)}</dd></div>
         {councils2026.length > 0 && (
-          <div class="tile"><dt>現任議員爭取連任</dt><dd class="tile-num">{fmtInt(overview.councilReelect)}</dd></div>
+          <div class="tile"><dt>上屆議員爭取連任</dt><dd class="tile-num">{fmtInt(overview.councilReelect)}</dd></div>
         )}
         <div class="tile tile-wide">
-          <dt>現任縣市長不得連任的縣市</dt>
+          <dt>上屆縣市長不得連任的縣市</dt>
           <dd class="tile-num">{fmtInt(overview.termLimited.length)}</dd>
           <dd class="tile-list">{overview.termLimited.join("、") || "無"}</dd>
         </div>
@@ -226,7 +227,7 @@ const jsonLd = [
       <SectionHead id="cand-title" text="2026 縣市長候選人" />
       <p class="overview-note">
         資料：<a href={candidates2026.source.url} rel="noopener">{candidateSourceLabel(candidates2026.source)}</a>，
-        製表 {candidates2026.source.tableDate}。六都在前，其餘依縣市代碼順序；已公布號次的縣市依號次排列，其餘依中選會名冊順序。<strong>粗體</strong>為爭取連任的現任縣市長。
+        製表 {candidates2026.source.tableDate}。六都在前，其餘依縣市代碼順序；候選人依號次排列。<strong>粗體</strong>為爭取連任的上屆縣市長。
       </p>
       <div class="table-scroll">
         <table class="cand-table">
@@ -242,7 +243,7 @@ const jsonLd = [
                   {r.candidates.map((c, i) => (
                     <>
                       {i > 0 && "、"}
-                      <span class={c.slug && c.slug === r.incumbent2022?.slug ? "cand reelect" : "cand"}><span class="nm">{c.number !== null && <small>{c.number} 號 </small>}{c.slug ? <a href={`/officials/${c.slug}/`}>{c.name}</a> : c.name}<FirstRunBadge evidence={c.firstRun} name={c.name} /></span>（{partyLabel(c)}）</span>
+                      <span class={c.slug && c.slug === r.incumbent2022?.slug ? "cand reelect" : "cand"}><span class="nm">{c.number !== null && <small>{c.number} 號 </small>}{c.slug ? <a href={`/officials/${c.slug}/`}>{c.name}</a> : c.name}{c.slug && elected2026.has(c.slug) && <small class="winner26">當選</small>}<FirstRunBadge evidence={c.firstRun} name={c.name} /></span>（{partyLabel(c)}）</span>
                     </>
                   ))}
                 </td>
@@ -266,7 +267,7 @@ const jsonLd = [
     <section class="overview" aria-labelledby="council-title">
       <SectionHead id="council-title" text="2026 縣市議員候選人" />
       <p class="overview-note">
-        22 縣市共 {fmtInt(councilTotal)} 人，依縣市展開查看各選區名單。<strong>粗體</strong>為爭取連任的現任議員；
+        22 縣市共 {fmtInt(councilTotal)} 人，依縣市展開查看各選區名單。<strong>粗體</strong>為爭取連任的上屆議員；
         有連結者為本站已收錄檔案之人物。選區編號以中選會 2026 名冊為準，部分縣市已重劃。
       </p>
       {councils2026.map((co) => (
@@ -286,7 +287,7 @@ const jsonLd = [
                   {d.candidates.map((c, i) => (
                     <>
                       {i > 0 && "、"}
-                      <span class={councilReelect(c) ? "cand reelect" : "cand"}><span class="nm">{c.number !== null && <small>{c.number} 號 </small>}{c.slug ? <a href={`/officials/${c.slug}/`}>{c.name}</a> : c.name}<FirstRunBadge evidence={c.firstRun} name={c.name} /></span>（{partyLabel(c)}）</span>
+                      <span class={councilReelect(c) ? "cand reelect" : "cand"}><span class="nm">{c.number !== null && <small>{c.number} 號 </small>}{c.slug ? <a href={`/officials/${c.slug}/`}>{c.name}</a> : c.name}{c.slug && elected2026.has(c.slug) && <small class="winner26">當選</small>}<FirstRunBadge evidence={c.firstRun} name={c.name} /></span>（{partyLabel(c)}）</span>
                     </>
                   ))}
                 </dd>
@@ -400,7 +401,7 @@ const jsonLd = [
     .council-list { grid-template-columns: 1fr; gap: 0; }
     .council-list dd { margin-bottom: 8px; }
   }
-  /* 現任縣市長爭取連任：候選人連到的檔案即 2022 當選、目前在任的首長
+  /* 上屆縣市長爭取連任：候選人連到的檔案即 2022 當選、目前在任的首長
      （ChiefRace.incumbent2022.slug）。只加粗姓名，政黨與其他候選人同樣式。 */
   .cand.reelect .nm, .cand.reelect .nm a { font-weight: 700; }
   .past-link { margin: 48px 0 0; font-size: 0.9375rem; }

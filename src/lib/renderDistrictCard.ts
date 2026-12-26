@@ -112,7 +112,7 @@ export function districtCardSvg(page: DistrictPageData, profiles: ReadonlyMap<st
         ${photo ? `<image x="${x}" y="${y}" width="${colWidth}" height="${photoHeight}" preserveAspectRatio="xMidYMid meet" href="${photo}"/>`
           : text(x + (colWidth - 104) / 2, y + photoHeight / 2 + 30, 104, [...c.name][0], true, '#cbc6bc')
             + text(x + (colWidth - 108) / 2, y + photoHeight - 23, 18, '照片尚未收錄', false, '#6b665e')}
-        ${isCouncilReelect(c) ? `<rect x="${x + colWidth - 51}" y="${y + 9}" width="43" height="25" fill="#171717"/>${text(x + colWidth - 45, y + 27, 16, '現任', false, '#fff')}` : ''}
+        ${isCouncilReelect(c) ? `<rect x="${x + colWidth - 51}" y="${y + 9}" width="43" height="25" fill="#171717"/>${text(x + colWidth - 45, y + 27, 16, '上屆', false, '#fff')}` : ''}
         <rect x="${x}" y="${nameY}" width="${colWidth}" height="${nameHeight}" fill="#171717"/>
         ${name.rows.map((s, n) => text(x + 12, nameY + name.size + 5 + n * (name.size + 4), name.size, s, true, '#fff')).join('')}
         ${party.rows.map((s, n) => text(x, nameY + nameHeight + 29 + n * 26, party.size, s, false, '#333')).join('')}
@@ -164,7 +164,7 @@ export function districtCardSvg(page: DistrictPageData, profiles: ReadonlyMap<st
     ${roster}
     <line x1="56" y1="${footerTop}" x2="1024" y2="${footerTop}" stroke="#000" stroke-width="2"/>
     ${text(56, footerTop + 32, 19, candidateSourceLabel(page.district.source ?? page.council.source), true, '#b3271e')}
-    ${text(56, footerTop + 62, 17, `製表 ${(page.district.source ?? page.council.source).tableDate}・2026 應選席次尚待本站核對`, false, '#555')}
+    ${text(56, footerTop + 62, 17, `製表 ${(page.district.source ?? page.council.source).tableDate}・得票及當選註記見選區頁`, false, '#555')}
     ${text(56, footerTop + 92, 17, '當選年份依本站收錄，不代表完整任期或連續在任', false, '#555')}
     ${text(56, footerTop + 122, 17, '來源：中選會、議會網站等；照片與任職出處見人物頁', false, '#555')}
     ${text(56, footerTop + 183, 18, new URL(url).hostname, false, '#555')}

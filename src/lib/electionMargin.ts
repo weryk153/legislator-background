@@ -1,6 +1,6 @@
 import type { MapArea, RaceCandidate, RaceResult } from './mapTypes';
 
-export type MarginArea = Pick<MapArea, 'code' | 'name' | 'chiefOffice' | 'race'>;
+export type MarginArea = Pick<MapArea, 'code' | 'name' | 'chiefOffice'> & { race?: Pick<RaceResult, 'validVotes' | 'candidates'>; sourceUrl?: string };
 export interface MarginCounty extends MarginArea { towns: MarginArea[] }
 export interface MarginDataset { year: number; counties: MarginCounty[] }
 export type MarginResult =
@@ -9,7 +9,7 @@ export type MarginResult =
   | { kind: 'tie' | 'contested'; candidates: RaceCandidate[]; validVotes: number; votes: number; points: number };
 
 /** Historical race data only: the current chief can have changed after this election. */
-export function electionMargin(race?: RaceResult): MarginResult {
+export function electionMargin(race?: MarginArea["race"]): MarginResult {
   if (!race || !Number.isSafeInteger(race.validVotes) || race.validVotes <= 0 || !race.candidates.length
     || race.candidates.some(c => !Number.isSafeInteger(c.votes) || c.votes < 0)
     || race.candidates.reduce((sum, c) => sum + c.votes, 0) !== race.validVotes) return { kind: 'missing' };
@@ -40,8 +40,9 @@ export function readMarginLocation(url: URL, data: MarginDataset): { county: str
   return { county: county.code, town };
 }
 
-export function marginSharePath(county: string, town: string): string {
+export function marginSharePath(county: string, town: string, year = 2022): string {
   const query = new URLSearchParams({ marginCounty: county });
+  if (year === 2026) query.set("marginYear", "2026");
   if (town) query.set('marginTown', town);
   return `/?${query}#margin-heading`;
 }

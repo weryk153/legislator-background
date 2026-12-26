@@ -35,6 +35,7 @@ export interface FirstRunEvidence {
 }
 
 export interface CandidateEntry {
+  elected?: boolean;
   name: string;
   partyName: string;            // 名冊原文；無黨籍為「無」
   partyCode: string | null;     // null：2022 代碼表查無（新政黨），前端畫成「其他」，不可當無黨籍

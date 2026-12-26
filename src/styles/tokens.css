@@ -267,3 +267,4 @@ a.tcard:hover .tcard-l1, a.tcard:focus-visible .tcard-l1 { text-decoration: unde
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }
+.winner26 { display: inline-block; font: 700 .75rem/1.4 var(--sans); color: var(--accent); white-space: nowrap; margin-inline: .25em; }

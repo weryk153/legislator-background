@@ -8,6 +8,7 @@ export interface ComparisonCandidate {
   slug: string | null;
   name: string;
   party: string;
+  elected?: boolean;
   number: number | null;
   photoUrl: string | null;
   photoCredit?: { author: string; license: string; commonsUrl: string };

@@ -111,7 +111,7 @@
               {#each group.candidates as c}
                 {@const emblem = partyEmblem(c.party)}
                 <li class:has-profile={!!c.slug}>
-                  <h4>{#if c.number !== null}<small>{c.number} 號</small>{/if}{#if c.slug}<a href={`/officials/${c.slug}/`}>{c.name}</a>{:else}{c.name}{/if}<FirstRunBadge evidence={c.firstRun} name={c.name} /></h4>
+                  <h4>{#if c.number !== null}<small>{c.number} 號</small>{/if}{#if c.slug}<a href={`/officials/${c.slug}/`}>{c.name}</a>{:else}{c.name}{/if}{#if c.elected}<small class="winner26">當選</small>{/if}<FirstRunBadge evidence={c.firstRun} name={c.name} /></h4>
                   <p class="party">{#if emblem}<img src={emblem} alt="" width="18" height="18" loading="lazy" />{/if}<span>{c.party}</span></p>
                   {#if !c.slug}<p class="profile-status">尚未收錄個人檔案</p>{/if}
                 </li>

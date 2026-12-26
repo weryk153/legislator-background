@@ -1,3 +1,6 @@
+import { normalizeParty } from './partyNames';
+import { elected2026 } from './elected2026';
+import type { OfficialListRow } from './types';
 // Build-only: content-addressed query files keep large arrays out of island props.
 import { createHash } from 'node:crypto';
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
@@ -27,14 +30,15 @@ export function electionsDataset() {
     for (const area of map.areas) townNames.set(area.code, area.name);
   }
   return clientDataset('elections', {
-    candidates: electionCandidates(national, councils),
+    candidates: electionCandidates(national, councils).map(c => ({ ...c, elected: !!c.slug && elected2026.has(c.slug) })),
     areas: electionDistrictAreas(councils, townNames),
   });
 }
 
 export async function marginsDataset() {
-  const { loadMarginData } = await import("./electionMarginData");
-  return clientDataset("margins", loadMarginData());
+  const { loadMarginData, currentMargins } = await import("./electionMarginData");
+  const archive = loadMarginData();
+  return clientDataset("margins", { ...currentMargins(archive), archive });
 }
 
 export async function connectionsDataset() {
@@ -51,5 +55,22 @@ export async function connectionsDataset() {
 export async function rankingsDataset() {
   const { buildRankingPeople } = await import('./rankings');
   const { loadGraph } = await import('./loadGraph');
-  return clientDataset('rankings', buildRankingPeople(await loadOfficials(), loadGraph()));
+  const people = buildRankingPeople(await loadOfficials(), loadGraph()).map(person => {
+    const result = elected2026.get(person.slug);
+    if (!result) return person;
+    const { officeType, district, region, party } = result;
+    return { ...person, officeType, district, region, party: normalizeParty(party), departed: false };
+  });
+  return clientDataset('rankings', people);
+}
+
+export async function electedDataset() {
+  const people = new Map((await loadOfficials()).map(person => [person.slug, person]));
+  const rows = Array.from(elected2026, ([slug, result]): OfficialListRow => {
+    const person = people.get(slug);
+    if (!person) throw new Error('缺少人物資料：' + slug);
+    const { party, officeType, district, region } = result;
+    return { ...toListRow(person), party, officeType, district, region, departed: false };
+  });
+  return clientDataset('elected-2026', rows);
 }

@@ -43,7 +43,7 @@ describe('選區下載圖卡', () => {
     expect(svg).toContain('民進黨 4 人');
     expect(svg).toContain('行政區參考（2022 對照）');
     expect(svg).toContain('臺北市選委會：10/27 抽籤號次');
-    expect(svg).toContain('2026 應選席次尚待本站核對');
+    expect(svg).toContain('得票及當選註記見選區頁');
     expect(svg).toContain('1 號');
     expect(svg).toContain('18 號');
   });

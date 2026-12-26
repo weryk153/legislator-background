@@ -14,19 +14,19 @@
       <strong>{entry.donor.name}</strong>
       <span class="uid">{entry.donor.uid.startsWith('name:') ? '統一編號未收錄' : `統編 ${entry.donor.uid}`}</span>
     </span>
-    <span class="metric count"><span class="metric-label">現任受贈人數</span><span><b class="num">{entry.view.count}</b> 位</span></span>
+    <span class="metric count"><span class="metric-label">已建檔受贈人數</span><span><b class="num">{entry.view.count}</b> 位</span></span>
     <span class="metric amount"><span class="metric-label">{entry.view.filtered ? '符合篩選金額' : '捐贈總額'}</span><span class="num"><small>NT$</small> <b>{fmt(entry.view.total)}</b></span></span>
     <span class="expand" aria-hidden="true"></span>
   </summary>
   <div class="detail-body">
-    <p class="detail-note">{entry.view.filtered ? '僅列符合目前篩選條件的受贈紀錄與金額。' : '以下列出本頁收錄的受贈紀錄，含非本站收錄之現任者。'}<span>點選姓名可查看個人資料。</span></p>
+    <p class="detail-note">{entry.view.filtered ? '僅列符合目前篩選條件的受贈紀錄與金額。' : '以下列出本頁收錄的受贈紀錄，含未連結人物檔案者。'}<span>點選姓名可查看個人資料。</span></p>
     <ul class="recips">
       {#each entry.view.recipients as recipient}
         <li>
           <div class="recipient">
             {#if recipient.slug}<a href={`/officials/${recipient.slug}/`}>{recipient.name}</a>
             {:else}<span class="plain">{recipient.name}</span>{/if}
-            <span class="tag">{recipient.slug ? `${normalizeParty(recipient.party ?? '')}${recipient.officeType ? `・${officeName[recipient.officeType] ?? ''}` : ''}` : '非本站收錄之現任者'}</span>
+            <span class="tag">{recipient.slug ? `${normalizeParty(recipient.party ?? '')}${recipient.officeType ? `・${officeName[recipient.officeType] ?? ''}` : ''}` : '未連結人物檔案者'}</span>
           </div>
           <span class="election">{recipient.election}</span>
           <span class="recipient-amount num">NT$ {fmt(recipient.amount)}</span>

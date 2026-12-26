@@ -6,8 +6,10 @@
   import { compareRegions } from '../lib/filterOptions';
   import { normalizeParty } from '../lib/partyNames';
 
-  let { dataUrl, year, siteUrl }: { dataUrl: string; year: number; siteUrl: string } = $props();
-  let data = $state<MarginDataset | null>(null);
+  let { dataUrl, year: defaultYear, siteUrl }: { dataUrl: string; year: number; siteUrl: string } = $props();
+  let year = $state(2026);
+  let datasets = $state<(MarginDataset & { archive: MarginDataset }) | null>(null);
+  const data = $derived(year === defaultYear ? datasets : datasets?.archive);
   let loading = $state(true);
   let failed = $state(false);
   let countyCode = $state('');
@@ -28,8 +30,11 @@
     // the production build emits a regular .json file.
     const url = import.meta.env.DEV ? `${dataUrl}/` : dataUrl;
     try {
-      data = await fetchElectionJson<MarginDataset>(url);
-      const saved = readMarginLocation(new URL(window.location.href), data);
+      datasets = await fetchElectionJson<MarginDataset & { archive: MarginDataset }>(url);
+      const page = new URL(window.location.href);
+      // Old shared URLs had no year and always refer to the historical dataset.
+      if (page.searchParams.has('marginCounty') && !page.searchParams.has('marginYear')) year = datasets.archive.year;
+      const saved = data && readMarginLocation(page, data);
       if (saved) { countyCode = saved.county; townCode = saved.town; revealed = true; }
     }
     catch { failed = true; }
@@ -60,9 +65,15 @@
 <section class="margin-feature" aria-labelledby="margin-heading">
   <div class="margin-question">
     <p class="eyebrow">從你住的地方開始 <span>{year} 首長選舉</span></p>
-    <h2 id="margin-heading">你這一區，<br />上次差幾票？</h2>
+    <h2 id="margin-heading">你這一區，<br />差幾票？</h2>
     <p class="intro">選個地方，看看前兩名的距離。</p>
     <form onsubmit={reveal} aria-busy={loading}>
+      <label>選舉年度
+        <select class="form-control" id="margin-year" bind:value={year} onchange={() => { townCode = ''; revealed = false; }}>
+          <option value={2026}>2026 縣市長</option>
+          <option value={2022}>2022 縣市長與鄉鎮市區長</option>
+        </select>
+      </label>
       <div class="selects">
         <label for="margin-county">縣市
           <select class="form-control" id="margin-county" bind:value={countyCode} disabled={!data} required
@@ -71,13 +82,13 @@
             {#each countyOptions as c}<option value={c.code}>{c.name}</option>{/each}
           </select>
         </label>
-        <label for="margin-town">鄉鎮市區
+        {#if year === 2022}<label for="margin-town">鄉鎮市區
           <select class="form-control" id="margin-town" bind:value={townCode} disabled={!county}
             onchange={() => { revealed = false; }}>
             <option value="">{county ? `全${county.name.endsWith('縣') ? '縣' : '市'}（縣市長）` : '先選擇縣市'}</option>
             {#each county?.towns ?? [] as t}<option value={t.code}>{t.name}</option>{/each}
           </select>
-        </label>
+        </label>{/if}
       </div>
       <div class="actions">
         <button class="reveal" type="submit" disabled={!county}>揭曉票差</button>
@@ -87,8 +98,8 @@
     {#if failed}
       <p class="load-error" role="alert">票差資料暫時載入失敗。<button type="button" onclick={load}>重新載入</button></p>
     {/if}
-    <noscript><p>此互動需要 JavaScript。可直接<a href="/elections/2022/#overview-title">查看 2022 縣市結果</a>。</p></noscript>
-    <p class="scope">一般區區長為官派，選區後顯示全市市長選舉；鄉鎮市與原住民區可看當地首長。</p>
+    <noscript><p>此互動需要 JavaScript。可直接<a href="/elections/#counts">查看 2026 縣市結果</a>。</p></noscript>
+    {#if year === 2022}<p class="scope">一般區區長為官派，選區後顯示全市市長選舉；鄉鎮市與原住民區可看當地首長。</p>{/if}
   </div>
 
   <div class="margin-answer" aria-live="polite" aria-atomic="true">
@@ -128,10 +139,11 @@
                 </table>
               </div>
               <p class="method">有效票 {fmt(result.validVotes)} 票。票差＝最高票－次高票；得票率差＝票差 ÷ 全部有效票。當選標記依該次選舉資料，不表示目前在職。</p>
-              <a class="map-link" href="/elections/2022/#election-map">探索 2022 選舉地圖 →</a>
+              {#if county.sourceUrl}<a class="map-link" href={county.sourceUrl}>中選會計票表 ↗</a>
+              {:else}<a class="map-link" href="/elections/2022/#election-map">探索 2022 選舉地圖 →</a>{/if}
             </details>
           {/if}
-          <ShareActions title={`${year} ${selected.place}長選舉結果｜政治人物背景資料庫`} url={new URL(marginSharePath(countyCode, townCode), siteUrl).href} />
+          <ShareActions title={`${year} ${selected.place}長選舉結果｜政治人物背景資料庫`} url={new URL(marginSharePath(countyCode, townCode, year), siteUrl).href} />
         </div>
       {:else}
         <div class="unrevealed">
@@ -142,7 +154,7 @@
       {/if}
     {/key}
   </div>
-  <p class="data-note">資料來源：中選會 {year} 地方公職人員選舉得票資料（含嘉義市長重行選舉）。票差描述該次結果，不是下屆選情預測。</p>
+  <p class="data-note">資料來源：中選會 {year} 地方公職人員選舉得票資料{year === 2022 ? "（含嘉義市長重行選舉）" : ""}。</p>
 </section>
 
 <style>
@@ -152,7 +164,7 @@
   .eyebrow span { color:var(--muted);font-weight:400;letter-spacing:0; }
   h2 { font-size:clamp(28px,3.4vw,42px);font-weight:900;margin:0;line-height:1.22;letter-spacing:-.025em; }
   .intro { margin:10px 0 18px;color:var(--muted);font-size:13px; }
-  .selects { display:grid;grid-template-columns:1fr 1fr;gap:12px; }
+  .selects { display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%, 135px),1fr));gap:12px;margin-top:12px; }
   label { display:grid;gap:5px;font-size:12px;font-weight:700;min-width:0; }
   .actions { display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;margin-top:14px; }
   button { min-height:44px;cursor:pointer;border-radius:0;font-size:13px;font-weight:700; }

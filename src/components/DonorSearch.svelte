@@ -58,13 +58,13 @@
     <input id="donor-search" class="form-control" type="search" placeholder="輸入至少 2 個字或數字" aria-describedby="search-help" bind:value={search} />
   </div>
   <div class="controls">
-    <label>排序方式<select class="form-control" aria-label="排序方式" bind:value={sort}><option value="count">{mode === 'recipients' ? '捐贈企業家數' : '現任受贈人數'}</option><option value="total">{mode === 'recipients' ? '企業受贈總額' : '捐贈總額'}</option></select></label>
+    <label>排序方式<select class="form-control" aria-label="排序方式" bind:value={sort}><option value="count">{mode === 'recipients' ? '捐贈企業家數' : '已建檔受贈人數'}</option><option value="total">{mode === 'recipients' ? '企業受贈總額' : '捐贈總額'}</option></select></label>
     <label>受贈者政黨<select class="form-control" aria-label="篩選政黨" bind:value={party}><option value="">全部政黨</option>{#each parties as p}<option value={p}>{p}</option>{/each}</select></label>
     <label>受贈者職務<select class="form-control" aria-label="篩選職務" bind:value={officeType}><option value="">全部職務</option><option value="legislator">立委</option><option value="mayor_magistrate">縣市長</option><option value="councilor">議員</option></select></label>
     <label>選舉範圍<select class="form-control" aria-label="篩選選舉" bind:value={election}><option value="">全部選舉</option>{#each elections as e}<option value={e}>{ELECTION_GROUP_LABEL[e] ?? e}</option>{/each}</select></label>
     <button class="reset" on:click={reset} disabled={!active}>重設條件</button>
   </div>
-  <p class="search-help" id="search-help">{q.length === 1 ? '再輸入 1 個字或數字即可搜尋。' : mode === 'recipients' ? '依企業捐贈紀錄彙總，包含未連結本站現任者資料的受贈者；政黨與職務篩選僅適用已連結者。' : '依受贈者條件篩選，企業金額與人數會一併重新計算。'}</p>
+  <p class="search-help" id="search-help">{q.length === 1 ? '再輸入 1 個字或數字即可搜尋。' : mode === 'recipients' ? '依企業捐贈紀錄彙總，包含未連結本站人物檔案的受贈者；政黨與職務篩選僅適用已連結者。' : '依受贈者條件篩選，企業金額與人數會一併重新計算。'}</p>
 </section>
 
 <div class="load-state" aria-live="polite">
@@ -82,11 +82,11 @@
   {/if}
 {:else if q.length < 2 || !data}
   <div class="result-head"><h2><span>營利事業捐贈一覽</span></h2><p>{data ? ranking.length : initialRanking.length} 家企業</p></div>
-  <p class="result-note">列出捐贈予至少 2 位本站收錄現任者的企業，依{sort === 'count' ? '現任受贈人數' : '捐贈總額'}排序，最多顯示 50 家。展開可查看受贈明細。</p>
+  <p class="result-note">列出捐贈予至少 2 位已連結人物檔案的受贈者的企業，依{sort === 'count' ? '已建檔受贈人數' : '捐贈總額'}排序，最多顯示 50 家。展開可查看受贈明細。</p>
   <div class="donor-list">
     {#each ranking as entry, index (entry.donor.uid)}<DonorCard {entry} rank={index + 1} />{/each}
   </div>
-  {#if data && ranking.length === 0}<p class="empty">目前條件下，沒有符合至少 2 位現任受贈者的企業。可調整篩選，或直接搜尋公司名稱。</p>{/if}
+  {#if data && ranking.length === 0}<p class="empty">目前條件下，沒有符合至少 2 位已建檔受贈者的企業。可調整篩選，或直接搜尋公司名稱。</p>{/if}
 {:else}
   <p class="result-status" aria-live="polite">「{q}」的搜尋結果：政治人物 {officialHits.length} 位・營利事業 {donorHits.length} 家（各最多顯示 30 位／50 家）</p>
   {#if officialHits.length > 0}

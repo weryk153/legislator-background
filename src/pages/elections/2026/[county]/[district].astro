@@ -7,6 +7,7 @@ import { comparisonCandidate } from '../../../../lib/candidateComparisonData';
 import { loadCandidatePolicies } from '../../../../lib/candidatePolicies';
 import Base from '../../../../layouts/Base.astro';
 import ShareActions from '../../../../components/ShareActions.svelte';
+import { elected2026 } from '../../../../lib/elected2026';
 import FirstRunBadge from '../../../../components/FirstRunBadge.svelte';
 import { loadDistrictPages, type DistrictPageData } from '../../../../lib/districtPageData';
 import { districtPageHeading, districtPageDescription, districtAreaSummary } from '../../../../lib/districtPage';
@@ -83,7 +84,7 @@ const jsonLd = [
     <ShareActions client:load currentState title={heading} url={pageUrl} imageUrl={portraitCardPath(districtCardId(county.key, district.no))} imageName={`2026-${county.name}-${district.label}.png`} />
   </header>
 
-  <div id="counts"><CountyCount code={county.code} district={district.no} heading={district.label + '議員開票'} /></div>
+  <div id="counts"><CountyCount code={county.code} district={district.no} heading={district.label + '議員選舉結果'} /></div>
   <p>票數及當選註記依中選會計票表整理。當選名單以選委會公告為準。</p>
   <section class="scope" aria-labelledby="scope-title">
     <h2 id="scope-title">選區範圍與名單狀態</h2>
@@ -92,12 +93,12 @@ const jsonLd = [
       ? <p class="note"><a href={`${area.source.pdfUrl}#page=${area.source.pages[0]}`} target="_blank" rel="noopener noreferrer">2026 中選會選區公告 ↗</a>・公告 {area.source.publishedOn}・本站核對 {area.source.reviewedOn}</p>
       : <p class="note">2026 範圍尚待本站核對，請以選委會公告為準。</p>}
     {area.note && area.towns.length > 0 && <p class="note">{area.note}</p>}
-    <p class="note">名單版本：<a href={ballotSource.url} target="_blank" rel="noopener noreferrer">{candidateSourceLabel(ballotSource)} ↗</a>・更新 {ballotSource.tableDate}。{ballotSource.note}</p>
+    <p class="note">名單版本：<a href={ballotSource.url} target="_blank" rel="noopener noreferrer">{candidateSourceLabel(ballotSource)} ↗</a>・更新 {ballotSource.tableDate}。</p>
   </section>
 
   <section aria-labelledby="candidates-title">
     <CandidateComparison client:load candidates={comparison} canonical={pageUrl} {heading} />
-    <p class="note">依{candidates.every(({ candidate }) => candidate.number !== null) ? '號次' : '中選會名冊順序'}排列。學歷為來源摘錄，非完整簡歷或最高學歷判定；2026 公報公布後，矛盾資料以該屆公報為準。</p>
+    <p class="note">依{candidates.every(({ candidate }) => candidate.number !== null) ? '號次' : '中選會名冊順序'}排列。學歷為來源摘錄，非完整簡歷或最高學歷判定；如有差異，以 2026 年公報為準。</p>
     <ul class="candidates">
       {candidates.map(({ candidate: c, official, education }) => {
         const records = educationForDisplay(education);
@@ -110,7 +111,7 @@ const jsonLd = [
           <article>
             <header class="person-head">
               <h3>{c.number !== null && <small>{c.number} 號</small>}{c.slug ? <a href={`/officials/${c.slug}/`}>{c.name}</a> : c.name}</h3>
-              <FirstRunBadge evidence={c.firstRun} name={c.name} />
+              {c.slug && elected2026.has(c.slug) && <small class="winner26">當選</small>}<FirstRunBadge evidence={c.firstRun} name={c.name} />
               <p class="party">{emblem && <img src={emblem} alt="" width="18" height="18" loading="lazy" />}{partyLabel(c)}</p>
             </header>
             <div class="excerpt">

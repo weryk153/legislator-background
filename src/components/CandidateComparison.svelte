@@ -143,7 +143,7 @@
           <input type="checkbox" aria-label={`比較 ${person.name}`} checked={ids.includes(person.id)}
             disabled={!ready || (!ids.includes(person.id) && ids.length >= MAX_COMPARISON)}
             onchange={() => update(toggleComparison(ids, person.id))} />
-          <span><strong>{person.name}</strong><small>{person.number !== null ? `${person.number} 號・` : ''}{person.party}</small></span>
+          <span><strong>{person.name}</strong><small>{person.number !== null ? `${person.number} 號・` : ''}{person.party}{#if person.elected} · 當選{/if}</small></span>
         </label>
       {/each}
     </div>
@@ -175,7 +175,7 @@
                 <div class="identity">
                   {#if person.photoUrl}<img src={person.photoUrl} alt={`${person.name}照片`} width="76" height="96" loading="lazy" />
                   {:else}<div class="no-photo">照片<br />尚未收錄</div>{/if}
-                  <div><h4>{#if person.slug}<a class="person-link" href={`/officials/${person.slug}/`} aria-label={`${person.name}完整人物資料`}>{person.name}</a>{:else}{person.name}{/if}</h4><p>{person.number !== null ? `${person.number} 號・` : ''}{person.party}</p></div>
+                  <div><h4>{#if person.slug}<a class="person-link" href={`/officials/${person.slug}/`} aria-label={`${person.name}完整人物資料`}>{person.name}</a>{:else}{person.name}{/if}</h4><p>{person.number !== null ? `${person.number} 號・` : ''}{person.party}{#if person.elected} · 當選{/if}</p></div>
                 </div>
               </th>
             {/each}
@@ -211,7 +211,7 @@
                 <div class="pair-identity">
                   {#if person.photoUrl}<img src={person.photoUrl} alt="" width="56" height="72" loading="lazy" />
                   {:else}<div class="mobile-no-photo">照片<br />待補</div>{/if}
-                  <h4>{#if person.slug}<a class="person-link" href={`/officials/${person.slug}/`} aria-label={`${person.name}完整人物資料`}>{person.name}</a>{:else}{person.name}{/if}</h4><p>{person.number !== null ? `${person.number} 號・` : ''}{person.party}</p>
+                  <h4>{#if person.slug}<a class="person-link" href={`/officials/${person.slug}/`} aria-label={`${person.name}完整人物資料`}>{person.name}</a>{:else}{person.name}{/if}</h4><p>{person.number !== null ? `${person.number} 號・` : ''}{person.party}{#if person.elected} · 當選{/if}</p>
                 </div>
               </th>
             {/each}

@@ -1,3 +1,4 @@
+import { elected2026 } from './elected2026';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { GraphData } from './types';
@@ -7,7 +8,15 @@ import type { GraphData } from './types';
 export function loadGraph(): GraphData {
   try {
     const path = join(process.cwd(), 'src', 'data', 'graph.json');
-    return JSON.parse(readFileSync(path, 'utf8')) as GraphData;
+    const graph = JSON.parse(readFileSync(path, 'utf8')) as GraphData;
+    for (const node of graph.nodes) {
+      const result = node.slug && elected2026.get(node.slug);
+      if (result) {
+        node.officeType = node.subtype = result.officeType;
+        node.party = result.party;
+      }
+    }
+    return graph;
   } catch {
     return { nodes: [], edges: [] };
   }

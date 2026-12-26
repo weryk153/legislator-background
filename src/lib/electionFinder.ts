@@ -6,6 +6,7 @@ import { districtTowns } from './countyPage';
 import { districtPagePath } from './districtPage';
 
 export interface ElectionCandidate {
+  elected?: boolean;
   name: string;
   party: string;
   county: string;

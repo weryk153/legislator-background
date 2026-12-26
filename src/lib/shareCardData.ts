@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { loadOfficials } from './data';
 import { excludedCandidacies, loadCandidacies } from './candidacy';
+import { elected2026 } from './elected2026';
 import { educationForDisplay, loadCandidateEducation } from './candidateEducation';
 import { careerText } from './careerCategory';
 import { loadCandidatePolicies } from './candidatePolicies';
@@ -105,8 +106,8 @@ async function buildCards(): Promise<Map<string, ShareCardData>> {
     const origin = (process.env.SITE_URL || 'https://legislator-background.pages.dev').replace(/\/$/, '');
     cards.set(id, {
       id, kind: 'person', heading: o.name,
-      subtitle: candidacy ? `2026 ${candidacy.role}候選人${candidacy.number != null ? `・${candidacy.number} 號` : ''}` : excludedCandidacies().has(o.slug) && o.officeType === 'candidate' ? '2026 登記參選・未通過資格審查' : officeRole(o.officeType, o.district),
-      detail: `${shortParty(o.party)}${candidacy ? '' : `・${o.district}`}`,
+      subtitle: elected2026.has(o.slug) ? `2026 ${elected2026.get(o.slug)!.role}當選` : candidacy ? `2026 ${candidacy.role}候選人${candidacy.number != null ? `・${candidacy.number} 號` : ''}` : excludedCandidacies().has(o.slug) && o.officeType === 'candidate' ? '2026 登記參選・未通過資格審查' : officeRole(o.officeType, o.district),
+      detail: `${shortParty(elected2026.get(o.slug)?.party ?? o.party)}${candidacy ? '' : `・${o.district}`}`,
       note: o.departedReason ? '已非現任・任內公開資料與來源' : '學經歷與公開紀錄・逐筆附出處',
       date: dates.sort().at(-1)!,
       url: `${origin}/officials/${o.slug}/`,

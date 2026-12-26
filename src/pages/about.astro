@@ -2,6 +2,15 @@
 import Base from "../layouts/Base.astro";
 import TitleCard from "../components/TitleCard.astro";
 import SectionHead from "../components/SectionHead.astro";
+import { loadCandidacies } from '../lib/candidacy';
+import policies from '../data/candidate-policies.json';
+import education from '../data/candidate-education.json';
+import { elected2026 } from '../lib/elected2026';
+const roster = loadCandidacies();
+const covered = education.candidates.filter(c => roster.has(c.slug) && c.records.length).length;
+const withPolicies = policies.candidates.filter(c => roster.has(c.slug) && c.records.length);
+const chiefs = withPolicies.filter(c => !c.role.endsWith('議員'));
+const topics = withPolicies.reduce((sum,c) => sum + c.records.reduce((n,r) => n + r.proposals.length, 0),0);
 const sections = [
   { id: "scope", label: "收錄範圍與屆別" },
   { id: "sources", label: "資料來源" },
@@ -43,10 +52,10 @@ const sections = [
       <p>本站以「屆別」為基準收錄：</p>
       <ul>
         <li>立法委員：第11屆（2024年1月當選，任期至2028年）。</li>
-        <li>縣市首長、縣市議員：2022年11月當選（縣市議員多為第20屆，任期至2026年）。</li>
-        <li>2026年縣市長候選人：全數 81 位皆建有個人檔案；其中目前並非本站收錄公職者，標示為「參選人」，不列入總覽的公職名冊。縣市議員候選人列於<a href="/elections/">九合一選舉</a>頁，已有檔案者連結至其個人頁。</li>
+        <li>首頁列出 2026 年地方選舉 {elected2026.size} 位縣市長及議員當選人。<a href="/#counties">各縣市施政監督</a>可查首長政見進度、議員歷屆問政紀錄與原始文件。</li>
+        <li><a href="/elections/">九合一選舉</a>保留本屆 {roster.size} 位候選人的號次、得票及政見查詢。2022 地方公職與第 11 屆立委名冊另列於首頁。</li>
       </ul>
-      <p>任期內因解職、當選無效、辭職或逝世而離任者，<strong>保留於名冊並標註「已解職」及原因</strong>，不逕予刪除，其資料為任內當選時之公開紀錄。停職（如經一審判決停職之首長）仍為現任，不另標註。</p>
+        <p>當選註記依中選會計票表整理，後續就職、遞補與離任以主管機關公告為準。歷屆名冊保留原任期資料與已查證的解職原因。</p>
     </section>
 
     <section class="sec" id="sources" aria-labelledby="sources-title">
@@ -55,11 +64,11 @@ const sections = [
       <ul>
         <li>司法判決：司法院裁判書開放資料（公開判決，經人工確認身分後上架）</li>
         <li>經歷／背景：立法院官方資料（立委）、中選會選舉紀錄；縣市首長之歷任職務另參考維基百科並標註出處</li>
-        <li>爭議報導：現任公職者之爭議，整理自維基百科與所附媒體報導（程式擷取，僅保留有原始新聞來源者，未經本站逐筆查核）；2026年縣市長候選人之爭議，由本站以新聞、法院與政府公開資料查證，經兩輪查證與獨立核對後才上架（收錄原則見下方）</li>
+        <li>爭議報導：公職人物之爭議，整理自維基百科與所附媒體報導（程式擷取，僅保留有原始新聞來源者，未經本站逐筆查核）；2026年縣市長候選人之爭議，由本站以新聞、法院與政府公開資料查證，經兩輪查證與獨立核對後才上架（收錄原則見下方）</li>
         <li>財產申報：監察院公職人員財產申報公報（程式自動解析 PDF）</li>
         <li>政治獻金：監察院政治獻金公開查閱平臺（政治獻金）</li>
-        <li>候選人學歷：依歷年選舉公報、立法院與政府人物介紹、學校及候選人公開簡歷、新聞、中選會歷年登記資料整理。2026-10-16 涵蓋全部 1,583 位縣市長與議員候選人的學歷欄，其中 1,170 位已有資料、413 位待補。舊資料標明年份；只有學歷程度者不推定校名，也不視為目前最高學歷。2026 年選舉公報公布後，如有矛盾，以該屆公報為準。</li>
-        <li>2026 政見：逐筆核對候選人公開發言的新聞報導、競選資料、公民團體公開承諾紀錄或選舉公報，改寫為摘要並保留發表日期、來源刊登日及本站核對日。2026-10-16 已盤點全國81位首長候選人，收錄75位、289項摘要，涵蓋22縣市；其餘6位保留待補來源與查核說明。這仍是部分政見收錄，非完整清單。發表日期記錄本次公開發表或重申的時間，不一定是首次提出之日；來源未載明確日期時直接標示未知。</li>
+        <li>候選人學歷：依選舉公報、政府及學校資料、本人簡歷與新聞整理。正式名冊 {roster.size} 人中，{covered} 人有學歷紀錄，{roster.size-covered} 人尚未收錄。保留原始年份與修業狀態，僅列校名不推定已取得學位。</li>
+        <li>2026 政見：截至 {policies.updatedOn}，收錄 {chiefs.length} 位首長候選人、{withPolicies.length-chiefs.length} 位議員候選人，共 {topics} 項摘要。依公報、本人發言、公民團體承諾與報導整理，區分發表、刊登及查核日期。未收錄不代表未發表。</li>
       </ul></div>
       <div class="source-group"><h3>照片與政黨圖示</h3><ul>
         <li>議員照片：各縣市議會官網議員介紹頁（官方肖像，程式下載縮圖並標註來源）</li>
@@ -77,7 +86,7 @@ const sections = [
           </ul>
         </li>
         <li>選舉結果：中央選舉委員會投開票資料（2018、2022年地方公職人員選舉；2022年嘉義市長重行選舉；2023年起議員缺額補選）</li>
-        <li>2026年候選人名單：中央選舉委員會候選人名冊（依選務進度更新：登記名冊 → 審定名單 → 抽籤號次 → 公告名單）</li>
+        <li>2026年候選人名單：中央選舉委員會候選人名冊及各選委會號次公告。當選標示依中選會計票表，個人頁附原表連結。</li>
       </ul>
       </div>
       <p class="source-note">本站<strong>非官方網站</strong>，僅彙整上述公開資料並標註出處。</p>
@@ -113,7 +122,7 @@ const sections = [
       <ul>
         <li><strong>查證後上架</strong>：每筆判決均經人工確認當事人身分、並查閱至最新審級（含上訴改判、發回更審、二審改判無罪等）後才上架，避免以一審結果誤載已獲改判者；<strong>尚未定讞之案件明確標示「未定讞」</strong>，提醒讀者該結果可能於上訴後變更。</li>
         <li><strong>發現與比對方法</strong>：除司法院裁判書全文檢索外，另以判決書「當事人（litigant）」索引之第三方查詢工具（法律人 LawPlayer，其資料同源於司法院開放裁判書）交叉發現案件，並以<strong>出生年、性別、選區及媒體報導</strong>比對，破除同名同姓誤判，僅在確認為本人後才對應上架。</li>
-        <li><strong>涵蓋的罪類</strong>：詐領公費助理費、貪污、收受賄賂、圖利、賄選等，<strong>判決書會載明當事人公職身分</strong>的案件，已就現任縣市議員、縣市首長與立法委員系統性清查。</li>
+        <li><strong>涵蓋的罪類</strong>：詐領公費助理費、貪污、收受賄賂、圖利、賄選等，<strong>判決書會載明當事人公職身分</strong>的案件，查核範圍依各人物頁所列來源及日期為準。</li>
         <li><strong>個人犯罪的查證限制</strong>：公共危險（酒駕）、傷害、毒品、一般詐欺等<strong>個人犯罪</strong>，判決書通常不載明公職身分；本站已透過當事人索引交叉比對，並以出生年／性別／選區／媒體報導逐一確認，<strong>僅收錄確認為本人者，身分無法確認者寧缺勿濫</strong>（故仍可能有遺漏），並以每日開放資料接續最新案件。如有遺漏歡迎回報。</li>
         <li><strong>去識別化</strong>：部分判決將姓名以代號或略去末字方式去識別化；本站僅在經多方報導交叉確認身分後，才將該判決對應至特定人。</li>
       </ul>

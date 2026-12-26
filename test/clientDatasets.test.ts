@@ -1,5 +1,5 @@
 import { expect, it } from 'vitest';
-import { clientDataset, rosterDataset, electionsDataset, connectionsDataset, rankingsDataset } from '../src/lib/clientDatasets';
+import { electedDataset, clientDataset, rosterDataset, electionsDataset, connectionsDataset, rankingsDataset } from '../src/lib/clientDatasets';
 import { loadOfficials } from '../src/lib/data';
 import { toListRow } from '../src/lib/transform';
 import { filterElectionCandidates } from '../src/lib/electionFinder';
@@ -43,4 +43,16 @@ it('rankings cover the committed roster with finite values and no raw report or 
     expect(result.rows.every(row => Number.isFinite(row.value) && row.value >= 0)).toBe(true);
     expect(result.rows.every((row, i) => !i || row.value <= result.rows[i-1].value)).toBe(true);
   }
+});
+
+it('links every elected local official to the same winner in candidate lookup', async () => {
+  const { data } = await electedDataset();
+  const chiefs = data.filter(row => row.officeType === 'mayor_magistrate');
+  expect(chiefs).toHaveLength(22);
+  expect(new Set(chiefs.map(row => row.region)).size).toBe(22);
+  expect(data.filter(row => row.officeType === 'councilor')).toHaveLength(919);
+  expect(new Set(data.map(row => row.id)).size).toBe(941);
+  expect(chiefs.find(row => row.region === '新北市')?.name).toBe('李四川');
+  expect(electionsDataset().data.candidates.filter(c => c.elected).map(c => c.slug).sort())
+    .toEqual(data.map(row => row.slug).sort());
 });

@@ -119,9 +119,9 @@
       {:else}
         <span class="nm">{c.name}</span>
       {/if}
-      <FirstRunBadge evidence={c.firstRun} name={c.name} />
+      {#if c.elected}<small class="winner26">當選</small>{/if}<FirstRunBadge evidence={c.firstRun} name={c.name} />
       <span class="cand-party">{normalizeParty(c.partyName)}</span>
-      {#if c.identity}<span class="cand-id">{c.identity}</span>{/if}
+      {#if c.identity}<span class="cand-id">參選時：{c.identity}</span>{/if}
     </span>
   </li>
 {/snippet}
@@ -238,7 +238,7 @@
     {#if candidateSource}
       <p class="cand-source">
         資料：<a href={candidateSource.url} rel="noopener" target="_blank">{candidateSourceLabel(candidateSource)}</a>，
-        製表 {candidateSource.tableDate}。{candidateSource.note ?? ''}
+        製表 {candidateSource.tableDate}。
       </p>
     {/if}
   {:else if area}

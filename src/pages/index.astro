@@ -5,17 +5,17 @@ import OfficialTable from "../components/OfficialTable.svelte";
 import { COUNTY_KEYS } from "../lib/countyKeys";
 import SectionHead from "../components/SectionHead.astro";
 import ElectionMargin from "../components/ElectionMargin.svelte";
-import { rosterDataset, marginsDataset } from "../lib/clientDatasets";
+import { electedDataset, rosterDataset, marginsDataset } from "../lib/clientDatasets";
 import { queryList } from "../lib/filterSort";
 import { partiesBySeats } from "../lib/filterOptions";
 import { loadDailyEditions, displayDate } from "../lib/dailyBrief";
 const latestBrief = loadDailyEditions()[0];
 
-// 參選人檔案由選舉頁進入，不列入總覽（總覽收錄對象為現任公職）。
-const dataset = await rosterDataset();
+const archive = await rosterDataset();
+const dataset = await electedDataset();
 const margins = await marginsDataset();
 const rows = dataset.data;
-const datasetDesc = `查詢台灣 ${rows.length} 位立法委員、縣市首長與縣市議員的經歷、司法判決、爭議報導與財產申報，每筆皆附公開資料出處。`;
+const datasetDesc = `查詢台灣 ${rows.length} 位 2026 年當選縣市首長與縣市議員的經歷、司法判決、爭議報導與財產申報，每筆皆附公開資料出處。`;
 const desc = "查閱全臺 22 縣市議員的問政紀錄，追蹤地方首長的競選承諾，對照主管機關文件與生效日期，並查閱政治獻金、財產申報及人物關係的公開紀錄。";
 const siteUrl = Astro.site ? Astro.site.href.replace(/\/$/, "") : "";
 const jsonLd = [
@@ -69,9 +69,13 @@ const jsonLd = [
   <ElectionMargin client:visible dataUrl={margins.url} year={margins.data.year} siteUrl={Astro.site?.href ?? Astro.url.origin} />
 
   </details>
-  <div class="roster-heading"><SectionHead text="名冊" /></div>
-  <p class="term-note">收錄對象：第11屆立法委員（2024年當選）、2022年當選之縣市首長與縣市議員（任期至2026）。任內已解職者保留並標註「已解職」。</p>
-  <OfficialTable client:load rows={queryList(rows, { sort: "judgments", search: "" }).slice(0, 24)} initialCount={rows.length} initialRegions={[...new Set(rows.map(r => r.region))]} initialParties={partiesBySeats(rows)} dataUrl={dataset.url} />
+  <div class="roster-heading"><SectionHead text="2026 地方當選名單" /></div>
+  <p class="term-note">依中選會計票表列出當選人及參選時的政黨。就職、遞補與離任以主管機關公告為準。</p>
+  <OfficialTable client:load rows={queryList(rows, { sort: "judgments", search: "" }).slice(0, 24)} initialCount={rows.length} initialRegions={[...new Set(rows.map(r => r.region))]} initialParties={partiesBySeats(rows)} dataUrl={dataset.url} localOnly />
+  <details class="archive"><summary>第 11 屆立法委員與 2022 地方公職名冊</summary>
+    <p class="term-note">以下依原屆別列出，保留已離任者的任內資料。</p>
+    <OfficialTable client:visible rows={queryList(archive.data, { sort: "judgments", search: "" }).slice(0,24)} initialCount={archive.data.length} initialRegions={[...new Set(archive.data.map(r => r.region))]} initialParties={partiesBySeats(archive.data)} dataUrl={archive.url} />
+  </details>
   <style>
     .connection-entry { display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;margin-top:14px;padding:18px 20px;border:1px solid var(--line-strong); }
     .connection-entry:hover { background:var(--row-hover); }
