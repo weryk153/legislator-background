@@ -1,0 +1,88 @@
+{
+  "number": 44,
+  "date": "2026-12-27",
+  "label": "早報",
+  "publishedAt": "2026-12-27T06:59:21+08:00",
+  "updatedAt": "2026-12-27T06:59:21+08:00",
+  "cutoffAt": "2026-12-27T06:59:21+08:00",
+  "stories": [
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-26",
+      "id": "changhua-four-chang-nomination-dec26",
+      "region": "彰化縣",
+      "shortTitle": "張建豐爭取國民黨提名",
+      "title": "彰化第4選區立委補選，前縣農會總幹事張建豐爭取國民黨提名",
+      "summary": [
+        "陳素月就任彰化縣長後，原任立委席次出缺。彰化縣農會前總幹事張建豐26日宣布爭取國民黨提名。他表示，希望運用在農會和縣府的工作經驗，爭取中央資源協助農業和傳統產業轉型。",
+        "國民黨彰化縣黨部表示，將向黨中央提報符合資格的有意參選者。若協調未能取得共識，可能以黨內民調評估人選。"
+      ],
+      "qualification": "張建豐表達的是參選意願，徵召人選仍由國民黨中央決定。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "中華日報",
+          "title": "台中彰化立委補選 藍白加速人選布局",
+          "url": "https://www.cdns.com.tw/articles/1511417",
+          "publishedOn": "2026-12-26",
+          "reviewedAt": "2026-12-27T06:59:21+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-26",
+      "id": "new-taipei-chen-cooperation-dec26",
+      "region": "新北市",
+      "shortTitle": "陳世軒說明議長選舉合作範圍",
+      "title": "新北副議長選後，陳世軒澄清合作告一段落指的是議會選舉",
+      "summary": [
+        "民眾黨新北市議員陳世軒26日說明，他在副議長選後談到藍白合作結束，指的是這次議會選舉已經結束，接下來將回到議員職務，與不同黨派議員合作。",
+        "25日改選時，民眾黨支持國民黨蔣根煌競選議長，副議長則由陳世軒自行參選。蔣根煌以37票連任，國民黨陳鴻源在副議長第二輪投票以一票之差勝出。"
+      ],
+      "qualification": "陳世軒表示，2028年是否合作仍應由民意決定。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "新北正副議長風波 陳世軒自清：「藍白不再合作」發言被斷章取義",
+          "url": "https://udn.com/news/story/125082/9963951",
+          "publishedOn": "2026-12-27",
+          "reviewedAt": "2026-12-27T06:59:21+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-26",
+      "id": "keelung-speaker-party-response-dec26",
+      "region": "基隆市",
+      "shortTitle": "基隆正副議長改選後，兩黨主委回應",
+      "title": "基隆正副議長改選失利，林沛祥表態續任，林明智說將檢討輔選安排",
+      "summary": [
+        "基隆市議會25日選出藍敏煌、蔡旺璉擔任正副議長。國民黨提名的兩人都未當選，市黨部主委林沛祥26日被問到是否請辭時表示，傾向留下承擔責任，將和黨中央討論後續做法。",
+        "民進黨市議員鄭文婷質疑市黨部在議員選舉期間的輔選安排，要求主委林明智請辭。林明智回應，黨部有責任協助所有獲提名的議員候選人，會檢討議員反映的問題。"
+      ],
+      "qualification": "林明智表示，市黨部將於下週開會處理議員陳宜在議長選舉的投票爭議，處分仍待會議決定。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "自由時報",
+          "title": "基隆議長選舉慘敗拒請辭 林沛祥：負重前行",
+          "url": "https://news.ltn.com.tw/news/politics/paper/1783836",
+          "publishedOn": "2026-12-27",
+          "reviewedAt": "2026-12-27T06:59:21+08:00"
+        }
+      ]
+    }
+  ]
+}
