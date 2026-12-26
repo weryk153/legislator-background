@@ -1,6 +1,6 @@
 {
   "electionYear": 2026,
-  "updatedOn": "2026-12-25",
+  "updatedOn": "2026-12-26",
   "candidates": [
     {
       "slug": "cand-李四川-新北市",
@@ -2851,7 +2851,7 @@
           "id": "2026-lienchiang-gazette-mayor-1",
           "title": "第9屆連江縣縣長選舉公報政見選錄",
           "announcedOn": null,
-          "reviewedOn": "2026-12-24",
+          "reviewedOn": "2026-12-26",
           "source": {
             "type": "gazette",
             "title": "連江縣選委會：第9屆縣長選舉公報，1號王忠銘",
@@ -2884,8 +2884,16 @@
               "summary": "主張修改生育補助辦法，提高人工生育補助金額。"
             },
             {
-              "topic": "行政組織精簡",
-              "summary": "主張精簡行政組織，提升公務服務與行政效率。"
+              "topic": "行政組織擴編",
+              "summary": "主張擴編行政組織，改善為民服務並提高行政效率。"
+            },
+            {
+              "topic": "新新臺馬輪",
+              "summary": "主張規劃新建「新新臺馬輪」，改善離島交通。公報未列經費與建造期程。"
+            },
+            {
+              "topic": "南向旅遊市場",
+              "summary": "主張透過多元行銷推廣馬祖觀光，開拓南向旅遊市場。"
             }
           ]
         }
@@ -11214,6 +11222,151 @@
             {
               "topic": "停車空間",
               "summary": "主張活化閒置空間增設停車場。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "連恩典",
+      "slug": "c-連恩典-國民黨-基隆市第06選舉區",
+      "role": "基隆市第6選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-6-1",
+          "title": "第21屆基隆市議員第6選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-26",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第6選舉區選舉公報，1號連恩典",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/06%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E5%85%AD%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "社區風雨操場",
+              "summary": "爭取在社區增設風雨操場。"
+            },
+            {
+              "topic": "跨市自行車道",
+              "summary": "爭取完成與新北市銜接的自行車道路段。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "莫璦緁",
+      "slug": "cand-莫璦緁-基隆市第6選舉區",
+      "role": "基隆市第6選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-6-2",
+          "title": "第21屆基隆市議員第6選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-26",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第6選舉區選舉公報，2號莫璦緁",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/06%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E5%85%AD%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "暖暖街電纜地下化",
+              "summary": "主張將暖暖街主要路段的電纜移至地下，改善通行空間。"
+            },
+            {
+              "topic": "暖暖街夜市",
+              "summary": "主張重新規劃暖暖街夜市，發展地方觀光。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "蔡長宏",
+      "slug": "cand-蔡長宏-基隆市第6選舉區",
+      "role": "基隆市第6選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-6-3",
+          "title": "第21屆基隆市議員第6選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-26",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第6選舉區選舉公報，3號蔡長宏",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/06%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E5%85%AD%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "暖暖公有市場",
+              "summary": "爭取利用暖暖區公有土地規劃興建市場。"
+            },
+            {
+              "topic": "立體停車場",
+              "summary": "主張待暖暖消防分隊搬遷後，推動派出所遷入原址，再拆除後方宿舍興建立體停車場。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "朱書昕",
+      "slug": "cand-朱書昕-基隆市第6選舉區",
+      "role": "基隆市第6選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-6-4",
+          "title": "第21屆基隆市議員第6選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-26",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第6選舉區選舉公報，4號朱書昕",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/06%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E5%85%AD%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "雙北快捷公車",
+              "summary": "爭取增加往返雙北的快捷公車班次，縮短通勤等候時間。"
+            },
+            {
+              "topic": "公托與公幼",
+              "summary": "主張增加公共托育與公立幼兒園名額，並設置多功能室內親子空間。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "陳冠羽",
+      "slug": "c-陳冠羽-無黨籍及未經政黨推薦-基隆市第06選舉區",
+      "role": "基隆市第6選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-6-5",
+          "title": "第21屆基隆市議員第6選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-26",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第6選舉區選舉公報，5號陳冠羽",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/06%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E5%85%AD%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "公車班次",
+              "summary": "要求市府推動公車路網改革，穩定尖峰時段班次。"
+            },
+            {
+              "topic": "車站轉乘動線",
+              "summary": "主張改善臺鐵八堵站與暖暖站周邊停車及轉乘動線，串聯鐵路、公車與未來捷運。"
             }
           ]
         }
