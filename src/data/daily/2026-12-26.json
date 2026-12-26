@@ -3,8 +3,8 @@
   "date": "2026-12-26",
   "label": "早報",
   "publishedAt": "2026-12-26T07:02:15+08:00",
-  "updatedAt": "2026-12-26T11:58:28+08:00",
-  "cutoffAt": "2026-12-26T11:58:28+08:00",
+  "updatedAt": "2026-12-26T18:04:22+08:00",
+  "cutoffAt": "2026-12-26T18:04:22+08:00",
   "stories": [
     {
       "category": "election",
@@ -105,6 +105,74 @@
           "url": "https://udn.com/news/story/125082/9963129",
           "publishedOn": "2026-12-26",
           "reviewedAt": "2026-12-26T11:58:28+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-26",
+      "id": "changhua-legislator-four-shortlist-dec26",
+      "region": "彰化縣",
+      "shortTitle": "張雪如表明不參加立委補選",
+      "title": "彰化第4選區立委補選，張雪如表明不參選，民眾黨地方公職推舉賴銀柱",
+      "summary": [
+        "陳素月就任彰化縣長後，原任的彰化縣第4選區立委席次出缺。縣議員張雪如在25日議長選舉投給曾溫泉，未依民眾黨指示投給自己。民眾黨中評會26日開除她的黨籍，她隨後表示不參加這次立委補選。",
+        "民眾黨主席黃國昌26日中午在彰化與地方公職座談。聯合報引述地方人士說法，與會者推舉縣黨部副主委賴銀柱，賴銀柱也在會中表達參選意願。"
+      ],
+      "qualification": "地方推舉仍須經民眾黨中央決議。張雪如表明不參選，並非已登記後退選。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "彰化議長選舉投藍…白營張雪如遭開除民眾黨籍 喊話「無悔跑票」",
+          "url": "https://udn.com/news/story/125082/9963663",
+          "publishedOn": "2026-12-26",
+          "reviewedAt": "2026-12-26T18:04:22+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "黃國昌彰化座談拍板人選？將由賴銀柱投入立委補選 考驗藍白整合",
+          "url": "https://udn.com/news/story/125082/9963720",
+          "publishedOn": "2026-12-26",
+          "reviewedAt": "2026-12-26T18:04:22+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "張雪如遭除名…彰化第四選區立委補選 民眾黨推「台灣第一筷」創辦人",
+          "url": "https://udn.com/news/story/125082/9963718",
+          "publishedOn": "2026-12-26",
+          "reviewedAt": "2026-12-26T18:04:22+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-26",
+      "id": "taichung-legislator-seven-consultation-dec26",
+      "region": "臺中市",
+      "shortTitle": "吳皇昇證實獲徵詢參選",
+      "title": "臺中第7選區立委補選，吳皇昇證實民眾黨已徵詢，國民黨仍在尋求人選",
+      "summary": [
+        "何欣純當選臺中市長後，大里、太平兩區的立委席次將補選。民眾黨政策會執行長吳皇昇26日證實，黨內已徵詢他參選的意願。他表示，若黨有需要會全力投入。",
+        "國民黨臺中市黨部副主委陳明振表示，市黨部傾向與民眾黨合作，目前仍在徵詢地方意見，待黨內有較明確的人選後再協調。"
+      ],
+      "qualification": "吳皇昇表示，是否獲徵召仍須經民眾黨中央委員會決議。兩黨尚未公布共同人選。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "傳民眾黨徵召投入台中立委補選 吳皇昇：戰士沒有選擇戰場的權利",
+          "url": "https://udn.com/news/story/125082/9963729",
+          "publishedOn": "2026-12-26",
+          "reviewedAt": "2026-12-26T18:04:22+08:00"
         }
       ]
     }
