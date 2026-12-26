@@ -2,6 +2,7 @@
 // 執行：pnpm build && pnpm audit:seo
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join, relative } from 'node:path';
+import { COUNTY_KEYS } from '../../src/lib/countyKeys';
 import { parse } from 'node-html-parser';
 
 const dist = join(process.cwd(), 'dist');
@@ -64,7 +65,17 @@ for (const file of walk(dist)) {
   }
   // 人物與各地名冊不能只留在 JavaScript 資料中。
   if (/^\/officials\//.test(route) && !root.querySelector('#careers')) fail('缺少靜態人物經歷區');
-  if (/^\/elections\/2026\/[^/]+\/$/.test(route) && !root.querySelector('#chief-title')) fail('缺少靜態縣市候選人區');
+  const special = '/elections/2026/special/';
+  if (route === special) {
+    if (!root.querySelector('#atlas-title') || !root.querySelector('#comparison-table')) fail('缺少選舉特輯地圖或縣市對照');
+    for (const { key } of COUNTY_KEYS) {
+      if (!root.querySelector(`a[href="${special}${key}/"]`)) fail('缺少縣市特輯連結 ' + key);
+    }
+  } else if (route === special + 'analysis/') {
+    if (root.querySelectorAll('.county-panel').length !== COUNTY_KEYS.length) fail('特輯分析縣市數有誤');
+  } else if (route.startsWith(special)) {
+    if (!root.querySelector('.race-duel')) fail('缺少縣市特輯得票對照');
+  } else if (/^\/elections\/2026\/[^/]+\/$/.test(route) && !root.querySelector('#chief-title')) fail('缺少靜態縣市候選人區');
   if (/^\/elections\/2026\/[^/]+\/district-\d+\/$/.test(route) && !root.querySelector('.candidates h3')) fail('缺少靜態選區候選人');
 }
 for (const url of sitemap) if (!indexed.has(url)) errors.push(`sitemap 指向未通過索引頁清單的網址：${url}`);
