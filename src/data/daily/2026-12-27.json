@@ -3,8 +3,8 @@
   "date": "2026-12-27",
   "label": "早報",
   "publishedAt": "2026-12-27T06:59:21+08:00",
-  "updatedAt": "2026-12-27T06:59:21+08:00",
-  "cutoffAt": "2026-12-27T06:59:21+08:00",
+  "updatedAt": "2026-12-27T11:59:28+08:00",
+  "cutoffAt": "2026-12-27T11:59:28+08:00",
   "stories": [
     {
       "category": "election",
@@ -81,6 +81,57 @@
           "url": "https://news.ltn.com.tw/news/politics/paper/1783836",
           "publishedOn": "2026-12-27",
           "reviewedAt": "2026-12-27T06:59:21+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-27",
+      "id": "taichung-seven-nomination-poll-dec27",
+      "region": "臺中市",
+      "shortTitle": "臺中立委補選，林家興提議民調整合",
+      "title": "臺中第7選區立委補選，林家興提議藍白以民調整合，何明杰表態願接受徵召",
+      "summary": [
+        "臺中市大里、太平立委補選，上屆代表國民黨參選的林家興27日表示，希望再度參選。若國民黨與民眾黨合作，他主張透過公平的民調決定共同人選，最終尊重黨中央決定。",
+        "民眾黨臺中市黨部主委陳清龍表示，市議員江和樹無意投入補選，黨中央擬改徵召政策會執行長吳皇昇。國民黨市黨部主委蘇柏興肯定吳皇昇，但表示仍須徵詢黨內意見。",
+        "民進黨前臺中市黨部主委何明杰27日表示，若獲徵召願意參選，也願協助輔選。原任立委、現任臺中市長何欣純說，黨主席賴清德仍在徵詢人選。"
+      ],
+      "qualification": "民調是林家興的提議，兩黨尚未議定整合方式。依陳清龍說法，民眾黨預計12月28日召開臨時中央委員會討論徵召案，人選仍待決議。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "台中立委補選 國民黨可能人選林家興表態：藍白合應有公平機制",
+          "url": "https://udn.com/news/story/125082/9964407",
+          "publishedOn": "2026-12-27",
+          "reviewedAt": "2026-12-27T11:59:28+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "自由時報",
+          "title": "台中立委補選民眾黨改徵召吳皇昇 明臨時中央委員會敲定",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5684782",
+          "publishedOn": "2026-12-27",
+          "reviewedAt": "2026-12-27T11:59:28+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "台中立委補選綠營傳何明杰是黑馬 他這4字說明一切",
+          "url": "https://udn.com/news/story/125082/9964455",
+          "publishedOn": "2026-12-27",
+          "reviewedAt": "2026-12-27T11:59:28+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "自由時報",
+          "title": "台中立委補選人選將浮現 何欣純：這是主席徵召權力",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5684872",
+          "publishedOn": "2026-12-27",
+          "reviewedAt": "2026-12-27T11:59:28+08:00"
         }
       ]
     }
