@@ -1586,5 +1586,49 @@
     ],
     "reviewedOn": "2026-12-25",
     "updatedAt": "2026-12-25T17:01:33+08:00"
+  },
+  {
+    "policyId": "2026-keelung-gazette-mayor-3",
+    "topic": "騎樓整平",
+    "status": "選前廟口及愛四路已整平",
+    "summary": "市府2026年5月6日報告，中央於2024年6月核定補助博愛市場暨廟口商圈2,681萬元，廟口及愛四路夜市商圈已完成整平。車站南側另獲中央補助3,000萬元，2025年底發包，原訂2026年底完工。",
+    "next": "車站南側是否已驗收？新任期還有哪些路段及經費？",
+    "sourceTitle": "基隆市政府｜市長施政總報告（PDF第103頁）",
+    "sourceUrl": "https://www.klcg.gov.tw/wSite/public/Attachment/01704/f1777860999910.pdf#page=103",
+    "reviewedOn": "2026-12-27",
+    "updatedAt": "2026-12-27T17:01:20+08:00"
+  },
+  {
+    "policyId": "2026-keelung-gazette-mayor-3",
+    "topic": "校園通學步道",
+    "status": "選前通學步道改善已有11案完工",
+    "summary": "市府2026年5月6日報告，既有通學步道改善計畫所需經費約1億2,014萬元。截至4月10日，中央核定補助的工程有11案完工，安樂高中仍在改善。這批工程未涵蓋全市所有校園。",
+    "next": "安樂高中是否完工？全市還有多少學校待改善，行人事故率如何變化？",
+    "sourceTitle": "基隆市政府｜市長施政總報告表27（PDF第167頁）",
+    "sourceUrl": "https://www.klcg.gov.tw/wSite/public/Attachment/01704/f1777860999910.pdf#page=167",
+    "reviewedOn": "2026-12-27",
+    "updatedAt": "2026-12-27T17:01:20+08:00"
+  },
+  {
+    "policyId": "2026-keelung-gazette-mayor-3",
+    "topic": "市圖總館",
+    "status": "選前完工並公布試營運安排",
+    "summary": "文化觀光局2026年6月24日公告，總館工程於6月18日完工，規劃7月2日起首波試營運，初期每週四至週日開放。",
+    "next": "正式營運日期、常態開館時間與開放樓層為何？",
+    "sourceTitle": "基隆市文化觀光局｜市圖總館試營運公告",
+    "sourceUrl": "https://klctb.klcg.gov.tw/News_Content.aspx?n=7466&s=18077&sms=12270",
+    "reviewedOn": "2026-12-27",
+    "updatedAt": "2026-12-27T17:01:20+08:00"
+  },
+  {
+    "policyId": "2026-keelung-gazette-mayor-3",
+    "topic": "市立田徑場",
+    "status": "選前已開始試營運",
+    "summary": "市立體育場公告試營運期間為2026年10月3日至12月31日，跑道區全天開放。公告的24小時開放範圍限於跑道區。",
+    "next": "試營運結束後何時正式開放？各區使用時段與限制為何？",
+    "sourceTitle": "基隆市立體育場｜基隆市立田徑場試營運開放資訊",
+    "sourceUrl": "https://www.stadium.klcg.gov.tw/tw/stadium/1300-323130.html",
+    "reviewedOn": "2026-12-27",
+    "updatedAt": "2026-12-27T17:01:20+08:00"
   }
 ]

@@ -1,6 +1,6 @@
 {
   "electionYear": 2026,
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "candidates": [
     {
       "slug": "cand-李四川-新北市",
@@ -4604,7 +4604,7 @@
           "id": "2026-keelung-gazette-mayor-3",
           "title": "第20屆基隆市長選舉公報政見選錄",
           "announcedOn": null,
-          "reviewedOn": "2026-12-25",
+          "reviewedOn": "2026-12-27",
           "source": {
             "type": "gazette",
             "title": "基隆市選委會：第20屆基隆市長選舉公報，3號謝國樑",
@@ -4639,6 +4639,22 @@
             {
               "topic": "電動公車汰換",
               "summary": "主張將老舊公車全面汰換為電動公車。"
+            },
+            {
+              "topic": "騎樓整平",
+              "summary": "推動市區騎樓整平，改善市區步行環境。"
+            },
+            {
+              "topic": "校園通學步道",
+              "summary": "全面建置校園通學步道，並以降低行人事故率至全國前兩名為目標。"
+            },
+            {
+              "topic": "市圖總館",
+              "summary": "全面翻新基隆市立圖書館總館並對外開放。"
+            },
+            {
+              "topic": "市立田徑場",
+              "summary": "全面翻新基隆市立田徑場並開放民眾使用。"
             }
           ]
         }
@@ -6046,6 +6062,28 @@
             {
               "topic": "公園維護",
               "summary": "提出強化社區公園設施維護與綠化管理。"
+            }
+          ]
+        },
+        {
+          "id": "2026-keelung-gazette-district-7-1",
+          "title": "第21屆基隆市議員第7選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-27",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第7選舉區選舉公報，1號楊秀玉",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/07%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%B8%83%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "捷運七堵段",
+              "summary": "督促中央與市府加快基隆捷運七堵段的基礎工程，帶動站區周邊商機與人口回流。"
+            },
+            {
+              "topic": "尖峰公車班次",
+              "summary": "針對百福、山區等地班次不足，督促公車處及客運業者調整尖峰與離峰班次。"
             }
           ]
         }
@@ -11367,6 +11405,151 @@
             {
               "topic": "車站轉乘動線",
               "summary": "主張改善臺鐵八堵站與暖暖站周邊停車及轉乘動線，串聯鐵路、公車與未來捷運。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "c-曾怡芳-民進黨-基隆市第07選舉區",
+      "name": "曾怡芳",
+      "role": "基隆市第7選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-7-2",
+          "title": "第21屆基隆市議員第7選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-27",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第7選舉區選舉公報，2號曾怡芳",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/07%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%B8%83%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "敬老卡扣點",
+              "summary": "爭取敬老卡採扣點制，增加長者使用選擇。"
+            },
+            {
+              "topic": "社區照顧",
+              "summary": "串聯社區照顧與醫療資源。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "c-張耿輝-無黨籍及未經政黨推薦-基隆市第07選舉區",
+      "name": "張耿輝",
+      "role": "基隆市第7選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-7-3",
+          "title": "第21屆基隆市議員第7選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-27",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第7選舉區選舉公報，3號張耿輝",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/07%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%B8%83%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "鐵路地下化",
+              "summary": "督促市府推動七堵至基隆段鐵路地下化。"
+            },
+            {
+              "topic": "五堵交流道",
+              "summary": "督促市府向交通部高速公路局爭取在國道一號五堵交流道增設七堵北匝道，分散尖峰車流。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cand-陳安淇-基隆市第7選舉區",
+      "name": "陳安淇",
+      "role": "基隆市第7選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-7-4",
+          "title": "第21屆基隆市議員第7選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-27",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第7選舉區選舉公報，4號陳安淇",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/07%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%B8%83%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "停車空間",
+              "summary": "推動活化既有停車格並增設停車格。"
+            },
+            {
+              "topic": "動物教育",
+              "summary": "建立結合人工智慧與虛擬互動的動物教育平台。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "c-蔡旺璉-國民黨-基隆市第07選舉區",
+      "name": "蔡旺璉",
+      "role": "基隆市第7選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-7-5",
+          "title": "第21屆基隆市議員第7選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-27",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第7選舉區選舉公報，5號蔡旺璉",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/07%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%B8%83%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "七堵公共自行車",
+              "summary": "爭取在七堵設置YouBike，因應山坡地形，以2.0E電輔車為主。"
+            },
+            {
+              "topic": "球場與停車場雨遮",
+              "summary": "爭取修正市府免辦建築執照相關管理辦法，放寬籃球場及停車場設置雨遮的申請限制。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cand-戴璟安-基隆市第7選舉區",
+      "name": "戴璟安",
+      "role": "基隆市第7選舉區議員",
+      "records": [
+        {
+          "id": "2026-keelung-gazette-district-7-6",
+          "title": "第21屆基隆市議員第7選舉區選舉公報政見選錄",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-27",
+          "source": {
+            "type": "gazette",
+            "title": "基隆市選委會：第21屆基隆市議員第7選舉區選舉公報，6號戴璟安",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/18%E5%9F%BA%E9%9A%86%E5%B8%82/07%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AC%AC%E4%B8%83%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "轉乘停車優惠",
+              "summary": "推動火車站周邊停車場提供轉乘優惠，減輕往返雙北通勤者負擔。"
+            },
+            {
+              "topic": "全齡共融公園",
+              "summary": "推動七堵市區綠化，盤點閒置公有地供增設全齡共融公園。"
             }
           ]
         }
