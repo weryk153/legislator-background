@@ -1630,5 +1630,39 @@
     "sourceUrl": "https://www.stadium.klcg.gov.tw/tw/stadium/1300-323130.html",
     "reviewedOn": "2026-12-27",
     "updatedAt": "2026-12-27T17:01:20+08:00"
+  },
+  {
+    "policyId": "2026-lienchiang-gazette-mayor-1",
+    "topic": "新新臺馬輪",
+    "status": "選前曾研議造船，建造經費待查",
+    "summary": "據馬祖日報報導，王忠銘在2025年11月4日縣府主管週報表示，縣府正評估「新新臺馬輪」並爭取補助。縣議會第61案通過墊付的2,434萬4,000元，用於既有「新臺馬輪」2025年基隆往返馬祖的基本航次補貼，不能計入新船建造費。",
+    "next": "新船是否已有可行性評估報告、核定預算或招標公告？",
+    "sourceTitle": "馬祖日報｜2025年11月5日連江縣政府主管週報報導",
+    "sourceUrl": "https://www.matsu-news.gov.tw/news/article/236397",
+    "additionalSources": [
+      {
+        "title": "連江縣議會｜第8屆第7次定期會第61案航次補貼墊付決議（PDF第355頁）",
+        "url": "https://www.mtcc.gov.tw/upload/f-20261020120001.pdf#page=355"
+      }
+    ],
+    "reviewedOn": "2026-12-28",
+    "updatedAt": "2026-12-28T16:58:54+08:00"
+  },
+  {
+    "policyId": "2026-lienchiang-gazette-mayor-1",
+    "topic": "南高屏旅遊市場",
+    "status": "選前已赴高雄推介，臺南及屏東待查",
+    "summary": "更正：縣長公報第7點指定臺南、高雄、屏東，原摘要僅寫「南向」。馬祖日報2026年10月6日報導，縣府交旅局已在高雄辦推介會，介紹四鄉五島遊程與交通、住宿優惠。縣府向議會報告的高馬航線自5月4日起每週兩班，班次資料無法反映三地新增旅客數。",
+    "next": "新任期在三地各有哪些推廣活動？能否分列行銷經費與各地旅客人次？",
+    "sourceTitle": "馬祖日報｜「馬不停蹄」玩馬祖　縣府前進高雄旅遊推介",
+    "sourceUrl": "https://www.matsu-news.gov.tw/news/article/245001",
+    "additionalSources": [
+      {
+        "title": "連江縣議會｜第8屆第7次定期會縣府高馬航線報告（PDF第13頁）",
+        "url": "https://www.mtcc.gov.tw/upload/f-20261020120001.pdf#page=13"
+      }
+    ],
+    "reviewedOn": "2026-12-28",
+    "updatedAt": "2026-12-28T16:58:54+08:00"
   }
 ]
