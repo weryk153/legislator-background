@@ -1,0 +1,78 @@
+{
+  "number": 45,
+  "date": "2026-12-28",
+  "label": "午報",
+  "publishedAt": "2026-12-28T11:58:24+08:00",
+  "updatedAt": "2026-12-28T11:58:24+08:00",
+  "cutoffAt": "2026-12-28T11:58:24+08:00",
+  "stories": [
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-28",
+      "id": "central-taiwan-tpp-nominations-dec28",
+      "region": "臺中市、彰化縣",
+      "shortTitle": "中彰立委補選，民眾黨通過兩案",
+      "title": "中彰立委補選，民眾黨徵召吳皇昇、賴銀柱",
+      "summary": [
+        "民眾黨28日上午召開臨時中央委員會，通過徵召政策會執行長吳皇昇參選臺中市第7選區立委，彰化縣黨部副主委賴銀柱參選彰化縣第4選區立委。",
+        "吳皇昇參選的範圍是太平、大里兩區。賴銀柱參選的選區涵蓋員林、大村、永靖、社頭、田尾、田中及二水。"
+      ],
+      "qualification": "這次決議確定民眾黨的徵召人選。發言人張彤表示對跨黨合作持開放態度，尚未宣布與國民黨共同推派人選。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "民眾黨徵召吳皇昇、賴銀柱投入中彰立委補選 友黨合作開大門走大路",
+          "url": "https://udn.com/news/story/6656/9965673",
+          "publishedOn": "2026-12-28",
+          "reviewedAt": "2026-12-28T11:58:24+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "Newtalk新聞",
+          "title": "民眾黨補選徵召吳皇昇、賴銀柱 大酸國民黨中央「持續歇業」",
+          "url": "https://newtalk.tw/news/view/2026-12-28/1079030",
+          "publishedOn": "2026-12-28",
+          "reviewedAt": "2026-12-28T11:58:24+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-28",
+      "id": "tainan-three-chen-nomination-dec28",
+      "region": "臺南市",
+      "shortTitle": "陳冠諭爭取國民黨提名",
+      "title": "臺南第3選區立委補選，陳冠諭宣布爭取國民黨提名",
+      "summary": [
+        "曾代表國民黨參選臺南市第9選區市議員的陳冠諭，28日上午宣布投入臺南市第3選區立委補選。他希望黨內採用公平的提名機制。",
+        "國民黨臺南市黨部主委謝龍介說，黨中央將評估人選，提名須經中常會通過。地方也會與民眾黨洽談合作。"
+      ],
+      "qualification": "陳冠諭仍在爭取提名，兩黨也尚未公布整合結果。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "三立新聞網",
+          "title": "快訊／台南立委補選⋯國民黨的他表態參戰了！「藍白綠」陣營布局升溫",
+          "url": "https://www.setn.com/News.aspx?NewsID=1962601",
+          "publishedOn": "2026-12-28",
+          "reviewedAt": "2026-12-28T11:58:24+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "台南立委補選誰出線？謝龍介：黨中央評估、藍白合也納考量",
+          "url": "https://udn.com/news/story/6656/9965722",
+          "publishedOn": "2026-12-28",
+          "reviewedAt": "2026-12-28T11:58:24+08:00"
+        }
+      ]
+    }
+  ]
+}
