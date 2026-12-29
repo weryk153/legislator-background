@@ -1,0 +1,94 @@
+{
+  "number": 46,
+  "date": "2026-12-29",
+  "label": "午報",
+  "publishedAt": "2026-12-29T14:46:45+08:00",
+  "updatedAt": "2026-12-29T14:46:45+08:00",
+  "cutoffAt": "2026-12-29T14:46:45+08:00",
+  "stories": [
+    {
+      "category": "policy",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-29",
+      "id": "kinmen-liang-independent-dec29",
+      "region": "金門縣",
+      "shortTitle": "梁文韜宣布以無黨籍參選",
+      "title": "金門立委補選，梁文韜宣布以無黨籍參選，提出離島修法主張",
+      "summary": [
+        "成功大學政治系教授梁文韜29日上午宣布投入金門立委補選。他表示，若當選將優先推動12項法案，涵蓋醫療、交通、觀光、教育及保育，並預告將公布《離島建設條例》修法白皮書。",
+        "在交通中斷的情境下，他要求中央說明，若臺灣與金門間的海空運輸停擺超過一週，將如何供應物資。他也主張兩岸先就金門與廈門簽署終戰協定，再研議兩地非軍事化。"
+      ],
+      "qualification": "梁文韜尚未在這次說明中列出各項法案的條文與財源。終戰協定涉及兩岸協商。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "梁文韜再戰金門立委補選 將以無黨籍出征喊「金門不做冤大頭」",
+          "url": "https://udn.com/news/story/125103/9968250",
+          "publishedOn": "2026-12-29",
+          "reviewedAt": "2026-12-29T14:46:45+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-29",
+      "id": "taichung-seven-liu-consultation-dec29",
+      "region": "臺中市",
+      "shortTitle": "劉方慈證實獲徵詢",
+      "title": "臺中第7選區立委補選，劉方慈證實獲民進黨徵詢",
+      "summary": [
+        "臺中市長何欣純就任後，大里、太平的區域立委席次出缺。民視主播劉方慈29日受訪說，已接到民進黨徵詢。她表示，參選將牽動職涯與生活，仍在評估。"
+      ],
+      "qualification": "劉方慈尚未宣布參選，民進黨也尚未正式提名。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "民視新聞網",
+          "title": "獨家／科技PM→民視主播→轉戰政壇？劉方慈自稱「螺絲釘」獲徵詢返鄉拚立委",
+          "url": "https://www.ftvnews.com.tw/news/detail/2026C29W0259",
+          "publishedOn": "2026-12-29",
+          "reviewedAt": "2026-12-29T14:46:45+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "台中立委補選民進黨尋美女刺客 徵詢新聞主播劉方慈",
+          "url": "https://udn.com/news/story/125103/9968274",
+          "publishedOn": "2026-12-29",
+          "reviewedAt": "2026-12-29T14:46:45+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-29",
+      "id": "chiayi-coast-weng-campaign-office-dec29",
+      "region": "嘉義縣",
+      "shortTitle": "蔡易餘保留總部，盼翁章梁參選",
+      "title": "嘉義縣第1選區立委補選，蔡易餘盼把競選總部交給翁章梁",
+      "summary": [
+        "嘉義縣長蔡易餘29日表示，海區立委補選準備時間短，他保留競選縣長時的總部和工作團隊，希望能供前縣長翁章梁參選時使用。此前，蔡易餘與立委陳冠廷已聯同地方議員、鄉鎮市長及農會人士，呼籲民進黨徵召翁章梁。"
+      ],
+      "qualification": "蔡易餘表示會尊重翁章梁的意願與黨內提名程序。翁章梁尚未表明參選。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "蔡易餘保留競選總部及工作團隊 盼翁章梁接棒拚嘉義立委補選",
+          "url": "https://udn.com/news/story/125103/9967839",
+          "publishedOn": "2026-12-29",
+          "reviewedAt": "2026-12-29T14:46:45+08:00"
+        }
+      ]
+    }
+  ]
+}
