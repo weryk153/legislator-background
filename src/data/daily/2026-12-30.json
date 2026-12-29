@@ -1,0 +1,44 @@
+{
+  "number": 47,
+  "date": "2026-12-30",
+  "label": "早報",
+  "publishedAt": "2026-12-30T07:03:44+08:00",
+  "updatedAt": "2026-12-30T07:03:44+08:00",
+  "cutoffAt": "2026-12-30T07:03:44+08:00",
+  "stories": [
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-29",
+      "id": "chiayi-kaohsiung-by-election-support-dec29",
+      "region": "嘉義市、高雄市",
+      "shortTitle": "曾錦源獲嘉市黨團支持，黃彥毓將捐看板挺高閔琳",
+      "title": "立委補選地方整合，嘉義市長支持曾錦源，高雄前議員黃彥毓轉挺高閔琳",
+      "summary": [
+        "民進黨提名協調小組29日提出立委補選建議名單後，嘉義市長王美惠與市議會民進黨團都表態將協助律師曾錦源參選。曾錦源回應，若進入立法院，將以監督中央施政、審查預算為重點。",
+        "高雄市第8選區方面，原先也爭取提名的前市議員黃彥毓表示，將捐出手上所有看板，為協調小組推薦的前市府觀光局長高閔琳助選。"
+      ],
+      "qualification": "民進黨預計12月30日由中執會審議徵召名單，地方表態支持時尚未完成正式提名。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "嘉市立委補選綠營由曾錦源出線 王美惠、議會黨團支持",
+          "url": "https://udn.com/news/story/125103/9969566",
+          "publishedOn": "2026-12-29",
+          "reviewedAt": "2026-12-30T07:03:44+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "綠營高雄立委補選敲定她出戰 前議員黃彥毓表達祝福將捐看板力挺",
+          "url": "https://udn.com/news/story/125103/9969476?from=udn-catelistnews_ch2",
+          "publishedOn": "2026-12-29",
+          "reviewedAt": "2026-12-30T07:03:44+08:00"
+        }
+      ]
+    }
+  ]
+}
