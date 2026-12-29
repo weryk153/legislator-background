@@ -1,6 +1,6 @@
 {
   "electionYear": 2026,
-  "updatedOn": "2026-12-28",
+  "updatedOn": "2026-12-29",
   "candidates": [
     {
       "slug": "cand-李四川-新北市",
@@ -4604,7 +4604,7 @@
           "id": "2026-keelung-gazette-mayor-3",
           "title": "第20屆基隆市長選舉公報政見選錄",
           "announcedOn": null,
-          "reviewedOn": "2026-12-27",
+          "reviewedOn": "2026-12-29",
           "source": {
             "type": "gazette",
             "title": "基隆市選委會：第20屆基隆市長選舉公報，3號謝國樑",
@@ -4655,6 +4655,14 @@
             {
               "topic": "市立田徑場",
               "summary": "全面翻新基隆市立田徑場並開放民眾使用。"
+            },
+            {
+              "topic": "污水下水道接管",
+              "summary": "推動市區污水下水道接管，改善城市基礎設施。"
+            },
+            {
+              "topic": "電桿地下化",
+              "summary": "推動市區電桿地下化，改善城市基礎設施。"
             }
           ]
         }
@@ -9940,7 +9948,7 @@
           "id": "2026-lienchiang-gazette-district-1-5",
           "title": "第9屆連江縣議員選舉公報政見選錄",
           "announcedOn": null,
-          "reviewedOn": "2026-12-19",
+          "reviewedOn": "2026-12-29",
           "source": {
             "type": "gazette",
             "title": "連江縣選委會：第9屆縣議員第1選舉區選舉公報，5號曹以標",
@@ -9955,6 +9963,14 @@
             {
               "topic": "醫療與長者照顧",
               "summary": "主張加強醫療品質與長者照顧，公報未列服務項目。"
+            },
+            {
+              "topic": "基層監督",
+              "summary": "主張在基層聽取民眾意見，監督縣政。"
+            },
+            {
+              "topic": "社福與環境",
+              "summary": "主張落實社會福利及環境永續，未列具體措施。"
             }
           ]
         }
@@ -9969,7 +9985,7 @@
           "id": "2026-lienchiang-gazette-district-1-6",
           "title": "第9屆連江縣議員選舉公報政見選錄",
           "announcedOn": null,
-          "reviewedOn": "2026-12-19",
+          "reviewedOn": "2026-12-29",
           "source": {
             "type": "gazette",
             "title": "連江縣選委會：第9屆縣議員第1選舉區選舉公報，6號林明揚",
@@ -9984,6 +10000,14 @@
             {
               "topic": "港埠與海岸",
               "summary": "主張推動港埠建設以保障海運安全，整治各村海岸防護設施時兼顧景觀。"
+            },
+            {
+              "topic": "長照與醫療",
+              "summary": "主張落實長期照顧計畫，改善醫療照護品質。"
+            },
+            {
+              "topic": "校園設備",
+              "summary": "更新校園設施與設備，改善教學環境。"
             }
           ]
         }
@@ -9998,7 +10022,7 @@
           "id": "2026-lienchiang-gazette-district-1-7",
           "title": "第9屆連江縣議員選舉公報政見選錄",
           "announcedOn": null,
-          "reviewedOn": "2026-12-19",
+          "reviewedOn": "2026-12-29",
           "source": {
             "type": "gazette",
             "title": "連江縣選委會：第9屆縣議員第1選舉區選舉公報，7號曹爾章",
@@ -10017,6 +10041,14 @@
             {
               "topic": "老宅更新",
               "summary": "主張推動老舊住宅都市更新。"
+            },
+            {
+              "topic": "淡季觀光",
+              "summary": "推動多元旅遊及淡季行銷，吸引更多旅客到馬祖。"
+            },
+            {
+              "topic": "暑期幼兒共學",
+              "summary": "支持暑假期間幼兒共學與家庭互助，改善托育環境。"
             }
           ]
         }

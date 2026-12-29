@@ -1664,5 +1664,33 @@
     ],
     "reviewedOn": "2026-12-28",
     "updatedAt": "2026-12-28T16:58:54+08:00"
+  },
+  {
+    "policyId": "2026-keelung-gazette-mayor-3",
+    "topic": "污水下水道接管",
+    "status": "選前接管75,310戶，接管率44.64%",
+    "summary": "基隆市府2026年5月6日向議會報告，截至3月31日累計接管75,310戶，接管率44.64%。市府預估第三期完成後可達78,202戶。2026年度總預算列污水下水道系統建設工程1億7,815萬元，涵蓋整體工程，實支金額待查。",
+    "next": "新任期各區新增接管多少戶？第三期是否驗收完成，第四期有哪些工程已決標？",
+    "sourceTitle": "基隆市政府｜市長施政總報告（PDF第176至177頁）",
+    "sourceUrl": "https://www.klcg.gov.tw/wSite/public/Attachment/01704/f1777860999910.pdf#page=176",
+    "additionalSources": [
+      {
+        "title": "基隆市115年度總預算｜中程資本支出計畫概況表（第1至2頁）",
+        "url": "https://www.klcg.gov.tw/wSite/public/Attachment/02205/f1765971700279.pdf"
+      }
+    ],
+    "reviewedOn": "2026-12-29",
+    "updatedAt": "2026-12-29T17:02:07+08:00"
+  },
+  {
+    "policyId": "2026-keelung-gazette-mayor-3",
+    "topic": "電桿地下化",
+    "status": "選前已完成地下化1,422公尺",
+    "summary": "基隆市府與台電合作，規劃在29個路段推動地下化。市府2026年5月6日向議會報告，從2023年至2026年4月10日已完成1,422公尺、拆除74支電桿，當時孝三路與過港路仍在施工。",
+    "next": "孝三路及過港路是否已完工？新任期新增哪些路段，市府與台電如何分攤經費？",
+    "sourceTitle": "基隆市政府｜市長施政總報告（PDF第170至171頁）",
+    "sourceUrl": "https://www.klcg.gov.tw/wSite/public/Attachment/01704/f1777860999910.pdf#page=170",
+    "reviewedOn": "2026-12-29",
+    "updatedAt": "2026-12-29T17:02:07+08:00"
   }
 ]
