@@ -1,10 +1,10 @@
 {
   "number": 47,
   "date": "2026-12-30",
-  "label": "早報・午間增補",
+  "label": "早報・午間及晚間增補",
   "publishedAt": "2026-12-30T07:03:44+08:00",
-  "updatedAt": "2026-12-30T12:00:21+08:00",
-  "cutoffAt": "2026-12-30T12:00:21+08:00",
+  "updatedAt": "2026-12-30T20:44:53+08:00",
+  "cutoffAt": "2026-12-30T20:44:53+08:00",
   "stories": [
     {
       "category": "election",
@@ -21,7 +21,7 @@
         "嘉義市另一位曾獲徵詢的律師陳澤嘉，則在30日上午刊出的報導中說明婉拒原因。他表示，補選準備時間短，考量家庭、工作和個人意願後，認為自己還沒準備好，因此沒有接受邀請。",
         "高雄市第8選區方面，原先也爭取提名的前市議員黃彥毓表示，將捐出手上所有看板，為協調小組推薦的前市府觀光局長高閔琳助選。"
       ],
-      "qualification": "民進黨預計12月30日由中執會審議徵召名單，地方表態支持時尚未完成正式提名。",
+      "qualification": "上述地方表態發生在正式提名前。民進黨中執會已於12月30日通過徵召曾錦源與高閔琳。",
       "sources": [
         {
           "kind": "news",
@@ -46,6 +46,82 @@
           "url": "https://www.nownews.com/news/6904744",
           "publishedOn": "2026-12-30",
           "reviewedAt": "2026-12-30T12:00:21+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "中央社",
+          "title": "立委補選　劉方慈稱可立即上工、蘇治芬允一年後交棒",
+          "url": "https://www.cna.com.tw/news/aipl/202612300248.aspx",
+          "publishedOn": "2026-12-30",
+          "reviewedAt": "2026-12-30T20:44:53+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-30",
+      "id": "by-election-nomination-process-dec30",
+      "region": "全國",
+      "shortTitle": "民進黨提名7人，國民黨調整徵召程序",
+      "title": "立委補選，民進黨通過7區提名，國民黨部分選區可由主席先核定",
+      "summary": [
+        "民進黨中執會30日通過立委補選徵召名單。臺中市由劉方慈參選、彰化縣吳音寧、雲林縣蘇治芬、嘉義縣翁章梁、嘉義市曾錦源、臺南市王義川、高雄市高閔琳。蘇治芬在提名記者會上表示，若當選，一年後會交棒給新一代。",
+        "國民黨中常會同日決議，若部分選區來不及在登記前完成中常會核備，可先由黨主席核定，再送中常會核備。國民黨表示，臺中地方黨部仍在與民眾黨協調，彰化則先進行黨內民調。"
+      ],
+      "qualification": "國民黨通過的是徵召程序，臺中、彰化是否由兩黨共同支持同一人，仍待協調結果。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "中央社",
+          "title": "立委補選　劉方慈稱可立即上工、蘇治芬允一年後交棒",
+          "url": "https://www.cna.com.tw/news/aipl/202612300248.aspx",
+          "publishedOn": "2026-12-30",
+          "reviewedAt": "2026-12-30T20:44:53+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "太報",
+          "title": "立委補選登記倒數　國民黨：部分人選最快明拍板",
+          "url": "https://www.taisounds.com/news/content/70/318139",
+          "publishedOn": "2026-12-30",
+          "reviewedAt": "2026-12-30T20:44:53+08:00"
+        }
+      ]
+    },
+    {
+      "category": "policy",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-30",
+      "id": "taichung-changhua-industry-air-dec30",
+      "region": "臺中市、彰化縣",
+      "shortTitle": "劉方慈談精密製造，賴銀柱提空污監督",
+      "title": "中彰立委補選，劉方慈主張串聯中科，賴銀柱提出監督六輕空污",
+      "summary": [
+        "民進黨臺中市第7選區立委補選參選人劉方慈30日表示，希望結合太平、大里的中小企業與中部科學園區，發展科技及精密製造。",
+        "民眾黨28日已通過徵召吳皇昇參選臺中市第7選區、賴銀柱參選彰化縣第4選區。賴銀柱在30日記者會上表示，將監督六輕等工業設施，改善空氣污染。"
+      ],
+      "qualification": "兩場記者會的報導未列出產業合作經費、空污減量目標或執行時程。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "中央社",
+          "title": "立委補選　劉方慈稱可立即上工、蘇治芬允一年後交棒",
+          "url": "https://www.cna.com.tw/news/aipl/202612300248.aspx",
+          "publishedOn": "2026-12-30",
+          "reviewedAt": "2026-12-30T20:44:53+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "聯合新聞網",
+          "title": "影／民眾黨推吳皇昇、賴銀柱 投入台中、彰化立委補選",
+          "url": "https://udn.com/news/story/125103/9971142?from=searchresult",
+          "publishedOn": "2026-12-30",
+          "reviewedAt": "2026-12-30T20:44:53+08:00"
         }
       ]
     }
