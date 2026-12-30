@@ -1,6 +1,6 @@
 {
   "electionYear": 2026,
-  "updatedOn": "2026-12-29",
+  "updatedOn": "2026-12-30",
   "candidates": [
     {
       "slug": "cand-李四川-新北市",
@@ -5461,6 +5461,29 @@
               "summary": "逐步推動一人一機，從國小導入AI適性學習、國中引進VR及AR、高中推沉浸式學習，並推動半導體科普與無人機課程。"
             }
           ]
+        },
+        {
+          "id": "2026-hsinchu-city-gazette-mayor-1",
+          "title": "第12屆新竹市長選舉公報",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-30",
+          "source": {
+            "type": "gazette",
+            "title": "新竹市選委會：第12屆新竹市長選舉公報，1號高虹安",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%96%B0%E7%AB%B9%E5%B8%82%E5%B8%82%E9%95%B7.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "客雅水資源回收中心擴建",
+              "summary": "加快客雅水資源回收中心擴建工程。"
+            },
+            {
+              "topic": "公共污水下水道接管",
+              "summary": "提高新竹市公共污水下水道接管率。"
+            }
+          ],
+          "verificationNote": "選錄本屆選舉公報政見，公報未載個別主張發表日及刊登日。"
         }
       ]
     },
@@ -11616,6 +11639,74 @@
               "summary": "推動七堵市區綠化，盤點閒置公有地供增設全齡共融公園。"
             }
           ]
+        }
+      ]
+    },
+    {
+      "slug": "cand-李雅雯-新竹市第6選舉區（平地原住民）",
+      "name": "李雅雯",
+      "role": "新竹市第6選舉區（平地原住民）議員",
+      "records": [
+        {
+          "id": "2026-hsinchu-city-gazette-district-6-2",
+          "title": "新竹市議會第12屆議員第6選舉區選舉公報",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-30",
+          "source": {
+            "type": "gazette",
+            "title": "新竹市選委會：新竹市議會第12屆議員第6選舉區選舉公報，2號李雅雯",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%96%B0%E7%AB%B9%E5%B8%82%E5%B8%82%E9%95%B7.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "原民行政組織",
+              "summary": "推動新竹市原住民族行政組織升為一級機關。"
+            },
+            {
+              "topic": "原住民族長照",
+              "summary": "爭取設置原住民族長照服務中心，讓族人能在地接受照顧。"
+            },
+            {
+              "topic": "歲時祭儀交通",
+              "summary": "爭取返鄉參加歲時祭儀的交通與包車支援。"
+            }
+          ],
+          "verificationNote": "選錄本屆選舉公報政見，公報未載個別主張發表日及刊登日。"
+        }
+      ]
+    },
+    {
+      "slug": "cand-雲翔-新竹市第7選舉區（山地原住民）",
+      "name": "雲翔",
+      "role": "新竹市第7選舉區（山地原住民）議員",
+      "records": [
+        {
+          "id": "2026-hsinchu-city-gazette-district-7-2",
+          "title": "新竹市議會第12屆議員第7選舉區選舉公報",
+          "announcedOn": null,
+          "reviewedOn": "2026-12-30",
+          "source": {
+            "type": "gazette",
+            "title": "新竹市選委會：新竹市議會第12屆議員第7選舉區選舉公報，2號雲翔",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%96%B0%E7%AB%B9%E5%B8%82%E5%B8%82%E9%95%B7.pdf#page=2",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "原住民族事務處",
+              "summary": "爭取成立市府原住民族事務處，增加預算與人力。"
+            },
+            {
+              "topic": "原民社會住宅",
+              "summary": "活化公有土地，爭取興建具原住民族特色的社會住宅。"
+            },
+            {
+              "topic": "課後照顧",
+              "summary": "為弱勢及原住民學童爭取免費課後輔導、安親與獎助學金。"
+            }
+          ],
+          "verificationNote": "選錄本屆選舉公報政見，公報未載個別主張發表日及刊登日。"
         }
       ]
     }
