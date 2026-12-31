@@ -1,10 +1,10 @@
 {
   "number": 48,
   "date": "2026-12-31",
-  "label": "早報・午間增補",
+  "label": "早報・午間及晚間增補",
   "publishedAt": "2026-12-31T07:05:06+08:00",
-  "updatedAt": "2026-12-31T12:02:46+08:00",
-  "cutoffAt": "2026-12-31T12:02:46+08:00",
+  "updatedAt": "2026-12-31T18:04:46+08:00",
+  "cutoffAt": "2026-12-31T18:04:46+08:00",
   "stories": [
     {
       "category": "election",
@@ -63,6 +63,40 @@
           "url": "https://web.cec.gov.tw/api/file/c501d4d0-2587-47a6-8032-ab8961f05a5d.pdf",
           "publishedOn": "2026-12-31",
           "reviewedAt": "2026-12-31T12:02:46+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-31",
+      "id": "taichung-d7-kmt-coordination-dec31",
+      "region": "臺中市",
+      "shortTitle": "大里、太平補選，國民黨市黨部建議不另提名",
+      "title": "臺中第7選區立委補選，國民黨市黨部建議不另提名、支持民眾黨人選",
+      "summary": [
+        "國民黨臺中市黨部31日召開提名小組會議，出席委員一致同意建議黨中央在大里、太平不另推立委補選人選。市黨部表示，若兩黨各自提名，可能分散選票。",
+        "民眾黨已徵召吳皇昇，民進黨則徵召劉方慈。國民黨市黨部主委蘇柏興表示，將與民眾黨市黨部主委陳清龍討論共同輔選安排。"
+      ],
+      "qualification": "提名決定權仍在國民黨中央。臺中市黨部表示將提報會議紀錄及建議，黨中央尚未在上述會議中作成決定。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "中央社",
+          "title": "台中第7選區立委補選　國民黨中市黨部決議不推人選",
+          "url": "https://www.cna.com.tw/news/aipl/202612310216.aspx",
+          "publishedOn": "2026-12-31",
+          "reviewedAt": "2026-12-31T18:04:46+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "台中立委補選「藍白合」有譜 國民黨中市黨部建議中央不推派人選",
+          "url": "https://udn.com/news/story/125103/9973437?from=udn-catelistnews_ch2",
+          "publishedOn": "2026-12-31",
+          "reviewedAt": "2026-12-31T18:04:46+08:00"
         }
       ]
     }
