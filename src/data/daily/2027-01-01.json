@@ -1,0 +1,44 @@
+{
+  "number": 49,
+  "date": "2027-01-01",
+  "label": "早報",
+  "publishedAt": "2027-01-01T06:59:27+08:00",
+  "updatedAt": "2027-01-01T06:59:27+08:00",
+  "cutoffAt": "2027-01-01T06:59:27+08:00",
+  "stories": [
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2026-12-31",
+      "id": "tainan-d4-vacancy-dec31-2026",
+      "region": "臺南市",
+      "shortTitle": "臺南第4選區補選，投票日待中選會決定",
+      "title": "林宜瑾請辭立委，臺南第4選區補選日期待中選會決定",
+      "summary": [
+        "臺南市第4選區涵蓋永康、新市、新化。民進黨立委林宜瑾12月31日宣布已遞出辭呈。中選會當晚表示，將召開委員會議決定投票日期與選務時程。",
+        "臺南市議員朱正軒表示不考慮參加補選。前市府觀光旅遊局長郭貞慧表示，若有機會願意爭取參選。民眾黨不分區立委許忠信也表示，將向黨中央爭取提名。"
+      ],
+      "qualification": "中選會說明，區域立委因辭職出缺，原則上須自辭職日起3個月內完成補選投票，剩餘任期不足1年則不補選。表達參選意願尚不代表取得政黨提名。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "中央社",
+          "title": "林宜瑾辭立委　中選會：召開委員會決定補選日期",
+          "url": "https://www.cna.com.tw/news/aipl/202612310297.aspx",
+          "publishedOn": "2026-12-31",
+          "reviewedAt": "2027-01-01T06:59:27+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "林宜瑾提早辭立委 補選可能披掛人選反應曝",
+          "url": "https://udn.com/news/story/6656/9973700?from=udn-ch1_breaknews-1-0-news",
+          "publishedOn": "2026-12-31",
+          "reviewedAt": "2027-01-01T06:59:27+08:00"
+        }
+      ]
+    }
+  ]
+}
