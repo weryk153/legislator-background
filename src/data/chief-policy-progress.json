@@ -1714,5 +1714,26 @@
     "sourceUrl": "https://www.moi.gov.tw/News_Content.aspx?n=2&s=340927&sms=9009",
     "reviewedOn": "2026-12-30",
     "updatedAt": "2026-12-30T17:00:02+08:00"
+  },
+  {
+    "policyId": "2026-kinmen-gazette-mayor-5",
+    "topic": "赴臺陪病住宿會館",
+    "status": "已有住宿補助，會館設置待查",
+    "summary": "金門縣府2026年12月24日公布的政見列出臺北榮總周邊為會館構想地點。既有住宿補助自2020年6月實施，2025年4至9月有977人次申請，支出82萬8,018元。依2026年3月27日修正要點，符合資格的轉診病患及陪同者在就醫地或相鄰縣市入住合法旅宿，每趟限一房、最多五天，按實支補助。一般戶每日上限500元，中低收入戶800元，低收入戶1,200元。",
+    "next": "會館是否已選定地址、編列設置經費？入住資格與現有住宿補助如何銜接？",
+    "sourceTitle": "金門縣政府｜赴臺就醫病患及陪同者住宿費用補助作業要點",
+    "sourceUrl": "https://law.kinmen.gov.tw/LawContent.aspx?id=GL000665&media=print",
+    "additionalSources": [
+      {
+        "title": "金門縣衛生局｜縣議會第8屆第6次定期會業務報告（PDF第45頁）",
+        "url": "https://ws.kinmen.gov.tw/Download.ashx?icon=..pdf&n=56ysOOWxhuesrDbmrKHmpa3li5nloLHlkYoo6KGb55Sf5bGAKS5wZGY%3D&u=LzAwMS9VcGxvYWQvMzE2L3JlbGZpbGUvMTQwMjQvNzg5MDQ3LzNiZTNiZDg2LTViN2MtNDhkYy05N2Y2LWYzZjI5MjUzM2RlYy5wZGY%3D#page=45"
+      },
+      {
+        "title": "金門縣政府｜縣長政見・臺灣陪病住宿會館",
+        "url": "https://www.kinmen.gov.tw/cp.aspx?n=2ACC722DE07783D9"
+      }
+    ],
+    "reviewedOn": "2026-12-31",
+    "updatedAt": "2026-12-31T17:04:14+08:00"
   }
 ]

@@ -648,3 +648,9 @@
 依[新竹市合併選舉公報第 1 頁](https://bulletin.cec.gov.tw/01選舉公報/04縣市長/115年/新竹市市長.pdf#page=1)選錄高虹安的客雅擴建、公共污水接管兩項主張及平地原住民第 6 選舉區 2 號李雅雯三項主張，依[第 2 頁](https://bulletin.cec.gov.tw/01選舉公報/04縣市長/115年/新竹市市長.pdf#page=2)選錄山地原住民第 7 選舉區 2 號雲翔三項主張。個別發表日及公報刊登日未載。累計選錄 81 位首長候選人、161 位議員候選人，364 筆、1,199 項。
 
 [內政部 9 月 11 日公告](https://www.moi.gov.tw/News_Content.aspx?n=2&s=340927&sms=9009)說明再生水案議約及 7 月底接管數，均屬選前資料。89 億餘元包含輸水與維運，無法據此認定市府新任期追加預算或工期提前。當選首長 148 項中 146 項已有資料對照，連江寵物公園撥用、基隆附條件承諾逐項說明仍待查。
+
+## 2026-12-31 金門縣長及縣議員第 1 選舉區
+
+依[金門縣選舉公報第 1 頁](https://bulletin.cec.gov.tw/01選舉公報/04縣市長/115年/金門縣縣長.pdf#page=1)補錄 5 號陳玉珍的赴臺陪病住宿會館，依[第 2 頁](https://bulletin.cec.gov.tw/01選舉公報/04縣市長/115年/金門縣縣長.pdf#page=2)補錄 1 號唐麗輝、3 號許大鴻、4 號蔡其雍各兩項。未載個別發表日及公報刊登日。累計選錄 81 位首長候選人、164 位議員候選人，368 筆、1,206 項。
+
+[縣府政見](https://www.kinmen.gov.tw/cp.aspx?n=2ACC722DE07783D9)提到臺北榮總周邊。[衛生局議會業務報告第 45 頁](https://ws.kinmen.gov.tw/Download.ashx?icon=..pdf&n=56ysOOWxhuesrDbmrKHmpa3li5nloLHlkYoo6KGb55Sf5bGAKS5wZGY%3D&u=LzAwMS9VcGxvYWQvMzE2L3JlbGZpbGUvMTQwMjQvNzg5MDQ3LzNiZTNiZDg2LTViN2MtNDhkYy05N2Y2LWYzZjI5MjUzM2RlYy5wZGY%3D#page=45)列出 2025 年 4 至 9 月住宿補助支出 828,018 元，適用條件另查[2026 年 3 月 27 日修正要點](https://law.kinmen.gov.tw/LawContent.aspx?id=GL000665&media=print)。既有補助支出不可計為會館設置經費。當選首長共 149 項，147 項有資料對照，連江寵物公園撥用及基隆附條件承諾仍待查。
