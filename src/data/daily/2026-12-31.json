@@ -1,10 +1,10 @@
 {
   "number": 48,
   "date": "2026-12-31",
-  "label": "早報",
+  "label": "早報・午間增補",
   "publishedAt": "2026-12-31T07:05:06+08:00",
-  "updatedAt": "2026-12-31T07:05:06+08:00",
-  "cutoffAt": "2026-12-31T07:05:06+08:00",
+  "updatedAt": "2026-12-31T12:02:46+08:00",
+  "cutoffAt": "2026-12-31T12:02:46+08:00",
   "stories": [
     {
       "category": "election",
@@ -37,6 +37,32 @@
           "url": "https://www.setn.com/news/1964330",
           "publishedOn": "2026-12-31",
           "reviewedAt": "2026-12-31T07:05:06+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "reminder": true,
+      "people": [],
+      "positions": [],
+      "eventOn": "2027-01-04",
+      "id": "legislative-by-election-registration-2027-jan4",
+      "region": "全國",
+      "shortTitle": "8縣市立委補選今起可領表",
+      "title": "立委補選今起可領表，2027年1月4日至8日受理登記",
+      "summary": [
+        "中選會12月31日公告，立委補選登記書表從公告當天起可領取至2027年1月8日。臺中市、臺南市、高雄市、彰化縣、雲林縣、嘉義縣、金門縣及嘉義市的選委會負責受理各地申請。",
+        "登記期間每天上午8時至中午12時、下午1時30分至5時30分受理。每位參選人須繳新臺幣20萬元保證金，並備妥財產申報表、刊登選舉公報的政見與個人資料等文件。"
+      ],
+      "qualification": "1月4日是候選人登記首日。領取書表不代表已完成登記，應備文件及委託代辦規定見公告附件。",
+      "sources": [
+        {
+          "kind": "official",
+          "publisher": "中央選舉委員會",
+          "title": "第11屆立法委員缺額補選候選人登記公告（中選務字第1153150556號，PDF）",
+          "url": "https://web.cec.gov.tw/api/file/c501d4d0-2587-47a6-8032-ab8961f05a5d.pdf",
+          "publishedOn": "2026-12-31",
+          "reviewedAt": "2026-12-31T12:02:46+08:00"
         }
       ]
     }
