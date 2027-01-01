@@ -1,10 +1,10 @@
 {
   "number": 49,
   "date": "2027-01-01",
-  "label": "早報・午間增補",
+  "label": "早報・午間及晚間增補",
   "publishedAt": "2027-01-01T06:59:27+08:00",
-  "updatedAt": "2027-01-01T13:35:07+08:00",
-  "cutoffAt": "2027-01-01T13:35:07+08:00",
+  "updatedAt": "2027-01-01T17:58:04+08:00",
+  "cutoffAt": "2027-01-01T17:58:04+08:00",
   "stories": [
     {
       "category": "election",
@@ -63,6 +63,40 @@
           "url": "https://udn.com/news/story/125103/9974699?from=udn-ch1_breaknews-1-0-news",
           "publishedOn": "2027-01-01",
           "reviewedAt": "2027-01-01T13:35:07+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2027-01-01",
+      "id": "chiayi-county-kmt-wu-jan1-2027",
+      "region": "嘉義縣",
+      "shortTitle": "嘉義縣海區補選，吳品叡仍在考慮",
+      "title": "國民黨嘉義縣黨部邀吳品叡參加海區立委補選，吳尚未決定",
+      "summary": [
+        "嘉義縣海區立委蔡易餘轉任縣長後，原席次將於3月13日補選。國民黨嘉義縣黨部1月1日宣布，決定支持並邀請無黨籍前朴子市長吳品叡參選，將把地方整合方案送黨中央核備。",
+        "吳品叡表示，仍在聽取各方意見，會儘快決定是否參選。"
+      ],
+      "qualification": "縣黨部表態支持，尚待黨中央核備，吳品叡也未承諾參選。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "國民黨嘉義縣黨部拍板挺吳品叡戰立委 將呈報中央核備",
+          "url": "https://udn.com/news/amp/story/125103/9975113",
+          "publishedOn": "2027-01-01",
+          "reviewedAt": "2027-01-01T17:58:04+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "中央社（經濟日報轉載）",
+          "title": "嘉縣市藍營建請黨中央 由黃敏惠、吳品叡補選立委",
+          "url": "https://money.udn.com/money/story/7307/9975147?from=edn_previous_story",
+          "publishedOn": "2027-01-01",
+          "reviewedAt": "2027-01-01T17:58:04+08:00"
         }
       ]
     }
