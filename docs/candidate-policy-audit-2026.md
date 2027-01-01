@@ -654,3 +654,9 @@
 依[金門縣選舉公報第 1 頁](https://bulletin.cec.gov.tw/01選舉公報/04縣市長/115年/金門縣縣長.pdf#page=1)補錄 5 號陳玉珍的赴臺陪病住宿會館，依[第 2 頁](https://bulletin.cec.gov.tw/01選舉公報/04縣市長/115年/金門縣縣長.pdf#page=2)補錄 1 號唐麗輝、3 號許大鴻、4 號蔡其雍各兩項。未載個別發表日及公報刊登日。累計選錄 81 位首長候選人、164 位議員候選人，368 筆、1,206 項。
 
 [縣府政見](https://www.kinmen.gov.tw/cp.aspx?n=2ACC722DE07783D9)提到臺北榮總周邊。[衛生局議會業務報告第 45 頁](https://ws.kinmen.gov.tw/Download.ashx?icon=..pdf&n=56ysOOWxhuesrDbmrKHmpa3li5nloLHlkYoo6KGb55Sf5bGAKS5wZGY%3D&u=LzAwMS9VcGxvYWQvMzE2L3JlbGZpbGUvMTQwMjQvNzg5MDQ3LzNiZTNiZDg2LTViN2MtNDhkYy05N2Y2LWYzZjI5MjUzM2RlYy5wZGY%3D#page=45)列出 2025 年 4 至 9 月住宿補助支出 828,018 元，適用條件另查[2026 年 3 月 27 日修正要點](https://law.kinmen.gov.tw/LawContent.aspx?id=GL000665&media=print)。既有補助支出不可計為會館設置經費。當選首長共 149 項，147 項有資料對照，連江寵物公園撥用及基隆附條件承諾仍待查。
+
+## 2027-01-01 澎湖縣長及議員第 5、6 選舉區
+
+依[縣長公報第 1 頁](https://bulletin.cec.gov.tw/01選舉公報/04縣市長/115年/澎湖縣縣長.pdf#page=1)補錄 5 號陳振中的地下停車場免費時段。依[第 5 選舉區](https://bulletin.cec.gov.tw/01選舉公報/06縣市議員/115年/17澎湖縣/05.澎湖縣議會第21屆議員選舉第5選舉區選舉公報.pdf#page=1)與[第 6 選舉區](https://bulletin.cec.gov.tw/01選舉公報/06縣市議員/115年/17澎湖縣/06.澎湖縣議會第21屆議員選舉第6選舉區選舉公報.pdf#page=1)公報選錄陳佩真、鄭淑卿、夏晨榮各兩項。個別發表日及公報刊登日未載。累計 81 位首長候選人、167 位議員候選人，372 筆、1,213 項。
+
+[縣府停車管理中心規範第三點](https://parking.penghu.gov.tw/LatestNews/Detail/5)為 2017 年刊登的收費依據。[2026 年 12 月 25 日就職記者會報導](https://life.tw/article/%E6%BE%8E%E6%B9%96%E7%B8%A3%E7%AC%AC20%E5%B1%86%E7%B8%A3%E9%95%B7%E5%B0%B1%E8%81%B7%E8%A8%98%E8%80%85%E6%9C%83-%E9%99%B3%E6%8C%AF%E4%B8%AD%E5%B8%83%E9%81%94%E6%96%B0%E4%BB%BB%E9%A6%96%E9%95%B7-%E8%AA%AA%E6%98%8E%E6%9C%AA%E4%BE%86%E6%96%BD%E6%94%BF-3283622)記載延長至 60 分鐘的規劃，適用場站與生效日待查。當選首長 150 項中 148 項有資料對照，連江上腰山土地撥用與基隆附條件承諾的逐項說明仍待查。

@@ -1,6 +1,6 @@
 {
   "electionYear": 2026,
-  "updatedOn": "2026-12-31",
+  "updatedOn": "2027-01-01",
   "rosterDate": "2026-10-16",
   "candidates": [
     {
@@ -1575,7 +1575,7 @@
       "slug": "cand-陳振中-澎湖縣",
       "name": "陳振中",
       "role": "澎湖縣長",
-      "reviewedOn": "2026-10-16",
+      "reviewedOn": "2027-01-01",
       "status": "collected",
       "note": "已核對並收錄部分公開政策主張，非完整政見清單。",
       "queries": [
@@ -1585,6 +1585,10 @@
         {
           "title": "陳振中代表國民黨選澎湖縣長 發表十大施政方針",
           "url": "https://www.cna.com.tw/news/aloc/202604020129.aspx"
+        },
+        {
+          "title": "澎湖縣選委會：第20屆澎湖縣長選舉公報，5號陳振中",
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%BE%8E%E6%B9%96%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1"
         }
       ]
     },
