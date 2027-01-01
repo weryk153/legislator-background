@@ -1,0 +1,70 @@
+{
+  "number": 50,
+  "date": "2027-01-02",
+  "label": "早報",
+  "publishedAt": "2027-01-02T07:02:00+08:00",
+  "updatedAt": "2027-01-02T07:02:00+08:00",
+  "cutoffAt": "2027-01-02T07:02:00+08:00",
+  "stories": [
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2027-01-01",
+      "id": "tainan-d3-li-tsai-jan1-2027",
+      "region": "臺南市",
+      "shortTitle": "臺南第3選區，李中岑不參選、推薦蔡宗豪",
+      "title": "臺南第3選區立委補選，李中岑表明不參選、推薦蔡宗豪",
+      "summary": [
+        "國民黨臺南市議員李中岑1月1日晚間發表聲明，表示現階段要以照顧家人為重，不參加涵蓋安南區與北區的立委補選，並推薦同黨市議員蔡宗豪。",
+        "蔡宗豪表示，若獲徵召願意參選，若黨中央另有人選也願意輔選。民進黨已徵召不分區立委王義川參選。"
+      ],
+      "qualification": "李中岑的推薦是個人意見，國民黨參選人仍待黨中央決定。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "李中岑聲明不選立委 國民黨蔡宗豪願挑戰王義川：收到兵單就出戰",
+          "url": "https://udn.com/news/story/125103/9975337?from=udn-relatednews_ch2",
+          "publishedOn": "2027-01-01",
+          "reviewedAt": "2027-01-02T07:02:00+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2027-01-01",
+      "id": "changhua-d4-second-meeting-jan1-2027",
+      "region": "彰化縣",
+      "shortTitle": "彰化第4選區，國民黨第二次協調後交中央決定",
+      "title": "彰化第4選區立委補選，國民黨拆封內部民調，徵召人選待定",
+      "summary": [
+        "魏平政、黃正盛、鄭俊雄與張建豐1月1日參加國民黨第二次協調會，會中拆封黨內參考民調。主持會議的李哲華表示，黨中央還會考量四人的地方經營、民意反應和組織動員能力。",
+        "李哲華向聯合報表示，國民黨曾向民眾黨彰化縣黨部提議共同推派人選，對方回覆已有參選人選，目前無意共同推派。"
+      ],
+      "qualification": "黨內民調數字未公開，徵召結果仍待國民黨正式公布。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "彰立委補選 藍魏平政民調居首",
+          "url": "https://udn.com/news/story/125103/9975429?from=udn-relatednews_ch2",
+          "publishedOn": "2027-01-02",
+          "reviewedAt": "2027-01-02T07:02:00+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "中央社",
+          "title": "彰縣立委補選藍營魏平政民調領先 待國民黨中央定奪",
+          "url": "https://www.cna.com.tw/news/aloc/202701010140.aspx",
+          "publishedOn": "2027-01-01",
+          "reviewedAt": "2027-01-02T07:02:00+08:00"
+        }
+      ]
+    }
+  ]
+}
