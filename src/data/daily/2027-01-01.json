@@ -1,10 +1,10 @@
 {
   "number": 49,
   "date": "2027-01-01",
-  "label": "早報",
+  "label": "早報・午間增補",
   "publishedAt": "2027-01-01T06:59:27+08:00",
-  "updatedAt": "2027-01-01T06:59:27+08:00",
-  "cutoffAt": "2027-01-01T06:59:27+08:00",
+  "updatedAt": "2027-01-01T13:35:07+08:00",
+  "cutoffAt": "2027-01-01T13:35:07+08:00",
   "stories": [
     {
       "category": "election",
@@ -37,6 +37,32 @@
           "url": "https://udn.com/news/story/6656/9973700?from=udn-ch1_breaknews-1-0-news",
           "publishedOn": "2026-12-31",
           "reviewedAt": "2027-01-01T06:59:27+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2027-01-01",
+      "id": "chiayi-city-kmt-huang-jan1-2027",
+      "region": "嘉義市",
+      "shortTitle": "嘉市國民黨團建請徵召黃敏惠",
+      "title": "嘉義市立委補選，國民黨市議會黨團與市黨部建請徵召黃敏惠",
+      "summary": [
+        "嘉義市議會國民黨團與市黨部1月1日發表聯合聲明，向黨中央推薦前市長黃敏惠參加3月13日的立委補選。黨團表示，補選準備時間短，希望借重她擔任市長和立委的經驗。",
+        "民進黨已於去年12月30日通過徵召律師曾錦源參加嘉義市立委補選。"
+      ],
+      "qualification": "國民黨地方組織提出推薦，尚不代表黃敏惠已同意參選或獲黨中央提名。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "嘉市議會國民黨團元旦發聲明 籲黨中央徵召黃敏惠選立委",
+          "url": "https://udn.com/news/story/125103/9974699?from=udn-ch1_breaknews-1-0-news",
+          "publishedOn": "2027-01-01",
+          "reviewedAt": "2027-01-01T13:35:07+08:00"
         }
       ]
     }
