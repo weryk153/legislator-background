@@ -1,6 +1,6 @@
 {
   "electionYear": 2026,
-  "updatedOn": "2027-01-01",
+  "updatedOn": "2027-01-02",
   "candidates": [
     {
       "slug": "cand-李四川-新北市",
@@ -5467,6 +5467,24 @@
             {
               "topic": "都市綠化",
               "summary": "提出300座微型森林，設置綠政小組、訂定綠化規範，並推動森林認同卡。"
+            }
+          ]
+        },
+        {
+          "id": "2026-yilan-gazette-mayor-1",
+          "title": "第20屆宜蘭縣長選舉公報",
+          "announcedOn": null,
+          "reviewedOn": "2027-01-02",
+          "source": {
+            "type": "gazette",
+            "title": "宜蘭縣選委會：第20屆宜蘭縣長選舉公報，1號林國漳",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/16%E5%AE%9C%E8%98%AD%E7%B8%A3/%E5%AE%9C%E8%98%AD%E7%B8%A3%E8%AD%B0%E6%9C%83%E8%AD%B0%E5%93%A1%E7%AC%AC10%E3%80%8111%E3%80%8113%E9%81%B8%E8%88%89%E5%8D%80%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1.pdf#page=1",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "敬老卡點數",
+              "summary": "將敬老卡提高至每月1,000點、每年12,000點，擴大可使用的範圍。公報未列出各項用途。"
             }
           ]
         }
@@ -11919,6 +11937,93 @@
             {
               "topic": "托嬰服務",
               "summary": "爭取附設托嬰中心，減輕家長照顧負擔。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cand-李明哲-宜蘭縣第10選舉區",
+      "name": "李明哲",
+      "role": "宜蘭縣第10選舉區議員",
+      "records": [
+        {
+          "id": "2026-yilan-gazette-district-10-1",
+          "title": "宜蘭縣議員第10選舉區選舉公報",
+          "announcedOn": null,
+          "reviewedOn": "2027-01-02",
+          "source": {
+            "type": "gazette",
+            "title": "宜蘭縣選委會：宜蘭縣議員第10選舉區選舉公報，1號李明哲",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/16%E5%AE%9C%E8%98%AD%E7%B8%A3/%E5%AE%9C%E8%98%AD%E7%B8%A3%E8%AD%B0%E6%9C%83%E8%AD%B0%E5%93%A1%E7%AC%AC10%E3%80%8111%E3%80%8113%E9%81%B8%E8%88%89%E5%8D%80%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1.pdf#page=2",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "蘇澳防洪",
+              "summary": "監督蘇澳溪分洪道、港口大排擴大工程、新馬抽水站及蘇澳各區雨水下水道的完工進度。"
+            },
+            {
+              "topic": "醫療與長照",
+              "summary": "推動提升臺北榮總蘇澳分院的醫療量能，增開長照及身障醫療長照巴士班次。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "c-陳玉萍-無黨籍及未經政黨推薦-宜蘭縣第10選舉區",
+      "name": "陳玉萍",
+      "role": "宜蘭縣第10選舉區議員",
+      "records": [
+        {
+          "id": "2026-yilan-gazette-district-10-2",
+          "title": "宜蘭縣議員第10選舉區選舉公報",
+          "announcedOn": null,
+          "reviewedOn": "2027-01-02",
+          "source": {
+            "type": "gazette",
+            "title": "宜蘭縣選委會：宜蘭縣議員第10選舉區選舉公報，2號陳玉萍",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/16%E5%AE%9C%E8%98%AD%E7%B8%A3/%E5%AE%9C%E8%98%AD%E7%B8%A3%E8%AD%B0%E6%9C%83%E8%AD%B0%E5%93%A1%E7%AC%AC10%E3%80%8111%E3%80%8113%E9%81%B8%E8%88%89%E5%8D%80%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1.pdf#page=2",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "社區照顧",
+              "summary": "爭取整合長青食堂、長青關懷據點及社區、學校資源，並推動老人日間照顧中心。"
+            },
+            {
+              "topic": "青年返鄉",
+              "summary": "鼓勵青年返鄉就業、創業，並爭取租金補助。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cand-黃士駿-宜蘭縣第10選舉區",
+      "name": "黃士駿",
+      "role": "宜蘭縣第10選舉區議員",
+      "records": [
+        {
+          "id": "2026-yilan-gazette-district-10-3",
+          "title": "宜蘭縣議員第10選舉區選舉公報",
+          "announcedOn": null,
+          "reviewedOn": "2027-01-02",
+          "source": {
+            "type": "gazette",
+            "title": "宜蘭縣選委會：宜蘭縣議員第10選舉區選舉公報，3號黃士駿",
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/16%E5%AE%9C%E8%98%AD%E7%B8%A3/%E5%AE%9C%E8%98%AD%E7%B8%A3%E8%AD%B0%E6%9C%83%E8%AD%B0%E5%93%A1%E7%AC%AC10%E3%80%8111%E3%80%8113%E9%81%B8%E8%88%89%E5%8D%80%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1.pdf#page=2",
+            "publishedOn": null
+          },
+          "proposals": [
+            {
+              "topic": "排水防災",
+              "summary": "建立蘇澳排水改善清冊，逐案追蹤預算、進度、優先地點及完工成效。"
+            },
+            {
+              "topic": "新馬產業與托育",
+              "summary": "主張新馬都市計畫與產業發展同步推動，增加蘇澳地區托育資源。"
             }
           ]
         }

@@ -1,6 +1,6 @@
 {
   "electionYear": 2026,
-  "updatedOn": "2027-01-01",
+  "updatedOn": "2027-01-02",
   "rosterDate": "2026-10-16",
   "candidates": [
     {
@@ -925,7 +925,7 @@
       "slug": "cand-林國漳-宜蘭縣",
       "name": "林國漳",
       "role": "宜蘭縣長",
-      "reviewedOn": "2026-10-16",
+      "reviewedOn": "2027-01-02",
       "status": "collected",
       "note": "已核對本屆候選人官網或本人公開貼文，收錄部分政策主張；不代表完整政見清單。",
       "queries": [
@@ -939,6 +939,10 @@
         {
           "title": "林國漳｜2026 宜蘭縣長參選人 - 改變宜蘭，現在就出發",
           "url": "https://2026openchang.tw/"
+        },
+        {
+          "title": "宜蘭縣選委會：第20屆宜蘭縣長選舉公報，1號林國漳",
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/16%E5%AE%9C%E8%98%AD%E7%B8%A3/%E5%AE%9C%E8%98%AD%E7%B8%A3%E8%AD%B0%E6%9C%83%E8%AD%B0%E5%93%A1%E7%AC%AC10%E3%80%8111%E3%80%8113%E9%81%B8%E8%88%89%E5%8D%80%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1.pdf#page=1"
         }
       ]
     },
