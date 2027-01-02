@@ -1,10 +1,10 @@
 {
   "number": 50,
   "date": "2027-01-02",
-  "label": "早報・午間增補",
+  "label": "早報・午間及晚間增補",
   "publishedAt": "2027-01-02T07:02:00+08:00",
-  "updatedAt": "2027-01-02T12:05:12+08:00",
-  "cutoffAt": "2027-01-02T12:05:12+08:00",
+  "updatedAt": "2027-01-02T16:58:01+08:00",
+  "cutoffAt": "2027-01-02T16:58:01+08:00",
   "stories": [
     {
       "category": "election",
@@ -122,6 +122,40 @@
           "url": "https://www.ftvnews.com.tw/news/detail/2027102W0108",
           "publishedOn": "2027-01-02",
           "reviewedAt": "2027-01-02T12:05:12+08:00"
+        }
+      ]
+    },
+    {
+      "category": "election",
+      "reminder": false,
+      "people": [],
+      "positions": [],
+      "eventOn": "2027-01-02",
+      "id": "tainan-d4-hsu-jan2-2027",
+      "region": "臺南市",
+      "shortTitle": "許忠信宣布參選臺南第4選區立委補選",
+      "title": "臺南第4選區立委補選，許忠信宣布參選、稱已獲黃國昌同意",
+      "summary": [
+        "林宜瑾辭去立委後，民眾黨不分區立委許忠信1月2日宣布，決定參加涵蓋永康、新市、新化的臺南市第4選區立委補選。他表示，已向黨中央爭取代表民眾黨出戰，黨主席黃國昌也已同意。",
+        "國民黨臺南市黨部主委謝龍介表示，地方黨部會將各種人選的情況回報黨中央，目前不排除任何人選。"
+      ],
+      "qualification": "黃國昌同意出戰是許忠信的說法。臺南第4選區未列入國民黨當天公布的8區名單，雙方也未宣布在此區共同推派人選。",
+      "sources": [
+        {
+          "kind": "news",
+          "publisher": "聯合報",
+          "title": "林宜瑾辭立委…民眾黨許忠信表態「當仁不讓」參戰補選台南第4選區",
+          "url": "https://udn.com/news/story/6656/9976272",
+          "publishedOn": "2027-01-02",
+          "reviewedAt": "2027-01-02T16:58:01+08:00"
+        },
+        {
+          "kind": "news",
+          "publisher": "NOWnews今日新聞",
+          "title": "林宜瑾遺缺能藍白合？許忠信喊當仁不讓 謝龍介：不排除任何可能",
+          "url": "https://www.nownews.com/news/6905544",
+          "publishedOn": "2027-01-02",
+          "reviewedAt": "2027-01-02T16:58:01+08:00"
         }
       ]
     }
